@@ -11,3 +11,9 @@ Use 32 training moduli and 32 new held-out moduli at each of 16, 20 and 24 bits,
 3. **Measure a tail using the same random probes.** Determine the length of the run containing each probe from its remainder. A length-*j* run covers *j* positions. Divide the number of covering observations by *j* and by the exposure to estimate its start frequency. Compare the resulting shape and detection of the maximum with recording only starts at those same probes. This measurement uses information withheld from the first experiment.
 
 All methods use classical arithmetic. The tests concern predicting or measuring a histogram and selecting a window. They do not benchmark the time to factor.
+
+## Exploratory additions after the first scores
+
+The library improved conditional-shape error at 16 and 20 bits, with little change at 24. Test a second curve model on the same 96 numbers. Compare the latest two visible bars to the preceding two to estimate the change in slope relative to the training-family curve. Smooth counts using 2,048 equivalent prior positions and cap the slope adjustment at a factor of √2 per length. Separately, use the two longest visible bars as a rehearsal. Score their frequencies in the next batch under predictions issued at the preceding checkpoint, updating the mixture weights of the family and slope models. Apply those weights when predicting the still-hidden tail. These analyses reuse a test set whose first results have already been seen.
+
+The first block decoder cannot distinguish one run of length 2*t* from two of length *t*. Test whether one additional integer in each scout message, the total number of complete runs, resolves the ambiguity. If the message implies exactly one hidden run, recover its length from the residual span. If all hidden runs must have the minimum length or all must have the maximum length, recover those as well. Score individual reconstructed starts against the scout's withheld labels.
