@@ -12,11 +12,12 @@ from heapq import heapify, heappop, heappush
 import json
 import multiprocessing as mp
 import os
+import sys
 from pathlib import Path
 from random import Random
 
 from compare_run_matches import recover_factor
-from locate_runs import packed_scan
+from run_parity import scan
 from transfer_windows import cohorts
 
 
@@ -53,16 +54,6 @@ class Layout:
         if first < CHECKPOINT:
             pieces.append((lo, CHECKPOINT - first))
         return pieces
-
-
-def scan(n, threshold, pieces):
-    hits = []
-    for start, length in pieces:
-        for k in packed_scan(n, start, length, threshold):
-            x = pow(2, k, n)
-            assert x & 1 and x << (threshold - 1) < n
-            hits.append((k, x))
-    return hits
 
 
 class Coordinator:
@@ -337,7 +328,15 @@ def summarize(rows, count):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
+    if sys.argv[1:2] == ["exclude"]:
+        from territory_exclusion import search_main
+
+        search_main(sys.argv[2:])
+        sys.exit(0)
+    parser = argparse.ArgumentParser(
+        description=__doc__,
+        epilog="Use the exclude subcommand for a complete territory search with certified empty regions.",
+    )
     parser.add_argument("--scouts", type=int, default=DEFAULT_SCOUTS, help="logical scouts and initial territories")
     parser.add_argument("--workers", type=int, default=min(14, os.cpu_count() or 1))
     parser.add_argument("--live", action="store_true")

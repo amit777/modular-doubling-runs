@@ -7,27 +7,13 @@ from pathlib import Path
 from random import Random
 from statistics import fmean
 
+from run_parity import jacobi
 from transfer_windows import cohorts
 from worked_examples import runs
 
 ROOT = Path(__file__).resolve().parents[1]
 PILOT = 4096
 TRIALS = 8
-
-
-def jacobi(x, n):
-    """Return (x/n) for positive odd n by quadratic reciprocity."""
-    sign = 1
-    x %= n
-    while x:
-        while x % 2 == 0:
-            x //= 2
-            if n % 8 in (3, 5):
-                sign = -sign
-        if x % 4 == n % 4 == 3:
-            sign = -sign
-        x, n = n % x, x
-    return sign if n == 1 else 0
 
 
 def choose_even(even, odd):

@@ -1,0 +1,258 @@
+{
+  "modulus": 13567259,
+  "start": 1,
+  "length": 13567258,
+  "threshold": 21,
+  "include_one": true,
+  "territories": 100,
+  "workers": 6,
+  "width": 1502,
+  "candidate_parities": {
+    "even": 6,
+    "odd": 0,
+    "either": 0
+  },
+  "preferred_verification_parity": null,
+  "mode": "compact",
+  "stored_exact_keys": 0,
+  "positive_tiles": 93,
+  "setup_pairs": 4506,
+  "filter_bytes": 8192,
+  "screened_tiles": 9100,
+  "verified_tiles": 93,
+  "verification_span": 138675,
+  "excluded_territories": [
+    1,
+    3,
+    4,
+    6,
+    9,
+    19,
+    22,
+    25,
+    27,
+    33,
+    37,
+    39,
+    40,
+    43,
+    48,
+    51,
+    53,
+    54,
+    57,
+    60,
+    62,
+    63,
+    66,
+    71,
+    72,
+    77,
+    80,
+    83,
+    84,
+    86,
+    89,
+    90,
+    98
+  ],
+  "early_verification_batches": 80,
+  "example_completions": [
+    {
+      "territory": 0,
+      "path": "verify",
+      "screen_tiles_reported": 160,
+      "verification_tiles": 1,
+      "hits": 0
+    },
+    {
+      "territory": 2,
+      "path": "verify",
+      "screen_tiles_reported": 256,
+      "verification_tiles": 1,
+      "hits": 0
+    },
+    {
+      "territory": 7,
+      "path": "verify",
+      "screen_tiles_reported": 384,
+      "verification_tiles": 2,
+      "hits": 0
+    },
+    {
+      "territory": 10,
+      "path": "verify",
+      "screen_tiles_reported": 448,
+      "verification_tiles": 1,
+      "hits": 0
+    },
+    {
+      "territory": 12,
+      "path": "verify",
+      "screen_tiles_reported": 544,
+      "verification_tiles": 1,
+      "hits": 0
+    },
+    {
+      "territory": 15,
+      "path": "verify",
+      "screen_tiles_reported": 672,
+      "verification_tiles": 1,
+      "hits": 0
+    },
+    {
+      "territory": 21,
+      "path": "verify",
+      "screen_tiles_reported": 864,
+      "verification_tiles": 1,
+      "hits": 0
+    },
+    {
+      "territory": 23,
+      "path": "verify",
+      "screen_tiles_reported": 1024,
+      "verification_tiles": 1,
+      "hits": 0
+    }
+  ],
+  "hits": [
+    [
+      398820,
+      1
+    ],
+    [
+      797640,
+      1
+    ],
+    [
+      1196460,
+      1
+    ],
+    [
+      1595280,
+      1
+    ],
+    [
+      1994100,
+      1
+    ],
+    [
+      2392920,
+      1
+    ],
+    [
+      2791740,
+      1
+    ],
+    [
+      3190560,
+      1
+    ],
+    [
+      3589380,
+      1
+    ],
+    [
+      3988200,
+      1
+    ],
+    [
+      4387020,
+      1
+    ],
+    [
+      4785840,
+      1
+    ],
+    [
+      5184660,
+      1
+    ],
+    [
+      5583480,
+      1
+    ],
+    [
+      5982300,
+      1
+    ],
+    [
+      6381120,
+      1
+    ],
+    [
+      6779940,
+      1
+    ],
+    [
+      7178760,
+      1
+    ],
+    [
+      7577580,
+      1
+    ],
+    [
+      7976400,
+      1
+    ],
+    [
+      8375220,
+      1
+    ],
+    [
+      8774040,
+      1
+    ],
+    [
+      9172860,
+      1
+    ],
+    [
+      9571680,
+      1
+    ],
+    [
+      9970500,
+      1
+    ],
+    [
+      10369320,
+      1
+    ],
+    [
+      10768140,
+      1
+    ],
+    [
+      11166960,
+      1
+    ],
+    [
+      11565780,
+      1
+    ],
+    [
+      11964600,
+      1
+    ],
+    [
+      12363420,
+      1
+    ],
+    [
+      12762240,
+      1
+    ],
+    [
+      13161060,
+      1
+    ],
+    [
+      13559880,
+      1
+    ]
+  ],
+  "setup_seconds": 0.0044662500731647015,
+  "elapsed_seconds": 0.12329070898704231
+}

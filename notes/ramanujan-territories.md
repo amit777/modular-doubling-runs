@@ -2,7 +2,7 @@
 
 Amit Gupta, with assistance from Codex · December 5, 2026
 
-The ordinary sum of the first *m* positive integers is *m*(*m* + 1)/2 and grows without bound. The value −1/12 is the value ζ(−1) obtained by analytic continuation. To see how it can occur as a finite correction, put a weight exp(−*εk*) on each positive integer *k*. Then Σ *k* exp(−*εk*) = exp(−*ε*)/(1 − exp(−*ε*))² = 1/*ε*² − 1/12 + O(*ε*²) as *ε* tends to zero from above. The constant has no dependence on the searched modulus, exponent or target bucket. Every territory would get the same change in score. [NIST values of the zeta function at negative integers](https://dlmf.nist.gov/25.6.E3)
+The ordinary sum of the first *m* positive integers is *m*(*m* + 1)/2 and grows without bound. The value −1/12 is the value ζ(−1) obtained by analytic continuation. To see how it can occur as a finite correction, put a weight exp(−*εk*) on each positive integer *k*. Then Σ *k* exp(−*εk*) = exp(−*ε*)/(1 − exp(−*ε*))² = 1/*ε*² − 1/12 + O(*ε*²) as *ε* tends to zero from above. The constant has no dependence on the searched modulus, exponent or target bucket. Every territory would get the same change in score. [NIST values of the zeta function at negative integers](https://dlmf.nist.gov/25.11.E14)
 
 ## Finite Ramanujan sums and the unknown period
 
@@ -15,3 +15,25 @@ Every shifted *c_q* for *q* > 1 sums to zero over any complete block of *q* cons
 ## Blind routing check
 
 Use q = 2, 3, 4, 5, 7 and 8. Fit from 8,192 pilot probes per search and score four disjoint, equal-width unvisited windows per choice inside [1, *N*). The independent pilot exponents lie outside that absolute range. Test two separate 96-modulus cohorts with eight schedules per modulus. Compare widths 128, 840 and floor((*N* − 1)/100). Width 840 contains a whole number of periods for every tested *q* and supplies an exact cancellation control.
+
+There is a second way the proposed clue could lose all location information. If we apply the finite sum at the search modulus itself, *c_N*(2ᵉ mod *N*) equals the Möbius function μ(*N*) for every exponent, since powers of 2 are coprime to odd *N*. On products of two distinct odd primes its value is always +1. The divisor formula gives this identity directly. [NIST divisor formula](https://dlmf.nist.gov/27.10.E5)
+
+An exponential average of the actual indicator also clarifies what a limiting argument retains. For 0 < *z* < 1, summing by cycles gives (1 − *z*) Σ<sub>*j*≥0</sub> *f(a+j) zʲ* = (1 − *z*) Σ<sub>0≤*j*≤*r*−1</sub> *f(a+j) zʲ* / (1 − *zʳ*). As *z* tends to 1, the limit is the fraction of occupied phases in one period, independent of the starting exponent *a*. Local variation can survive at finite *z*; estimating it still needs local observations or a model.
+
+### Held-out results
+
+For each pilot probe at exponent *e*, the label is 1 if an odd remainder starts a run of at least half the bit length, rounded up. Center the labels by the pilot mean. For each tested *q*, sum each centered observation times the shifted kernel *c_q(k − e)* to obtain a score for a future position *k*. Sum the six scores across each candidate interval and choose the largest, giving tied windows equal weight. All four validation windows receive the same exposure. Only the model needs the 8,192 pilot modular powers. The blind control is the mean actual outcome across the same four windows.
+
+| Candidate width | First group, gain over blind (95% interval) | Replication, gain over blind (95% interval) |
+| --- | ---: | ---: |
+| One territory | −0.24% (−1.63% to +1.21%) | −0.22% (−1.45% to +1.05%) |
+| 128 positions | −8.35% (−20.33% to +4.54%) | +9.74% (−0.13% to +19.70%) |
+| 840 positions | Exactly zero | Exactly zero |
+
+Over 768 choices per group, the model could distinguish some whole-territory scores 732 and 738 times respectively, yet did not select better windows on average. The 840-position scores tied for all 1,536 choices, as required by the finite-period identity. Intervals use 2,000 paired bootstrap samples of complete moduli within bit size. The period and factors were withheld. Disjoint absolute pilot and test positions can still share a cycle phase. This experiment addresses the specified small harmonics, not every possible period model.
+
+```sh
+python3 experiments/ramanujan_routing.py --workers 8 --output results/ramanujan-routing.json
+```
+
+[Experiment code](../experiments/ramanujan_routing.py) · [Counts and paired results](../results/ramanujan-routing.json) · [Territory exclusion with guaranteed negatives](territory-exclusion.md)

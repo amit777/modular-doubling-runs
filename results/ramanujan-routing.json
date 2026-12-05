@@ -1,0 +1,4518 @@
+{
+  "periods": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+  ],
+  "pilot_probes": 8192,
+  "trials_per_modulus": 8,
+  "primary": {
+    "summary": {
+      "territory": {
+        "total": {
+          "chosen": 10841.25,
+          "blind": 10867.25,
+          "oracle": 13167,
+          "choices": 732
+        },
+        "gain_percent": -0.2392509604545734,
+        "paired_gain_percent_interval": [
+          -1.6301305447950054,
+          1.20925464246604
+        ]
+      },
+      "128": {
+        "total": {
+          "chosen": 162.0,
+          "blind": 176.75,
+          "oracle": 465,
+          "choices": 732
+        },
+        "gain_percent": -8.345120226308344,
+        "paired_gain_percent_interval": [
+          -20.334261838440113,
+          4.53857791225416
+        ]
+      },
+      "840": {
+        "total": {
+          "chosen": 1174.75,
+          "blind": 1174.75,
+          "oracle": 1966,
+          "choices": 0
+        },
+        "gain_percent": 0.0,
+        "paired_gain_percent_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "moduli": [
+      {
+        "n": 32899,
+        "scores": {
+          "territory": {
+            "chosen": 9.0,
+            "blind": 9.0,
+            "oracle": 18,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 3.0,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 26.5,
+            "blind": 26.5,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 33221,
+        "scores": {
+          "territory": {
+            "chosen": 3.0,
+            "blind": 7.25,
+            "oracle": 17,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 4.0,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 23.5,
+            "blind": 23.5,
+            "oracle": 46,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 34189,
+        "scores": {
+          "territory": {
+            "chosen": 8.0,
+            "blind": 11.0,
+            "oracle": 20,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 3.0,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 22.75,
+            "blind": 22.75,
+            "oracle": 36,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 35723,
+        "scores": {
+          "territory": {
+            "chosen": 14.0,
+            "blind": 12.0,
+            "oracle": 20,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 5.0,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 30.0,
+            "blind": 30.0,
+            "oracle": 39,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 38021,
+        "scores": {
+          "territory": {
+            "chosen": 9.0,
+            "blind": 11.0,
+            "oracle": 25,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 4.0,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 18.5,
+            "blind": 18.5,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 38243,
+        "scores": {
+          "territory": {
+            "chosen": 17.0,
+            "blind": 16.25,
+            "oracle": 30,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 6.0,
+            "oracle": 13,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 30.5,
+            "blind": 30.5,
+            "oracle": 47,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 39271,
+        "scores": {
+          "territory": {
+            "chosen": 17.0,
+            "blind": 13.5,
+            "oracle": 26,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 5.0,
+            "oracle": 11,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 27.5,
+            "blind": 27.5,
+            "oracle": 37,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 42547,
+        "scores": {
+          "territory": {
+            "chosen": 14.0,
+            "blind": 15.5,
+            "oracle": 23,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 3.5,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 27.25,
+            "blind": 27.25,
+            "oracle": 39,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 43259,
+        "scores": {
+          "territory": {
+            "chosen": 10.0,
+            "blind": 11.75,
+            "oracle": 22,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 3.75,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 26.0,
+            "blind": 26.0,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 44431,
+        "scores": {
+          "territory": {
+            "chosen": 13.0,
+            "blind": 15.75,
+            "oracle": 29,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 3.75,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 29.25,
+            "blind": 29.25,
+            "oracle": 38,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 44719,
+        "scores": {
+          "territory": {
+            "chosen": 18.0,
+            "blind": 14.5,
+            "oracle": 28,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 4.5,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.25,
+            "blind": 28.25,
+            "oracle": 47,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 44969,
+        "scores": {
+          "territory": {
+            "chosen": 11.0,
+            "blind": 12.0,
+            "oracle": 20,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 2.75,
+            "oracle": 6,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 19.25,
+            "blind": 19.25,
+            "oracle": 25,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 46517,
+        "scores": {
+          "territory": {
+            "chosen": 16.0,
+            "blind": 14.25,
+            "oracle": 17,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 3.5,
+            "oracle": 7,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.0,
+            "blind": 28.0,
+            "oracle": 32,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 46537,
+        "scores": {
+          "territory": {
+            "chosen": 12.5,
+            "blind": 17.25,
+            "oracle": 27,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 5.0,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 29.25,
+            "blind": 29.25,
+            "oracle": 47,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 47077,
+        "scores": {
+          "territory": {
+            "chosen": 12.0,
+            "blind": 14.5,
+            "oracle": 26,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 3.5,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 30.5,
+            "blind": 30.5,
+            "oracle": 47,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 47261,
+        "scores": {
+          "territory": {
+            "chosen": 12.5,
+            "blind": 15.75,
+            "oracle": 32,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 2.25,
+            "oracle": 7,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 29.25,
+            "blind": 29.25,
+            "oracle": 44,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 50137,
+        "scores": {
+          "territory": {
+            "chosen": 17.0,
+            "blind": 14.25,
+            "oracle": 27,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 2.75,
+            "oracle": 7,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 21.5,
+            "blind": 21.5,
+            "oracle": 33,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 51379,
+        "scores": {
+          "territory": {
+            "chosen": 15.0,
+            "blind": 15.5,
+            "oracle": 27,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.5,
+            "blind": 4.5,
+            "oracle": 11,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 31.0,
+            "blind": 31.0,
+            "oracle": 47,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 53111,
+        "scores": {
+          "territory": {
+            "chosen": 20.0,
+            "blind": 17.25,
+            "oracle": 33,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 6.5,
+            "oracle": 17,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 27.25,
+            "blind": 27.25,
+            "oracle": 43,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 54149,
+        "scores": {
+          "territory": {
+            "chosen": 21.0,
+            "blind": 19.25,
+            "oracle": 29,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 4.75,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.25,
+            "blind": 28.25,
+            "oracle": 34,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 55963,
+        "scores": {
+          "territory": {
+            "chosen": 9.0,
+            "blind": 14.0,
+            "oracle": 24,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 4.0,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.75,
+            "blind": 28.75,
+            "oracle": 45,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 56153,
+        "scores": {
+          "territory": {
+            "chosen": 30.0,
+            "blind": 32.75,
+            "oracle": 40,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 6.25,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 44.75,
+            "blind": 44.75,
+            "oracle": 50,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 56549,
+        "scores": {
+          "territory": {
+            "chosen": 29.0,
+            "blind": 20.5,
+            "oracle": 34,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 4.5,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 26.0,
+            "blind": 26.0,
+            "oracle": 36,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 59251,
+        "scores": {
+          "territory": {
+            "chosen": 27.0,
+            "blind": 22.0,
+            "oracle": 35,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 4.5,
+            "oracle": 11,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 30.0,
+            "blind": 30.0,
+            "oracle": 47,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 61423,
+        "scores": {
+          "territory": {
+            "chosen": 22.0,
+            "blind": 25.75,
+            "oracle": 47,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 3.5,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 39.0,
+            "blind": 39.0,
+            "oracle": 58,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 61517,
+        "scores": {
+          "territory": {
+            "chosen": 20.0,
+            "blind": 21.25,
+            "oracle": 37,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 4.0,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.5,
+            "blind": 28.5,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 63893,
+        "scores": {
+          "territory": {
+            "chosen": 20.0,
+            "blind": 26.5,
+            "oracle": 43,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 4.5,
+            "oracle": 11,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.5,
+            "blind": 28.5,
+            "oracle": 42,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 64349,
+        "scores": {
+          "territory": {
+            "chosen": 19.0,
+            "blind": 22.0,
+            "oracle": 29,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.5,
+            "blind": 4.75,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 27.5,
+            "blind": 27.5,
+            "oracle": 41,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 64829,
+        "scores": {
+          "territory": {
+            "chosen": 20.0,
+            "blind": 21.5,
+            "oracle": 27,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 3.25,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 29.0,
+            "blind": 29.0,
+            "oracle": 38,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 65207,
+        "scores": {
+          "territory": {
+            "chosen": 27.0,
+            "blind": 24.5,
+            "oracle": 37,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 3.5,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.75,
+            "blind": 28.75,
+            "oracle": 39,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 65339,
+        "scores": {
+          "territory": {
+            "chosen": 16.0,
+            "blind": 21.75,
+            "oracle": 36,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 5.0,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 27.25,
+            "blind": 27.25,
+            "oracle": 49,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 65473,
+        "scores": {
+          "territory": {
+            "chosen": 21.0,
+            "blind": 17.75,
+            "oracle": 41,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 3.75,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 27.25,
+            "blind": 27.25,
+            "oracle": 42,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 557833,
+        "scores": {
+          "territory": {
+            "chosen": 68.0,
+            "blind": 65.75,
+            "oracle": 98,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 12.25,
+            "blind": 12.25,
+            "oracle": 25,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 567311,
+        "scores": {
+          "territory": {
+            "chosen": 49.0,
+            "blind": 53.25,
+            "oracle": 65,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.75,
+            "blind": 6.75,
+            "oracle": 15,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 596681,
+        "scores": {
+          "territory": {
+            "chosen": 40.0,
+            "blind": 44.25,
+            "oracle": 60,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.5,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.75,
+            "blind": 6.75,
+            "oracle": 14,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 601229,
+        "scores": {
+          "territory": {
+            "chosen": 52.0,
+            "blind": 49.0,
+            "oracle": 67,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.75,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.25,
+            "blind": 9.25,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 648883,
+        "scores": {
+          "territory": {
+            "chosen": 48.0,
+            "blind": 60.0,
+            "oracle": 92,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.0,
+            "blind": 7.0,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 668113,
+        "scores": {
+          "territory": {
+            "chosen": 63.0,
+            "blind": 60.0,
+            "oracle": 81,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.5,
+            "blind": 8.5,
+            "oracle": 19,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 674969,
+        "scores": {
+          "territory": {
+            "chosen": 61.0,
+            "blind": 57.25,
+            "oracle": 79,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.25,
+            "blind": 6.25,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 675007,
+        "scores": {
+          "territory": {
+            "chosen": 59.0,
+            "blind": 53.5,
+            "oracle": 78,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.5,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.0,
+            "blind": 9.0,
+            "oracle": 20,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 677921,
+        "scores": {
+          "territory": {
+            "chosen": 53.0,
+            "blind": 48.25,
+            "oracle": 69,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.25,
+            "blind": 4.25,
+            "oracle": 10,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 684701,
+        "scores": {
+          "territory": {
+            "chosen": 42.0,
+            "blind": 49.0,
+            "oracle": 71,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.0,
+            "blind": 4.0,
+            "oracle": 8,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 701513,
+        "scores": {
+          "territory": {
+            "chosen": 50.0,
+            "blind": 54.25,
+            "oracle": 76,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.75,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.5,
+            "blind": 6.5,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 712529,
+        "scores": {
+          "territory": {
+            "chosen": 65.0,
+            "blind": 58.25,
+            "oracle": 77,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.5,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.5,
+            "blind": 5.5,
+            "oracle": 12,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 753199,
+        "scores": {
+          "territory": {
+            "chosen": 53.0,
+            "blind": 51.25,
+            "oracle": 68,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.25,
+            "blind": 7.25,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 774937,
+        "scores": {
+          "territory": {
+            "chosen": 76.0,
+            "blind": 69.0,
+            "oracle": 91,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.25,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.75,
+            "blind": 7.75,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 786193,
+        "scores": {
+          "territory": {
+            "chosen": 44.0,
+            "blind": 56.75,
+            "oracle": 76,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.75,
+            "oracle": 6,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.25,
+            "blind": 7.25,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 794083,
+        "scores": {
+          "territory": {
+            "chosen": 77.0,
+            "blind": 75.25,
+            "oracle": 87,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.75,
+            "blind": 8.75,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 827137,
+        "scores": {
+          "territory": {
+            "chosen": 69.0,
+            "blind": 67.0,
+            "oracle": 93,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.0,
+            "blind": 4.0,
+            "oracle": 10,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 829897,
+        "scores": {
+          "territory": {
+            "chosen": 53.0,
+            "blind": 51.5,
+            "oracle": 67,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 1.25,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.0,
+            "blind": 5.0,
+            "oracle": 11,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 861313,
+        "scores": {
+          "territory": {
+            "chosen": 66.0,
+            "blind": 71.75,
+            "oracle": 97,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.75,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.75,
+            "blind": 5.75,
+            "oracle": 11,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 865883,
+        "scores": {
+          "territory": {
+            "chosen": 72.0,
+            "blind": 72.25,
+            "oracle": 96,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.25,
+            "blind": 5.25,
+            "oracle": 15,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 926791,
+        "scores": {
+          "territory": {
+            "chosen": 62.0,
+            "blind": 73.0,
+            "oracle": 90,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.25,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.5,
+            "blind": 6.5,
+            "oracle": 14,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 931081,
+        "scores": {
+          "territory": {
+            "chosen": 80.0,
+            "blind": 77.0,
+            "oracle": 86,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.0,
+            "blind": 8.0,
+            "oracle": 15,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 945433,
+        "scores": {
+          "territory": {
+            "chosen": 58.0,
+            "blind": 57.0,
+            "oracle": 62,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.5,
+            "blind": 4.5,
+            "oracle": 8,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 956677,
+        "scores": {
+          "territory": {
+            "chosen": 86.0,
+            "blind": 81.0,
+            "oracle": 132,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.75,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.5,
+            "blind": 8.5,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 971797,
+        "scores": {
+          "territory": {
+            "chosen": 70.0,
+            "blind": 68.5,
+            "oracle": 87,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.25,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.75,
+            "blind": 5.75,
+            "oracle": 15,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 986611,
+        "scores": {
+          "territory": {
+            "chosen": 81.0,
+            "blind": 79.75,
+            "oracle": 110,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.25,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.0,
+            "blind": 9.0,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 995039,
+        "scores": {
+          "territory": {
+            "chosen": 74.0,
+            "blind": 82.25,
+            "oracle": 111,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.5,
+            "blind": 6.5,
+            "oracle": 17,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 1022999,
+        "scores": {
+          "territory": {
+            "chosen": 86.0,
+            "blind": 87.5,
+            "oracle": 116,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.0,
+            "blind": 5.0,
+            "oracle": 12,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 1038053,
+        "scores": {
+          "territory": {
+            "chosen": 81.0,
+            "blind": 85.25,
+            "oracle": 112,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.75,
+            "blind": 7.75,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 1038859,
+        "scores": {
+          "territory": {
+            "chosen": 75.0,
+            "blind": 81.0,
+            "oracle": 114,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.25,
+            "blind": 4.25,
+            "oracle": 11,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 1041193,
+        "scores": {
+          "territory": {
+            "chosen": 86.0,
+            "blind": 80.25,
+            "oracle": 98,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.5,
+            "oracle": 6,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.75,
+            "blind": 7.75,
+            "oracle": 17,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 1046429,
+        "scores": {
+          "territory": {
+            "chosen": 94.0,
+            "blind": 91.5,
+            "oracle": 99,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.0,
+            "blind": 6.0,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 8435393,
+        "scores": {
+          "territory": {
+            "chosen": 429.0,
+            "blind": 429.75,
+            "oracle": 432,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.0,
+            "blind": 4.0,
+            "oracle": 8,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 8602453,
+        "scores": {
+          "territory": {
+            "chosen": 177.5,
+            "blind": 163.0,
+            "oracle": 197,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.25,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 8631827,
+        "scores": {
+          "territory": {
+            "chosen": 242.0,
+            "blind": 237.25,
+            "oracle": 251,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.0,
+            "blind": 4.0,
+            "oracle": 11,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 8767013,
+        "scores": {
+          "territory": {
+            "chosen": 174.25,
+            "blind": 174.5,
+            "oracle": 192,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 8849777,
+        "scores": {
+          "territory": {
+            "chosen": 145.0,
+            "blind": 165.0,
+            "oracle": 208,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9152309,
+        "scores": {
+          "territory": {
+            "chosen": 194.0,
+            "blind": 198.0,
+            "oracle": 223,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9426569,
+        "scores": {
+          "territory": {
+            "chosen": 172.5,
+            "blind": 174.75,
+            "oracle": 223,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9654971,
+        "scores": {
+          "territory": {
+            "chosen": 185.75,
+            "blind": 189.25,
+            "oracle": 229,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 2.25,
+            "blind": 2.25,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10433957,
+        "scores": {
+          "territory": {
+            "chosen": 230.0,
+            "blind": 214.5,
+            "oracle": 270,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10586561,
+        "scores": {
+          "territory": {
+            "chosen": 243.25,
+            "blind": 211.0,
+            "oracle": 265,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 3.25,
+            "blind": 3.25,
+            "oracle": 8,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10774633,
+        "scores": {
+          "territory": {
+            "chosen": 168.0,
+            "blind": 168.0,
+            "oracle": 168,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.25,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11009221,
+        "scores": {
+          "territory": {
+            "chosen": 213.5,
+            "blind": 211.25,
+            "oracle": 264,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11347043,
+        "scores": {
+          "territory": {
+            "chosen": 236.25,
+            "blind": 232.0,
+            "oracle": 279,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 0.5,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11518873,
+        "scores": {
+          "territory": {
+            "chosen": 175.5,
+            "blind": 181.75,
+            "oracle": 219,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11767177,
+        "scores": {
+          "territory": {
+            "chosen": 237.5,
+            "blind": 217.75,
+            "oracle": 277,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 0.5,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 12214487,
+        "scores": {
+          "territory": {
+            "chosen": 260.5,
+            "blind": 257.0,
+            "oracle": 289,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.25,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 12703673,
+        "scores": {
+          "territory": {
+            "chosen": 248.75,
+            "blind": 241.0,
+            "oracle": 299,
+            "choices": 5
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 5
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 12852247,
+        "scores": {
+          "territory": {
+            "chosen": 284.0,
+            "blind": 277.25,
+            "oracle": 310,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.25,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 12867653,
+        "scores": {
+          "territory": {
+            "chosen": 242.0,
+            "blind": 260.5,
+            "oracle": 295,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 13552481,
+        "scores": {
+          "territory": {
+            "chosen": 270.0,
+            "blind": 281.5,
+            "oracle": 319,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 2.75,
+            "blind": 2.75,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 13567259,
+        "scores": {
+          "territory": {
+            "chosen": 271.0,
+            "blind": 263.25,
+            "oracle": 318,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 2.75,
+            "blind": 2.75,
+            "oracle": 9,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 13821089,
+        "scores": {
+          "territory": {
+            "chosen": 280.75,
+            "blind": 277.75,
+            "oracle": 331,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.5,
+            "blind": 0.5,
+            "oracle": 1,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14045987,
+        "scores": {
+          "territory": {
+            "chosen": 252.25,
+            "blind": 273.25,
+            "oracle": 333,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14157281,
+        "scores": {
+          "territory": {
+            "chosen": 304.75,
+            "blind": 307.0,
+            "oracle": 316,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 1.5,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14181241,
+        "scores": {
+          "territory": {
+            "chosen": 338.25,
+            "blind": 349.5,
+            "oracle": 379,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14485187,
+        "scores": {
+          "territory": {
+            "chosen": 309.25,
+            "blind": 297.25,
+            "oracle": 353,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14537113,
+        "scores": {
+          "territory": {
+            "chosen": 306.25,
+            "blind": 304.0,
+            "oracle": 310,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14543047,
+        "scores": {
+          "territory": {
+            "chosen": 472.0,
+            "blind": 472.5,
+            "oracle": 485,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 3.0,
+            "blind": 3.0,
+            "oracle": 8,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 15384419,
+        "scores": {
+          "territory": {
+            "chosen": 261.25,
+            "blind": 287.0,
+            "oracle": 358,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 15940493,
+        "scores": {
+          "territory": {
+            "chosen": 296.0,
+            "blind": 297.0,
+            "oracle": 337,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 16361297,
+        "scores": {
+          "territory": {
+            "chosen": 290.0,
+            "blind": 274.25,
+            "oracle": 341,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 16756711,
+        "scores": {
+          "territory": {
+            "chosen": 308.25,
+            "blind": 320.25,
+            "oracle": 366,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 2.25,
+            "blind": 2.25,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      }
+    ]
+  },
+  "replication": {
+    "summary": {
+      "territory": {
+        "total": {
+          "chosen": 10479.5,
+          "blind": 10502.75,
+          "oracle": 12603,
+          "choices": 738
+        },
+        "gain_percent": -0.22137059341601484,
+        "paired_gain_percent_interval": [
+          -1.44706778370145,
+          1.052777713505626
+        ]
+      },
+      "128": {
+        "total": {
+          "chosen": 222.5,
+          "blind": 202.75,
+          "oracle": 478,
+          "choices": 739
+        },
+        "gain_percent": 9.741060419235502,
+        "paired_gain_percent_interval": [
+          -0.1290322580645209,
+          19.696969696969703
+        ]
+      },
+      "840": {
+        "total": {
+          "chosen": 1282.5,
+          "blind": 1282.5,
+          "oracle": 1973,
+          "choices": 0
+        },
+        "gain_percent": 0.0,
+        "paired_gain_percent_interval": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "moduli": [
+      {
+        "n": 33227,
+        "scores": {
+          "territory": {
+            "chosen": 18.0,
+            "blind": 17.75,
+            "oracle": 21,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 6.75,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 45.25,
+            "blind": 45.25,
+            "oracle": 48,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 33667,
+        "scores": {
+          "territory": {
+            "chosen": 17.0,
+            "blind": 14.5,
+            "oracle": 21,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 3.0,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 33.0,
+            "blind": 33.0,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 33673,
+        "scores": {
+          "territory": {
+            "chosen": 15.0,
+            "blind": 15.0,
+            "oracle": 20,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 4.75,
+            "oracle": 7,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 35.25,
+            "blind": 35.25,
+            "oracle": 39,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 36853,
+        "scores": {
+          "territory": {
+            "chosen": 14.0,
+            "blind": 12.25,
+            "oracle": 23,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 3.0,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 25.25,
+            "blind": 25.25,
+            "oracle": 37,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 36863,
+        "scores": {
+          "territory": {
+            "chosen": 10.0,
+            "blind": 10.0,
+            "oracle": 19,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 8.0,
+            "blind": 5.0,
+            "oracle": 11,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 26.5,
+            "blind": 26.5,
+            "oracle": 49,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 37399,
+        "scores": {
+          "territory": {
+            "chosen": 12.0,
+            "blind": 12.25,
+            "oracle": 23,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 3.5,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 29.0,
+            "blind": 29.0,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 38191,
+        "scores": {
+          "territory": {
+            "chosen": 17.0,
+            "blind": 17.75,
+            "oracle": 24,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 5.5,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 36.75,
+            "blind": 36.75,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 38503,
+        "scores": {
+          "territory": {
+            "chosen": 11.0,
+            "blind": 11.5,
+            "oracle": 15,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 3.75,
+            "oracle": 7,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 24.5,
+            "blind": 24.5,
+            "oracle": 26,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 38579,
+        "scores": {
+          "territory": {
+            "chosen": 14.5,
+            "blind": 14.25,
+            "oracle": 32,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 5.75,
+            "oracle": 14,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 33.25,
+            "blind": 33.25,
+            "oracle": 56,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 39713,
+        "scores": {
+          "territory": {
+            "chosen": 12.0,
+            "blind": 11.0,
+            "oracle": 15,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 3.5,
+            "oracle": 7,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 19.75,
+            "blind": 19.75,
+            "oracle": 25,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 40247,
+        "scores": {
+          "territory": {
+            "chosen": 17.5,
+            "blind": 16.75,
+            "oracle": 30,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 3.0,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 29.75,
+            "blind": 29.75,
+            "oracle": 43,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 40349,
+        "scores": {
+          "territory": {
+            "chosen": 31.0,
+            "blind": 30.75,
+            "oracle": 32,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 11.0,
+            "blind": 10.5,
+            "oracle": 13,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 64.5,
+            "blind": 64.5,
+            "oracle": 66,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 41891,
+        "scores": {
+          "territory": {
+            "chosen": 13.0,
+            "blind": 16.75,
+            "oracle": 28,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 4.75,
+            "oracle": 11,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 36.75,
+            "blind": 36.75,
+            "oracle": 47,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 42167,
+        "scores": {
+          "territory": {
+            "chosen": 12.0,
+            "blind": 11.0,
+            "oracle": 18,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 4.75,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 22.5,
+            "blind": 22.5,
+            "oracle": 28,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 42173,
+        "scores": {
+          "territory": {
+            "chosen": 4.0,
+            "blind": 10.0,
+            "oracle": 20,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 5.75,
+            "oracle": 13,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 27.25,
+            "blind": 27.25,
+            "oracle": 43,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 42233,
+        "scores": {
+          "territory": {
+            "chosen": 11.0,
+            "blind": 15.75,
+            "oracle": 37,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 4.25,
+            "oracle": 9,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.5,
+            "blind": 28.5,
+            "oracle": 49,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 42869,
+        "scores": {
+          "territory": {
+            "chosen": 17.0,
+            "blind": 14.5,
+            "oracle": 23,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 3.5,
+            "oracle": 7,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 20.25,
+            "blind": 20.25,
+            "oracle": 36,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 43739,
+        "scores": {
+          "territory": {
+            "chosen": 18.0,
+            "blind": 17.5,
+            "oracle": 19,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 5.25,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 33.75,
+            "blind": 33.75,
+            "oracle": 38,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 43811,
+        "scores": {
+          "territory": {
+            "chosen": 12.0,
+            "blind": 14.5,
+            "oracle": 29,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 8.0,
+            "blind": 6.0,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 36.25,
+            "blind": 36.25,
+            "oracle": 57,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 44117,
+        "scores": {
+          "territory": {
+            "chosen": 13.0,
+            "blind": 12.25,
+            "oracle": 20,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 4.25,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 22.5,
+            "blind": 22.5,
+            "oracle": 36,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 45649,
+        "scores": {
+          "territory": {
+            "chosen": 15.0,
+            "blind": 19.0,
+            "oracle": 33,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 4.75,
+            "oracle": 11,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 31.25,
+            "blind": 31.25,
+            "oracle": 49,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 46129,
+        "scores": {
+          "territory": {
+            "chosen": 15.0,
+            "blind": 15.25,
+            "oracle": 31,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 6.5,
+            "oracle": 13,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 25.5,
+            "blind": 25.5,
+            "oracle": 40,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 47959,
+        "scores": {
+          "territory": {
+            "chosen": 17.0,
+            "blind": 16.0,
+            "oracle": 25,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 4.0,
+            "blind": 6.0,
+            "oracle": 13,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 34.25,
+            "blind": 34.25,
+            "oracle": 37,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 48443,
+        "scores": {
+          "territory": {
+            "chosen": 18.0,
+            "blind": 17.75,
+            "oracle": 27,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 5.25,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 30.25,
+            "blind": 30.25,
+            "oracle": 39,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 49141,
+        "scores": {
+          "territory": {
+            "chosen": 24.0,
+            "blind": 24.25,
+            "oracle": 25,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 6.0,
+            "blind": 6.0,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 42.75,
+            "blind": 42.75,
+            "oracle": 46,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 50629,
+        "scores": {
+          "territory": {
+            "chosen": 34.0,
+            "blind": 31.25,
+            "oracle": 40,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 12.0,
+            "blind": 8.0,
+            "oracle": 16,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 51.25,
+            "blind": 51.25,
+            "oracle": 55,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 52303,
+        "scores": {
+          "territory": {
+            "chosen": 13.0,
+            "blind": 16.5,
+            "oracle": 27,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 4.25,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 30.25,
+            "blind": 30.25,
+            "oracle": 42,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 54053,
+        "scores": {
+          "territory": {
+            "chosen": 22.0,
+            "blind": 17.25,
+            "oracle": 33,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 4.75,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 25.5,
+            "blind": 25.5,
+            "oracle": 37,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 60227,
+        "scores": {
+          "territory": {
+            "chosen": 16.0,
+            "blind": 18.0,
+            "oracle": 25,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 5.0,
+            "blind": 4.0,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 25.75,
+            "blind": 25.75,
+            "oracle": 35,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 60323,
+        "scores": {
+          "territory": {
+            "chosen": 12.0,
+            "blind": 20.75,
+            "oracle": 33,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 7.0,
+            "blind": 5.5,
+            "oracle": 10,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 28.25,
+            "blind": 28.25,
+            "oracle": 42,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 62059,
+        "scores": {
+          "territory": {
+            "chosen": 20.0,
+            "blind": 21.25,
+            "oracle": 33,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 5.25,
+            "oracle": 12,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 25.25,
+            "blind": 25.25,
+            "oracle": 41,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 62879,
+        "scores": {
+          "territory": {
+            "chosen": 23.0,
+            "blind": 20.75,
+            "oracle": 31,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 3.0,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 34.5,
+            "blind": 34.5,
+            "oracle": 48,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 559063,
+        "scores": {
+          "territory": {
+            "chosen": 51.0,
+            "blind": 58.25,
+            "oracle": 75,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.75,
+            "oracle": 6,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.75,
+            "blind": 8.75,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 598901,
+        "scores": {
+          "territory": {
+            "chosen": 36.0,
+            "blind": 43.5,
+            "oracle": 63,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.0,
+            "blind": 4.0,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 617581,
+        "scores": {
+          "territory": {
+            "chosen": 54.0,
+            "blind": 51.5,
+            "oracle": 60,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.25,
+            "blind": 8.25,
+            "oracle": 14,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 629501,
+        "scores": {
+          "territory": {
+            "chosen": 34.0,
+            "blind": 33.5,
+            "oracle": 41,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.25,
+            "blind": 6.25,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 647701,
+        "scores": {
+          "territory": {
+            "chosen": 54.0,
+            "blind": 55.0,
+            "oracle": 70,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.5,
+            "blind": 5.5,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 655679,
+        "scores": {
+          "territory": {
+            "chosen": 53.0,
+            "blind": 56.5,
+            "oracle": 73,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.25,
+            "blind": 4.25,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 659293,
+        "scores": {
+          "territory": {
+            "chosen": 64.0,
+            "blind": 51.75,
+            "oracle": 77,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.75,
+            "blind": 6.75,
+            "oracle": 14,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 680957,
+        "scores": {
+          "territory": {
+            "chosen": 72.0,
+            "blind": 64.0,
+            "oracle": 80,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.25,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.0,
+            "blind": 7.0,
+            "oracle": 15,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 724819,
+        "scores": {
+          "territory": {
+            "chosen": 53.5,
+            "blind": 52.0,
+            "oracle": 72,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.25,
+            "blind": 4.25,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 742303,
+        "scores": {
+          "territory": {
+            "chosen": 82.0,
+            "blind": 84.75,
+            "oracle": 93,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.0,
+            "blind": 9.0,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 783221,
+        "scores": {
+          "territory": {
+            "chosen": 64.0,
+            "blind": 57.5,
+            "oracle": 77,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.5,
+            "blind": 6.5,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 802889,
+        "scores": {
+          "territory": {
+            "chosen": 79.0,
+            "blind": 80.5,
+            "oracle": 89,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 2.0,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.25,
+            "blind": 9.25,
+            "oracle": 17,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 808403,
+        "scores": {
+          "territory": {
+            "chosen": 54.0,
+            "blind": 60.5,
+            "oracle": 78,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.0,
+            "blind": 8.0,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 809537,
+        "scores": {
+          "territory": {
+            "chosen": 60.0,
+            "blind": 64.75,
+            "oracle": 89,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 2.0,
+            "oracle": 8,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.25,
+            "blind": 7.25,
+            "oracle": 17,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 819703,
+        "scores": {
+          "territory": {
+            "chosen": 56.0,
+            "blind": 67.75,
+            "oracle": 99,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.0,
+            "blind": 6.0,
+            "oracle": 10,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 833387,
+        "scores": {
+          "territory": {
+            "chosen": 72.0,
+            "blind": 62.0,
+            "oracle": 86,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.75,
+            "blind": 7.75,
+            "oracle": 15,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 868201,
+        "scores": {
+          "territory": {
+            "chosen": 84.0,
+            "blind": 80.75,
+            "oracle": 101,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.5,
+            "blind": 9.5,
+            "oracle": 21,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 868843,
+        "scores": {
+          "territory": {
+            "chosen": 87.0,
+            "blind": 81.75,
+            "oracle": 92,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.75,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.75,
+            "blind": 9.75,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 871307,
+        "scores": {
+          "territory": {
+            "chosen": 60.0,
+            "blind": 61.0,
+            "oracle": 86,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.25,
+            "blind": 5.25,
+            "oracle": 10,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 913403,
+        "scores": {
+          "territory": {
+            "chosen": 85.0,
+            "blind": 86.0,
+            "oracle": 112,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.5,
+            "blind": 5.5,
+            "oracle": 12,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 916207,
+        "scores": {
+          "territory": {
+            "chosen": 70.0,
+            "blind": 73.25,
+            "oracle": 92,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.25,
+            "blind": 8.25,
+            "oracle": 17,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 928229,
+        "scores": {
+          "territory": {
+            "chosen": 92.0,
+            "blind": 77.5,
+            "oracle": 103,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 2.25,
+            "oracle": 6,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.0,
+            "blind": 7.0,
+            "oracle": 14,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 931559,
+        "scores": {
+          "territory": {
+            "chosen": 76.0,
+            "blind": 82.75,
+            "oracle": 102,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.5,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 3.75,
+            "blind": 3.75,
+            "oracle": 8,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 944759,
+        "scores": {
+          "territory": {
+            "chosen": 87.0,
+            "blind": 78.5,
+            "oracle": 105,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 9.0,
+            "blind": 9.0,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 952801,
+        "scores": {
+          "territory": {
+            "chosen": 54.5,
+            "blind": 66.0,
+            "oracle": 87,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 4.25,
+            "blind": 4.25,
+            "oracle": 11,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 974069,
+        "scores": {
+          "territory": {
+            "chosen": 87.0,
+            "blind": 82.5,
+            "oracle": 106,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.0,
+            "blind": 5.0,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 978559,
+        "scores": {
+          "territory": {
+            "chosen": 62.0,
+            "blind": 73.75,
+            "oracle": 103,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 5.25,
+            "blind": 5.25,
+            "oracle": 13,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 985889,
+        "scores": {
+          "territory": {
+            "chosen": 77.0,
+            "blind": 68.0,
+            "oracle": 107,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.75,
+            "blind": 6.75,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 991847,
+        "scores": {
+          "territory": {
+            "chosen": 74.0,
+            "blind": 68.25,
+            "oracle": 95,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 7.75,
+            "blind": 7.75,
+            "oracle": 18,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 993901,
+        "scores": {
+          "territory": {
+            "chosen": 86.0,
+            "blind": 80.0,
+            "oracle": 101,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 8.5,
+            "blind": 8.5,
+            "oracle": 16,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 1002007,
+        "scores": {
+          "territory": {
+            "chosen": 62.5,
+            "blind": 62.75,
+            "oracle": 74,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 3.75,
+            "blind": 3.75,
+            "oracle": 8,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 1028513,
+        "scores": {
+          "territory": {
+            "chosen": 69.0,
+            "blind": 72.0,
+            "oracle": 96,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 6.0,
+            "blind": 6.0,
+            "oracle": 14,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 8845153,
+        "scores": {
+          "territory": {
+            "chosen": 184.75,
+            "blind": 183.75,
+            "oracle": 211,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 8850253,
+        "scores": {
+          "territory": {
+            "chosen": 173.0,
+            "blind": 172.25,
+            "oracle": 188,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 0.75,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9270089,
+        "scores": {
+          "territory": {
+            "chosen": 174.25,
+            "blind": 170.25,
+            "oracle": 181,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9467509,
+        "scores": {
+          "territory": {
+            "chosen": 182.0,
+            "blind": 191.25,
+            "oracle": 236,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9473873,
+        "scores": {
+          "territory": {
+            "chosen": 182.25,
+            "blind": 183.75,
+            "oracle": 226,
+            "choices": 5
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 5
+          },
+          "840": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9585029,
+        "scores": {
+          "territory": {
+            "chosen": 222.5,
+            "blind": 211.25,
+            "oracle": 245,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 3.75,
+            "blind": 3.75,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 9820829,
+        "scores": {
+          "territory": {
+            "chosen": 166.0,
+            "blind": 172.5,
+            "oracle": 215,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 3.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10182449,
+        "scores": {
+          "territory": {
+            "chosen": 185.75,
+            "blind": 195.0,
+            "oracle": 250,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 2.25,
+            "blind": 2.25,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10390909,
+        "scores": {
+          "territory": {
+            "chosen": 206.0,
+            "blind": 201.75,
+            "oracle": 210,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10509911,
+        "scores": {
+          "territory": {
+            "chosen": 163.75,
+            "blind": 191.5,
+            "oracle": 230,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10622999,
+        "scores": {
+          "territory": {
+            "chosen": 204.75,
+            "blind": 213.75,
+            "oracle": 268,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10795817,
+        "scores": {
+          "territory": {
+            "chosen": 198.25,
+            "blind": 193.5,
+            "oracle": 228,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 10984903,
+        "scores": {
+          "territory": {
+            "chosen": 239.75,
+            "blind": 235.5,
+            "oracle": 288,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 2.25,
+            "blind": 2.25,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11005129,
+        "scores": {
+          "territory": {
+            "chosen": 280.75,
+            "blind": 263.75,
+            "oracle": 318,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11248661,
+        "scores": {
+          "territory": {
+            "chosen": 222.0,
+            "blind": 230.0,
+            "oracle": 274,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11283247,
+        "scores": {
+          "territory": {
+            "chosen": 199.0,
+            "blind": 203.25,
+            "oracle": 234,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.5,
+            "blind": 0.75,
+            "oracle": 3,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 11937853,
+        "scores": {
+          "territory": {
+            "chosen": 225.0,
+            "blind": 232.75,
+            "oracle": 281,
+            "choices": 5
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 5
+          },
+          "840": {
+            "chosen": 1.25,
+            "blind": 1.25,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 12099169,
+        "scores": {
+          "territory": {
+            "chosen": 224.0,
+            "blind": 240.5,
+            "oracle": 275,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 2.0,
+            "blind": 2.0,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 12653087,
+        "scores": {
+          "territory": {
+            "chosen": 233.0,
+            "blind": 239.25,
+            "oracle": 261,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 13223929,
+        "scores": {
+          "territory": {
+            "chosen": 269.0,
+            "blind": 265.25,
+            "oracle": 307,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 2,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 13529669,
+        "scores": {
+          "territory": {
+            "chosen": 275.25,
+            "blind": 270.25,
+            "oracle": 317,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 13736197,
+        "scores": {
+          "territory": {
+            "chosen": 288.5,
+            "blind": 272.75,
+            "oracle": 341,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14175449,
+        "scores": {
+          "territory": {
+            "chosen": 278.0,
+            "blind": 277.25,
+            "oracle": 294,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.25,
+            "blind": 1.25,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14302697,
+        "scores": {
+          "territory": {
+            "chosen": 294.0,
+            "blind": 282.0,
+            "oracle": 315,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 2.25,
+            "blind": 2.25,
+            "oracle": 7,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14461091,
+        "scores": {
+          "territory": {
+            "chosen": 406.0,
+            "blind": 404.25,
+            "oracle": 412,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 3.5,
+            "blind": 3.5,
+            "oracle": 10,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14595751,
+        "scores": {
+          "territory": {
+            "chosen": 294.0,
+            "blind": 291.0,
+            "oracle": 332,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.5,
+            "oracle": 2,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.75,
+            "blind": 1.75,
+            "oracle": 6,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14603471,
+        "scores": {
+          "territory": {
+            "chosen": 309.0,
+            "blind": 308.5,
+            "oracle": 352,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 1.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 14907349,
+        "scores": {
+          "territory": {
+            "chosen": 320.25,
+            "blind": 323.0,
+            "oracle": 370,
+            "choices": 6
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 6
+          },
+          "840": {
+            "chosen": 1.25,
+            "blind": 1.25,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 15018061,
+        "scores": {
+          "territory": {
+            "chosen": 299.0,
+            "blind": 289.75,
+            "oracle": 333,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.25,
+            "blind": 1.25,
+            "oracle": 3,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 15289453,
+        "scores": {
+          "territory": {
+            "chosen": 305.75,
+            "blind": 303.0,
+            "oracle": 321,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.25,
+            "oracle": 1,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 16435691,
+        "scores": {
+          "territory": {
+            "chosen": 305.0,
+            "blind": 319.0,
+            "oracle": 365,
+            "choices": 8
+          },
+          "128": {
+            "chosen": 2.0,
+            "blind": 0.75,
+            "oracle": 2,
+            "choices": 8
+          },
+          "840": {
+            "chosen": 1.5,
+            "blind": 1.5,
+            "oracle": 5,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "n": 16514131,
+        "scores": {
+          "territory": {
+            "chosen": 299.5,
+            "blind": 298.75,
+            "oracle": 309,
+            "choices": 7
+          },
+          "128": {
+            "chosen": 0.0,
+            "blind": 0.0,
+            "oracle": 0,
+            "choices": 7
+          },
+          "840": {
+            "chosen": 1.0,
+            "blind": 1.0,
+            "oracle": 4,
+            "choices": 0
+          }
+        }
+      }
+    ]
+  }
+}
