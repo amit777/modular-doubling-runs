@@ -14,6 +14,8 @@ On a range of **268,435,456 exponents**, the 14-worker index built 16,384 entrie
 
 Scouts can use a relation between two sampled remainders to score several unvisited windows exactly. On fresh 20-bit inputs, 128 scouts offered a choice in 475 of 512 schedules. Dispatching a worker to the richest available window gave 584 long runs in total, versus 273.92 expected from blind choice among the same options. On 24-bit inputs, increasing the scout count from 32 to 256 raised the number of schedules with a choice from 1 to 495. The coordinator paid for 32,896 pair tests per schedule at the larger budget. [Arithmetic rule, scout scaling and RSA-100](notes/transfer-windows.md)
 
+The multi-round prototype waits for every scout’s report, updates the shared relationships, and sends each scout a fresh disjoint search window. On 24-bit inputs, four rounds with 14 scouts found 1,707 long-run starts under full feedback, 1,673 using only fresh exploratory reports for updates, and 967 with the plan frozen after the pilot. Full feedback used about sixteen times the coordinator ratio tests of the frozen plan. [Update protocol, controls and results](notes/round-feedback.md)
+
 A separate experiment asked whether shorter runs predict an unseen histogram bucket. Sixty-four scouts reduced count-estimation error, though the ten-term bucket was absent from some entire cycles. Selecting a window from its neighboring histogram gave 304 ten-term starts versus 281.5 expected by blind choice. The estimated location advantage was small and uncertain. [Histogram, held-out predictions and raw observations](notes/scout-histograms.md)
 
 ![Exact run lengths in scout and test windows, with a complete-cycle example](diagrams/scout-histograms.png)
