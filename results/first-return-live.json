@@ -1,0 +1,155 @@
+{
+  "counts": {
+    "hits": 19,
+    "distinct": 11,
+    "multiple": 1,
+    "factor": 1,
+    "switches": 17,
+    "early": 4,
+    "exhausted": 0
+  },
+  "example_messages": [
+    {
+      "sent_after_report": 8,
+      "reporter": 7,
+      "scout": 57,
+      "destination": [
+        24,
+        100
+      ],
+      "applied_after_report": 58,
+      "initial_reports_at_switch": 58
+    },
+    {
+      "sent_after_report": 16,
+      "reporter": 15,
+      "scout": 5,
+      "destination": [
+        10,
+        563
+      ],
+      "applied_after_report": 106,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 24,
+      "reporter": 23,
+      "scout": 39,
+      "destination": [
+        52,
+        333
+      ],
+      "applied_after_report": 40,
+      "initial_reports_at_switch": 40
+    },
+    {
+      "sent_after_report": 32,
+      "reporter": 31,
+      "scout": 46,
+      "destination": [
+        27,
+        119
+      ],
+      "applied_after_report": 47,
+      "initial_reports_at_switch": 47
+    },
+    {
+      "sent_after_report": 40,
+      "reporter": 39,
+      "scout": 2,
+      "destination": [
+        5,
+        262
+      ],
+      "applied_after_report": 104,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 48,
+      "reporter": 47,
+      "scout": 39,
+      "destination": [
+        35,
+        395
+      ],
+      "applied_after_report": 140,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 56,
+      "reporter": 55,
+      "scout": 46,
+      "destination": [
+        1,
+        648
+      ],
+      "applied_after_report": 147,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 64,
+      "reporter": 63,
+      "scout": 57,
+      "destination": [
+        4,
+        76
+      ],
+      "applied_after_report": 158,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 72,
+      "reporter": 71,
+      "scout": 41,
+      "destination": [
+        73,
+        179
+      ],
+      "applied_after_report": 141,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 80,
+      "reporter": 79,
+      "scout": 89,
+      "destination": [
+        10,
+        643
+      ],
+      "applied_after_report": 90,
+      "initial_reports_at_switch": 90
+    },
+    {
+      "sent_after_report": 88,
+      "reporter": 87,
+      "scout": 53,
+      "destination": [
+        68,
+        22
+      ],
+      "applied_after_report": 154,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 96,
+      "reporter": 95,
+      "scout": 89,
+      "destination": [
+        11,
+        578
+      ],
+      "applied_after_report": 190,
+      "initial_reports_at_switch": 100
+    }
+  ],
+  "interruption_check": {
+    "first_switched_scout": 39,
+    "reports_at_first_switch": 40,
+    "initial_reports_at_first_switch": 40
+  },
+  "modulus": 8845153,
+  "policy": "scaled",
+  "logical_scouts": 100,
+  "cpu_workers": 6,
+  "first_repeat_report": 140
+}

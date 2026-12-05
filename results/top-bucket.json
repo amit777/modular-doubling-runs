@@ -1,0 +1,3404 @@
+{
+  "16": {
+    "budgets": {
+      "128": {
+        "training": 471,
+        "training_moduli": 32,
+        "eligible": {
+          "schedules": 452,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 10.389589589589589,
+              "within_two": 6,
+              "window_hits": 42
+            },
+            "raw": {
+              "median_fold": 9.042883505084552,
+              "within_two": 34,
+              "window_hits": 27
+            },
+            "prior": {
+              "median_fold": 1.9995606808986672,
+              "within_two": 251,
+              "window_hits": 125
+            },
+            "trained_shape": {
+              "median_fold": 1.9997415963383938,
+              "within_two": 234,
+              "window_hits": 125
+            }
+          }
+        },
+        "common": {
+          "schedules": 1,
+          "moduli": 1,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 1.8323626425407598,
+              "within_two": 1,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 31.19949695829612,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.9977076867518218,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "trained_shape": {
+              "median_fold": 3.9980693897253565,
+              "within_two": 0,
+              "window_hits": 0
+            }
+          }
+        }
+      },
+      "512": {
+        "training": 371,
+        "training_moduli": 31,
+        "eligible": {
+          "schedules": 316,
+          "moduli": 31,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 6.06191074795726,
+              "within_two": 6,
+              "window_hits": 6
+            },
+            "raw": {
+              "median_fold": 6.052855543113102,
+              "within_two": 44,
+              "window_hits": 7
+            },
+            "prior": {
+              "median_fold": 1.4997041664767135,
+              "within_two": 195,
+              "window_hits": 157
+            },
+            "trained_shape": {
+              "median_fold": 1.4994528357108532,
+              "within_two": 188,
+              "window_hits": 137
+            }
+          }
+        },
+        "common": {
+          "schedules": 1,
+          "moduli": 1,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 1.9733136150438948,
+              "within_two": 1,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 2.019979266798605,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 2.9978455690322074,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "trained_shape": {
+              "median_fold": 2.9956489808717426,
+              "within_two": 0,
+              "window_hits": 0
+            }
+          }
+        }
+      },
+      "2048": {
+        "training": 119,
+        "training_moduli": 24,
+        "eligible": {
+          "schedules": 83,
+          "moduli": 20,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 5.886587050854041,
+              "within_two": 3,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 3.22414563840801,
+              "within_two": 22,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 1.501823569446426,
+              "within_two": 64,
+              "window_hits": 35
+            },
+            "trained_shape": {
+              "median_fold": 1.5015655963573016,
+              "within_two": 64,
+              "window_hits": 35
+            }
+          }
+        },
+        "common": {
+          "schedules": 1,
+          "moduli": 1,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 2.019979266798605,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 2.019979266798605,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 1.9981917985146915,
+              "within_two": 1,
+              "window_hits": 0
+            },
+            "trained_shape": {
+              "median_fold": 1.9981917985146915,
+              "within_two": 1,
+              "window_hits": 0
+            }
+          }
+        }
+      },
+      "8192": {
+        "training": 0,
+        "training_moduli": 0,
+        "eligible": {
+          "schedules": 1,
+          "moduli": 1,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 2.005125705564876,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 2.019979266798605,
+              "within_two": 0,
+              "window_hits": 0
+            }
+          }
+        },
+        "common": {
+          "schedules": 1,
+          "moduli": 1,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 2.005125705564876,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 2.019979266798605,
+              "within_two": 0,
+              "window_hits": 0
+            }
+          }
+        }
+      }
+    },
+    "training_moduli": [
+      33499,
+      34081,
+      34277,
+      34579,
+      37669,
+      37901,
+      38009,
+      41917,
+      45113,
+      45901,
+      46927,
+      47053,
+      47477,
+      47561,
+      48151,
+      50233,
+      50693,
+      50759,
+      51019,
+      51143,
+      51761,
+      53743,
+      55567,
+      55669,
+      58637,
+      60023,
+      60479,
+      61279,
+      61601,
+      61889,
+      63187,
+      63433
+    ],
+    "test_census": [
+      {
+        "modulus": 33227,
+        "period": 148,
+        "histogram": {
+          "16": 1,
+          "1": 40,
+          "4": 2,
+          "2": 16,
+          "3": 10,
+          "6": 2,
+          "5": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 6,
+        "runner_count": 2
+      },
+      {
+        "modulus": 33667,
+        "period": 1040,
+        "histogram": {
+          "16": 1,
+          "1": 274,
+          "3": 55,
+          "2": 146,
+          "8": 4,
+          "4": 28,
+          "5": 15,
+          "6": 10,
+          "7": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 8,
+        "runner_count": 4
+      },
+      {
+        "modulus": 33673,
+        "period": 555,
+        "histogram": {
+          "16": 1,
+          "1": 133,
+          "3": 28,
+          "4": 16,
+          "2": 75,
+          "7": 4,
+          "5": 9,
+          "6": 3,
+          "8": 1,
+          "9": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 9,
+        "runner_count": 1
+      },
+      {
+        "modulus": 36853,
+        "period": 4556,
+        "histogram": {
+          "16": 1,
+          "1": 1165,
+          "4": 117,
+          "3": 308,
+          "5": 77,
+          "2": 533,
+          "6": 37,
+          "8": 8,
+          "10": 2,
+          "7": 23,
+          "9": 6,
+          "11": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 11,
+        "runner_count": 1
+      },
+      {
+        "modulus": 36863,
+        "period": 9120,
+        "histogram": {
+          "16": 1,
+          "1": 2238,
+          "4": 285,
+          "3": 570,
+          "2": 1131,
+          "5": 151,
+          "8": 18,
+          "6": 78,
+          "7": 28,
+          "9": 8,
+          "10": 6,
+          "11": 3,
+          "14": 1,
+          "12": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 1
+      },
+      {
+        "modulus": 37399,
+        "period": 3700,
+        "histogram": {
+          "16": 1,
+          "1": 881,
+          "7": 14,
+          "3": 234,
+          "4": 117,
+          "2": 450,
+          "6": 33,
+          "5": 62,
+          "8": 7,
+          "9": 3,
+          "10": 2,
+          "11": 1,
+          "13": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 1
+      },
+      {
+        "modulus": 38191,
+        "period": 1260,
+        "histogram": {
+          "16": 1,
+          "1": 287,
+          "2": 145,
+          "3": 87,
+          "5": 17,
+          "4": 51,
+          "6": 8,
+          "9": 3,
+          "7": 2,
+          "8": 1,
+          "10": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 10,
+        "runner_count": 2
+      },
+      {
+        "modulus": 38503,
+        "period": 276,
+        "histogram": {
+          "16": 1,
+          "1": 66,
+          "2": 33,
+          "3": 19,
+          "4": 7,
+          "5": 5,
+          "6": 3
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 6,
+        "runner_count": 3
+      },
+      {
+        "modulus": 38579,
+        "period": 6364,
+        "histogram": {
+          "16": 1,
+          "1": 1589,
+          "2": 792,
+          "3": 394,
+          "5": 94,
+          "4": 207,
+          "12": 2,
+          "6": 54,
+          "8": 17,
+          "7": 20,
+          "13": 1,
+          "9": 3,
+          "10": 2,
+          "11": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 1
+      },
+      {
+        "modulus": 39713,
+        "period": 1965,
+        "histogram": {
+          "16": 1,
+          "1": 514,
+          "2": 237,
+          "3": 127,
+          "4": 63,
+          "5": 28,
+          "6": 15,
+          "8": 3,
+          "7": 8,
+          "9": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 9,
+        "runner_count": 2
+      },
+      {
+        "modulus": 40247,
+        "period": 1992,
+        "histogram": {
+          "16": 1,
+          "1": 489,
+          "2": 254,
+          "6": 22,
+          "3": 120,
+          "4": 61,
+          "5": 30,
+          "7": 4,
+          "9": 1,
+          "8": 7
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 9,
+        "runner_count": 1
+      },
+      {
+        "modulus": 40349,
+        "period": 208,
+        "histogram": {
+          "16": 1,
+          "1": 46,
+          "3": 18,
+          "2": 21,
+          "4": 4,
+          "5": 5,
+          "9": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 9,
+        "runner_count": 1
+      },
+      {
+        "modulus": 41891,
+        "period": 1296,
+        "histogram": {
+          "16": 1,
+          "1": 319,
+          "3": 78,
+          "6": 11,
+          "2": 167,
+          "4": 40,
+          "7": 4,
+          "5": 18,
+          "8": 5,
+          "9": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 9,
+        "runner_count": 1
+      },
+      {
+        "modulus": 42167,
+        "period": 6956,
+        "histogram": {
+          "16": 1,
+          "1": 1728,
+          "4": 213,
+          "2": 875,
+          "8": 14,
+          "7": 29,
+          "3": 427,
+          "5": 105,
+          "6": 65,
+          "9": 4,
+          "10": 3,
+          "11": 3
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 11,
+        "runner_count": 3
+      },
+      {
+        "modulus": 42173,
+        "period": 5220,
+        "histogram": {
+          "16": 1,
+          "1": 1302,
+          "4": 164,
+          "2": 656,
+          "3": 325,
+          "6": 45,
+          "5": 77,
+          "8": 12,
+          "7": 18,
+          "11": 2,
+          "9": 2,
+          "10": 3,
+          "12": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 12,
+        "runner_count": 1
+      },
+      {
+        "modulus": 42233,
+        "period": 3484,
+        "histogram": {
+          "16": 1,
+          "1": 869,
+          "4": 109,
+          "2": 440,
+          "7": 15,
+          "3": 221,
+          "5": 47,
+          "6": 27,
+          "9": 5,
+          "8": 5,
+          "10": 2,
+          "13": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 1
+      },
+      {
+        "modulus": 42869,
+        "period": 21222,
+        "histogram": {
+          "16": 1,
+          "1": 5293,
+          "5": 340,
+          "2": 2652,
+          "4": 661,
+          "6": 161,
+          "3": 1324,
+          "11": 8,
+          "8": 41,
+          "9": 20,
+          "7": 84,
+          "12": 3,
+          "14": 1,
+          "10": 8,
+          "13": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 1
+      },
+      {
+        "modulus": 43739,
+        "period": 380,
+        "histogram": {
+          "16": 1,
+          "2": 49,
+          "1": 95,
+          "3": 28,
+          "5": 6,
+          "4": 9,
+          "6": 2,
+          "9": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 9,
+        "runner_count": 1
+      },
+      {
+        "modulus": 43811,
+        "period": 10848,
+        "histogram": {
+          "16": 1,
+          "2": 1356,
+          "1": 2627,
+          "4": 334,
+          "3": 666,
+          "8": 30,
+          "5": 174,
+          "6": 82,
+          "7": 46,
+          "9": 9,
+          "10": 8,
+          "13": 2,
+          "14": 1,
+          "11": 2,
+          "12": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 1
+      },
+      {
+        "modulus": 44117,
+        "period": 1820,
+        "histogram": {
+          "16": 1,
+          "2": 229,
+          "1": 453,
+          "4": 54,
+          "3": 105,
+          "7": 6,
+          "5": 34,
+          "6": 17,
+          "9": 3,
+          "10": 1,
+          "11": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 11,
+        "runner_count": 1
+      },
+      {
+        "modulus": 45649,
+        "period": 11305,
+        "histogram": {
+          "16": 1,
+          "2": 1403,
+          "1": 2836,
+          "5": 174,
+          "4": 349,
+          "3": 701,
+          "8": 27,
+          "6": 93,
+          "7": 38,
+          "9": 9,
+          "11": 2,
+          "10": 7,
+          "13": 1,
+          "12": 2,
+          "14": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 2
+      },
+      {
+        "modulus": 46129,
+        "period": 7614,
+        "histogram": {
+          "16": 1,
+          "2": 972,
+          "1": 1896,
+          "3": 468,
+          "6": 61,
+          "10": 5,
+          "5": 119,
+          "4": 231,
+          "7": 30,
+          "8": 15,
+          "9": 6,
+          "12": 2,
+          "11": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 12,
+        "runner_count": 2
+      },
+      {
+        "modulus": 47959,
+        "period": 792,
+        "histogram": {
+          "16": 1,
+          "2": 106,
+          "1": 217,
+          "3": 43,
+          "5": 13,
+          "4": 16,
+          "7": 5,
+          "6": 5,
+          "8": 3
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 8,
+        "runner_count": 3
+      },
+      {
+        "modulus": 48443,
+        "period": 2400,
+        "histogram": {
+          "16": 1,
+          "2": 291,
+          "1": 597,
+          "3": 153,
+          "5": 30,
+          "4": 76,
+          "7": 10,
+          "8": 7,
+          "6": 23,
+          "10": 1,
+          "9": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 10,
+        "runner_count": 1
+      },
+      {
+        "modulus": 49141,
+        "period": 156,
+        "histogram": {
+          "16": 1,
+          "2": 28,
+          "1": 35,
+          "4": 5,
+          "3": 8,
+          "5": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 5,
+        "runner_count": 1
+      },
+      {
+        "modulus": 50629,
+        "period": 784,
+        "histogram": {
+          "16": 1,
+          "2": 97,
+          "3": 54,
+          "1": 149,
+          "8": 4,
+          "5": 13,
+          "9": 1,
+          "4": 25,
+          "6": 6,
+          "7": 3
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 9,
+        "runner_count": 1
+      },
+      {
+        "modulus": 52303,
+        "period": 4320,
+        "histogram": {
+          "16": 1,
+          "2": 531,
+          "7": 15,
+          "1": 1072,
+          "4": 141,
+          "5": 66,
+          "3": 269,
+          "6": 33,
+          "8": 12,
+          "9": 3,
+          "10": 3,
+          "13": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 13,
+        "runner_count": 1
+      },
+      {
+        "modulus": 54053,
+        "period": 8930,
+        "histogram": {
+          "16": 1,
+          "3": 566,
+          "1": 2204,
+          "2": 1105,
+          "4": 279,
+          "7": 35,
+          "6": 68,
+          "5": 145,
+          "8": 20,
+          "9": 8,
+          "11": 4,
+          "12": 1,
+          "10": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 12,
+        "runner_count": 1
+      },
+      {
+        "modulus": 60227,
+        "period": 9956,
+        "histogram": {
+          "16": 1,
+          "4": 302,
+          "2": 1267,
+          "1": 2522,
+          "3": 618,
+          "5": 158,
+          "8": 18,
+          "6": 70,
+          "9": 10,
+          "11": 1,
+          "7": 41,
+          "10": 3,
+          "13": 2,
+          "12": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 2
+      },
+      {
+        "modulus": 60323,
+        "period": 3738,
+        "histogram": {
+          "16": 1,
+          "4": 115,
+          "2": 474,
+          "1": 923,
+          "5": 58,
+          "3": 232,
+          "6": 33,
+          "8": 12,
+          "7": 10,
+          "10": 1,
+          "9": 2,
+          "13": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 1
+      },
+      {
+        "modulus": 62059,
+        "period": 10260,
+        "histogram": {
+          "16": 1,
+          "5": 168,
+          "1": 2509,
+          "3": 636,
+          "2": 1274,
+          "6": 88,
+          "4": 324,
+          "9": 11,
+          "8": 22,
+          "7": 39,
+          "11": 2,
+          "12": 1,
+          "10": 2,
+          "13": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 1
+      },
+      {
+        "modulus": 62879,
+        "period": 10396,
+        "histogram": {
+          "16": 1,
+          "5": 158,
+          "2": 1302,
+          "1": 2568,
+          "4": 302,
+          "7": 52,
+          "3": 667,
+          "8": 18,
+          "10": 2,
+          "6": 77,
+          "12": 3,
+          "11": 4,
+          "9": 14,
+          "13": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 1
+      }
+    ]
+  },
+  "20": {
+    "budgets": {
+      "128": {
+        "training": 502,
+        "training_moduli": 32,
+        "eligible": {
+          "schedules": 510,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 6.014932857859252,
+              "within_two": 60,
+              "window_hits": 4
+            },
+            "raw": {
+              "median_fold": 23.183986042217317,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.0010860983124132,
+              "within_two": 176,
+              "window_hits": 128
+            },
+            "trained_shape": {
+              "median_fold": 3.000823718077469,
+              "within_two": 161,
+              "window_hits": 48
+            }
+          }
+        },
+        "common": {
+          "schedules": 297,
+          "moduli": 30,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 4.000424260937447,
+              "within_two": 49,
+              "window_hits": 4
+            },
+            "raw": {
+              "median_fold": 12.024837195214294,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.001157230185878,
+              "within_two": 85,
+              "window_hits": 45
+            },
+            "trained_shape": {
+              "median_fold": 4.501240552935298,
+              "within_two": 79,
+              "window_hits": 17
+            }
+          }
+        }
+      },
+      "512": {
+        "training": 486,
+        "training_moduli": 32,
+        "eligible": {
+          "schedules": 508,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 6.014932857859252,
+              "within_two": 67,
+              "window_hits": 3
+            },
+            "raw": {
+              "median_fold": 14.894140627838274,
+              "within_two": 7,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.0010860983124132,
+              "within_two": 175,
+              "window_hits": 128
+            },
+            "trained_shape": {
+              "median_fold": 3.000438598004919,
+              "within_two": 173,
+              "window_hits": 110
+            }
+          }
+        },
+        "common": {
+          "schedules": 297,
+          "moduli": 30,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 3.9694279329211724,
+              "within_two": 58,
+              "window_hits": 2
+            },
+            "raw": {
+              "median_fold": 14.030752688172043,
+              "within_two": 3,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.001157230185878,
+              "within_two": 85,
+              "window_hits": 45
+            },
+            "trained_shape": {
+              "median_fold": 3.0005299589414567,
+              "within_two": 88,
+              "window_hits": 39
+            }
+          }
+        }
+      },
+      "2048": {
+        "training": 423,
+        "training_moduli": 31,
+        "eligible": {
+          "schedules": 466,
+          "moduli": 32,
+          "adjacent_sighted": 1,
+          "metrics": {
+            "smooth": {
+              "median_fold": 6.014115269750233,
+              "within_two": 58,
+              "window_hits": 2
+            },
+            "raw": {
+              "median_fold": 12.024841589861753,
+              "within_two": 20,
+              "window_hits": 1
+            },
+            "prior": {
+              "median_fold": 3.0002029361050973,
+              "within_two": 168,
+              "window_hits": 117
+            },
+            "trained_shape": {
+              "median_fold": 3.000133156057037,
+              "within_two": 167,
+              "window_hits": 134
+            }
+          }
+        },
+        "common": {
+          "schedules": 297,
+          "moduli": 30,
+          "adjacent_sighted": 1,
+          "metrics": {
+            "smooth": {
+              "median_fold": 4.008041573723855,
+              "within_two": 52,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 12.024841589861753,
+              "within_two": 3,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.000274047045812,
+              "within_two": 96,
+              "window_hits": 45
+            },
+            "trained_shape": {
+              "median_fold": 3.000207166385418,
+              "within_two": 91,
+              "window_hits": 56
+            }
+          }
+        }
+      },
+      "8192": {
+        "training": 238,
+        "training_moduli": 29,
+        "eligible": {
+          "schedules": 297,
+          "moduli": 30,
+          "adjacent_sighted": 2,
+          "metrics": {
+            "smooth": {
+              "median_fold": 3.998486702561884,
+              "within_two": 47,
+              "window_hits": 1
+            },
+            "raw": {
+              "median_fold": 5.2758782630811,
+              "within_two": 19,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 1.9998989837086134,
+              "within_two": 149,
+              "window_hits": 79
+            },
+            "trained_shape": {
+              "median_fold": 1.999968620202741,
+              "within_two": 156,
+              "window_hits": 69
+            }
+          }
+        },
+        "common": {
+          "schedules": 297,
+          "moduli": 30,
+          "adjacent_sighted": 2,
+          "metrics": {
+            "smooth": {
+              "median_fold": 3.998486702561884,
+              "within_two": 47,
+              "window_hits": 1
+            },
+            "raw": {
+              "median_fold": 5.2758782630811,
+              "within_two": 19,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 1.9998989837086134,
+              "within_two": 149,
+              "window_hits": 79
+            },
+            "trained_shape": {
+              "median_fold": 1.999968620202741,
+              "within_two": 156,
+              "window_hits": 69
+            }
+          }
+        }
+      }
+    },
+    "training_moduli": [
+      568861,
+      579233,
+      580003,
+      581593,
+      587177,
+      589079,
+      598907,
+      601343,
+      608351,
+      611861,
+      634877,
+      669593,
+      687367,
+      706609,
+      706789,
+      716141,
+      755723,
+      779917,
+      827207,
+      828353,
+      870767,
+      874849,
+      898949,
+      898991,
+      900499,
+      928567,
+      963671,
+      965873,
+      967331,
+      1005673,
+      1035911,
+      1046887
+    ],
+    "test_census": [
+      {
+        "modulus": 559063,
+        "period": 46464,
+        "histogram": {
+          "20": 1,
+          "1": 11560,
+          "8": 80,
+          "3": 2907,
+          "6": 371,
+          "2": 5752,
+          "5": 702,
+          "4": 1472,
+          "7": 209,
+          "10": 38,
+          "9": 41,
+          "12": 3,
+          "13": 5,
+          "11": 6,
+          "16": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 16,
+        "runner_count": 1
+      },
+      {
+        "modulus": 598901,
+        "period": 74664,
+        "histogram": {
+          "20": 1,
+          "1": 18552,
+          "9": 73,
+          "2": 9289,
+          "5": 1187,
+          "4": 2315,
+          "3": 4662,
+          "12": 7,
+          "6": 594,
+          "7": 308,
+          "11": 14,
+          "8": 151,
+          "14": 4,
+          "10": 36,
+          "13": 6,
+          "16": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 16,
+        "runner_count": 1
+      },
+      {
+        "modulus": 617581,
+        "period": 7700,
+        "histogram": {
+          "20": 1,
+          "1": 1861,
+          "2": 921,
+          "3": 468,
+          "11": 2,
+          "4": 257,
+          "5": 121,
+          "8": 14,
+          "6": 75,
+          "9": 12,
+          "7": 27,
+          "13": 1,
+          "10": 2,
+          "12": 1,
+          "14": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 1
+      },
+      {
+        "modulus": 629501,
+        "period": 20930,
+        "histogram": {
+          "20": 1,
+          "1": 5201,
+          "2": 2611,
+          "3": 1306,
+          "14": 1,
+          "4": 663,
+          "5": 323,
+          "7": 83,
+          "6": 182,
+          "8": 47,
+          "10": 10,
+          "9": 13,
+          "11": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 1
+      },
+      {
+        "modulus": 647701,
+        "period": 107682,
+        "histogram": {
+          "20": 1,
+          "1": 26957,
+          "3": 6705,
+          "4": 3333,
+          "5": 1728,
+          "2": 13453,
+          "7": 420,
+          "8": 217,
+          "11": 22,
+          "13": 10,
+          "6": 824,
+          "9": 100,
+          "15": 2,
+          "12": 14,
+          "10": 55,
+          "14": 4,
+          "16": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 16,
+        "runner_count": 1
+      },
+      {
+        "modulus": 655679,
+        "period": 326988,
+        "histogram": {
+          "20": 1,
+          "1": 81211,
+          "3": 20430,
+          "2": 40805,
+          "4": 10202,
+          "8": 648,
+          "6": 2560,
+          "5": 5116,
+          "17": 2,
+          "9": 336,
+          "10": 161,
+          "14": 11,
+          "7": 1315,
+          "11": 85,
+          "12": 43,
+          "15": 6,
+          "16": 3,
+          "13": 21,
+          "18": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 18,
+        "runner_count": 2
+      },
+      {
+        "modulus": 659293,
+        "period": 328814,
+        "histogram": {
+          "20": 1,
+          "1": 82204,
+          "3": 20543,
+          "2": 41108,
+          "7": 1285,
+          "4": 10277,
+          "5": 5135,
+          "6": 2570,
+          "8": 642,
+          "9": 322,
+          "10": 171,
+          "12": 37,
+          "15": 6,
+          "14": 10,
+          "13": 22,
+          "11": 69,
+          "18": 1,
+          "17": 2,
+          "16": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 18,
+        "runner_count": 1
+      },
+      {
+        "modulus": 680957,
+        "period": 28304,
+        "histogram": {
+          "20": 1,
+          "1": 7172,
+          "4": 866,
+          "2": 3560,
+          "8": 58,
+          "3": 1757,
+          "5": 431,
+          "6": 216,
+          "7": 112,
+          "10": 15,
+          "9": 21,
+          "12": 4,
+          "13": 2,
+          "11": 9,
+          "15": 2,
+          "16": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 16,
+        "runner_count": 1
+      },
+      {
+        "modulus": 724819,
+        "period": 40172,
+        "histogram": {
+          "20": 1,
+          "2": 4937,
+          "1": 9907,
+          "3": 2633,
+          "5": 607,
+          "6": 325,
+          "7": 156,
+          "4": 1282,
+          "9": 32,
+          "11": 6,
+          "8": 79,
+          "10": 19,
+          "14": 1,
+          "12": 5,
+          "17": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 1
+      },
+      {
+        "modulus": 742303,
+        "period": 11220,
+        "histogram": {
+          "20": 1,
+          "2": 1421,
+          "1": 2821,
+          "3": 702,
+          "10": 8,
+          "5": 189,
+          "4": 322,
+          "6": 82,
+          "8": 25,
+          "7": 39,
+          "9": 8,
+          "11": 5,
+          "12": 1,
+          "14": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 1
+      },
+      {
+        "modulus": 783221,
+        "period": 390726,
+        "histogram": {
+          "20": 1,
+          "2": 48840,
+          "1": 97653,
+          "3": 24417,
+          "4": 12216,
+          "6": 3046,
+          "5": 6099,
+          "7": 1542,
+          "9": 382,
+          "10": 198,
+          "8": 755,
+          "12": 41,
+          "11": 90,
+          "17": 3,
+          "13": 29,
+          "14": 11,
+          "15": 7,
+          "16": 3,
+          "18": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 18,
+        "runner_count": 1
+      },
+      {
+        "modulus": 802889,
+        "period": 7152,
+        "histogram": {
+          "20": 1,
+          "2": 856,
+          "3": 458,
+          "1": 1735,
+          "5": 119,
+          "4": 234,
+          "8": 19,
+          "6": 57,
+          "7": 26,
+          "11": 6,
+          "10": 2,
+          "9": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 11,
+        "runner_count": 6
+      },
+      {
+        "modulus": 808403,
+        "period": 403260,
+        "histogram": {
+          "20": 1,
+          "2": 50415,
+          "3": 25197,
+          "1": 100815,
+          "7": 1582,
+          "4": 12605,
+          "6": 3149,
+          "9": 399,
+          "5": 6299,
+          "8": 777,
+          "11": 98,
+          "12": 44,
+          "10": 194,
+          "13": 29,
+          "16": 3,
+          "15": 7,
+          "14": 12,
+          "19": 1,
+          "17": 3
+        },
+        "adjacent": 1,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 1
+      },
+      {
+        "modulus": 809537,
+        "period": 134606,
+        "histogram": {
+          "20": 1,
+          "2": 16644,
+          "3": 8301,
+          "1": 33832,
+          "5": 2154,
+          "4": 4274,
+          "7": 534,
+          "9": 144,
+          "11": 34,
+          "6": 1029,
+          "10": 58,
+          "8": 266,
+          "12": 20,
+          "17": 1,
+          "14": 2,
+          "13": 7,
+          "16": 1,
+          "15": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 17,
+        "runner_count": 1
+      },
+      {
+        "modulus": 819703,
+        "period": 204472,
+        "histogram": {
+          "20": 1,
+          "2": 25438,
+          "4": 6410,
+          "1": 51029,
+          "3": 12916,
+          "6": 1623,
+          "7": 792,
+          "5": 3157,
+          "8": 384,
+          "9": 198,
+          "14": 6,
+          "10": 109,
+          "15": 3,
+          "12": 19,
+          "13": 16,
+          "11": 47,
+          "16": 2,
+          "17": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 17,
+        "runner_count": 2
+      },
+      {
+        "modulus": 833387,
+        "period": 415740,
+        "histogram": {
+          "20": 1,
+          "2": 51968,
+          "5": 6510,
+          "1": 103908,
+          "6": 3245,
+          "4": 12980,
+          "3": 25984,
+          "9": 409,
+          "8": 810,
+          "7": 1626,
+          "10": 200,
+          "12": 60,
+          "13": 27,
+          "11": 89,
+          "16": 3,
+          "17": 3,
+          "15": 8,
+          "14": 11,
+          "18": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 18,
+        "runner_count": 1
+      },
+      {
+        "modulus": 868201,
+        "period": 18048,
+        "histogram": {
+          "20": 1,
+          "3": 1116,
+          "1": 4542,
+          "2": 2278,
+          "7": 69,
+          "6": 135,
+          "4": 579,
+          "5": 265,
+          "9": 16,
+          "8": 36,
+          "11": 6,
+          "12": 3,
+          "10": 10,
+          "14": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 1
+      },
+      {
+        "modulus": 868843,
+        "period": 10320,
+        "histogram": {
+          "20": 1,
+          "3": 662,
+          "1": 2548,
+          "2": 1253,
+          "4": 302,
+          "5": 173,
+          "9": 11,
+          "6": 86,
+          "8": 25,
+          "7": 36,
+          "11": 5,
+          "13": 1,
+          "10": 4,
+          "12": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 13,
+        "runner_count": 1
+      },
+      {
+        "modulus": 871307,
+        "period": 434700,
+        "histogram": {
+          "20": 1,
+          "3": 27168,
+          "1": 108675,
+          "2": 54342,
+          "6": 3393,
+          "4": 13585,
+          "5": 6790,
+          "7": 1697,
+          "8": 864,
+          "9": 410,
+          "10": 215,
+          "15": 10,
+          "11": 100,
+          "12": 55,
+          "13": 26,
+          "17": 3,
+          "16": 3,
+          "14": 11,
+          "19": 1,
+          "18": 1
+        },
+        "adjacent": 1,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 1
+      },
+      {
+        "modulus": 913403,
+        "period": 65100,
+        "histogram": {
+          "20": 1,
+          "3": 3990,
+          "2": 8127,
+          "1": 16354,
+          "4": 2049,
+          "6": 503,
+          "8": 132,
+          "5": 984,
+          "7": 280,
+          "10": 35,
+          "17": 2,
+          "9": 54,
+          "11": 19,
+          "14": 6,
+          "12": 6,
+          "13": 9
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 2
+      },
+      {
+        "modulus": 916207,
+        "period": 457100,
+        "histogram": {
+          "20": 1,
+          "3": 28821,
+          "1": 114029,
+          "4": 14305,
+          "2": 56906,
+          "7": 1820,
+          "5": 7040,
+          "9": 429,
+          "6": 3621,
+          "8": 866,
+          "10": 248,
+          "11": 107,
+          "14": 18,
+          "13": 33,
+          "12": 49,
+          "15": 4,
+          "16": 4,
+          "17": 3
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 17,
+        "runner_count": 3
+      },
+      {
+        "modulus": 928229,
+        "period": 463110,
+        "histogram": {
+          "20": 1,
+          "3": 28942,
+          "5": 7236,
+          "1": 115747,
+          "4": 14471,
+          "2": 57888,
+          "10": 228,
+          "6": 3617,
+          "7": 1809,
+          "8": 918,
+          "9": 443,
+          "11": 110,
+          "12": 56,
+          "14": 15,
+          "13": 27,
+          "15": 7,
+          "17": 2,
+          "18": 2,
+          "16": 4,
+          "19": 1
+        },
+        "adjacent": 1,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 1
+      },
+      {
+        "modulus": 931559,
+        "period": 232404,
+        "histogram": {
+          "20": 1,
+          "3": 14537,
+          "8": 448,
+          "2": 29008,
+          "6": 1827,
+          "1": 57741,
+          "4": 7234,
+          "5": 3635,
+          "7": 931,
+          "10": 117,
+          "9": 233,
+          "11": 61,
+          "12": 31,
+          "14": 13,
+          "15": 6,
+          "16": 3,
+          "13": 15,
+          "17": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 1
+      },
+      {
+        "modulus": 944759,
+        "period": 235704,
+        "histogram": {
+          "20": 1,
+          "4": 7408,
+          "1": 58568,
+          "5": 3666,
+          "3": 14695,
+          "2": 29428,
+          "10": 117,
+          "9": 241,
+          "6": 1847,
+          "8": 468,
+          "7": 925,
+          "12": 26,
+          "11": 64,
+          "14": 12,
+          "16": 3,
+          "13": 19,
+          "15": 4,
+          "17": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 2
+      },
+      {
+        "modulus": 952801,
+        "period": 79236,
+        "histogram": {
+          "20": 1,
+          "4": 2464,
+          "1": 19771,
+          "3": 4983,
+          "2": 9929,
+          "6": 609,
+          "5": 1254,
+          "8": 160,
+          "7": 296,
+          "13": 4,
+          "10": 28,
+          "9": 88,
+          "11": 15,
+          "14": 3,
+          "12": 8,
+          "16": 2,
+          "15": 2,
+          "17": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 1
+      },
+      {
+        "modulus": 974069,
+        "period": 40504,
+        "histogram": {
+          "20": 1,
+          "4": 1316,
+          "3": 2552,
+          "1": 10150,
+          "2": 5033,
+          "5": 588,
+          "7": 168,
+          "6": 303,
+          "8": 81,
+          "9": 35,
+          "10": 20,
+          "12": 6,
+          "13": 4,
+          "11": 9,
+          "14": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 2
+      },
+      {
+        "modulus": 978559,
+        "period": 244120,
+        "histogram": {
+          "20": 1,
+          "4": 7655,
+          "3": 15272,
+          "2": 30489,
+          "1": 60862,
+          "5": 3795,
+          "6": 1911,
+          "9": 230,
+          "8": 482,
+          "7": 962,
+          "10": 130,
+          "14": 8,
+          "11": 61,
+          "13": 16,
+          "17": 2,
+          "15": 4,
+          "12": 24,
+          "16": 2,
+          "18": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 18,
+        "runner_count": 1
+      },
+      {
+        "modulus": 985889,
+        "period": 245964,
+        "histogram": {
+          "20": 1,
+          "4": 7788,
+          "6": 1884,
+          "1": 61471,
+          "5": 3709,
+          "3": 15469,
+          "2": 30707,
+          "7": 955,
+          "8": 500,
+          "9": 256,
+          "14": 11,
+          "12": 25,
+          "10": 117,
+          "11": 68,
+          "15": 4,
+          "13": 14,
+          "16": 3
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 16,
+        "runner_count": 3
+      },
+      {
+        "modulus": 991847,
+        "period": 247464,
+        "histogram": {
+          "20": 1,
+          "5": 3864,
+          "1": 61610,
+          "2": 30875,
+          "3": 15488,
+          "4": 7735,
+          "7": 979,
+          "6": 1931,
+          "8": 495,
+          "13": 16,
+          "9": 252,
+          "11": 54,
+          "10": 136,
+          "17": 1,
+          "12": 25,
+          "15": 3,
+          "14": 6,
+          "18": 1,
+          "19": 1,
+          "16": 3
+        },
+        "adjacent": 1,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 1
+      },
+      {
+        "modulus": 993901,
+        "period": 99190,
+        "histogram": {
+          "20": 1,
+          "5": 1549,
+          "1": 24795,
+          "2": 12405,
+          "3": 6195,
+          "4": 3096,
+          "6": 782,
+          "8": 188,
+          "7": 387,
+          "9": 95,
+          "10": 57,
+          "11": 23,
+          "12": 7,
+          "13": 3,
+          "14": 7,
+          "17": 1,
+          "15": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 1
+      },
+      {
+        "modulus": 1002007,
+        "period": 83328,
+        "histogram": {
+          "20": 1,
+          "5": 1315,
+          "2": 10389,
+          "1": 20669,
+          "3": 5260,
+          "6": 666,
+          "4": 2651,
+          "9": 84,
+          "7": 315,
+          "8": 158,
+          "12": 12,
+          "10": 29,
+          "11": 15,
+          "16": 1,
+          "13": 4,
+          "14": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 16,
+        "runner_count": 1
+      },
+      {
+        "modulus": 1028513,
+        "period": 85540,
+        "histogram": {
+          "20": 1,
+          "6": 662,
+          "3": 5350,
+          "1": 21429,
+          "2": 10640,
+          "5": 1362,
+          "4": 2656,
+          "8": 190,
+          "7": 308,
+          "11": 16,
+          "9": 99,
+          "10": 42,
+          "13": 2,
+          "12": 9,
+          "15": 2,
+          "14": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 15,
+        "runner_count": 2
+      }
+    ]
+  },
+  "24": {
+    "budgets": {
+      "128": {
+        "training": 512,
+        "training_moduli": 32,
+        "eligible": {
+          "schedules": 512,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 10.002727162311391,
+              "within_two": 52,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 48.02932486208603,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.0001174178096286,
+              "within_two": 160,
+              "window_hits": 0
+            },
+            "trained_shape": {
+              "median_fold": 2.6667288702346226,
+              "within_two": 155,
+              "window_hits": 42
+            }
+          }
+        },
+        "common": {
+          "schedules": 484,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 8.00521485816989,
+              "within_two": 52,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 48.02932486208603,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 3.00008736022502,
+              "within_two": 152,
+              "window_hits": 0
+            },
+            "trained_shape": {
+              "median_fold": 2.6667288702346226,
+              "within_two": 148,
+              "window_hits": 39
+            }
+          }
+        }
+      },
+      "512": {
+        "training": 511,
+        "training_moduli": 32,
+        "eligible": {
+          "schedules": 512,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 10.005169783415388,
+              "within_two": 54,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 40.02144521643882,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 2.666770387889692,
+              "within_two": 144,
+              "window_hits": 80
+            },
+            "trained_shape": {
+              "median_fold": 2.999931371457897,
+              "within_two": 159,
+              "window_hits": 51
+            }
+          }
+        },
+        "common": {
+          "schedules": 484,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 8.889387096305933,
+              "within_two": 54,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 36.020354365228485,
+              "within_two": 0,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 2.6667288702346226,
+              "within_two": 139,
+              "window_hits": 72
+            },
+            "trained_shape": {
+              "median_fold": 2.999931371457897,
+              "within_two": 152,
+              "window_hits": 48
+            }
+          }
+        }
+      },
+      "2048": {
+        "training": 507,
+        "training_moduli": 32,
+        "eligible": {
+          "schedules": 510,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 9.90358751709761,
+              "within_two": 56,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 35.36215594603299,
+              "within_two": 3,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 2.6668119061911395,
+              "within_two": 143,
+              "window_hits": 79
+            },
+            "trained_shape": {
+              "median_fold": 3.333566081156137,
+              "within_two": 149,
+              "window_hits": 26
+            }
+          }
+        },
+        "common": {
+          "schedules": 484,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 9.499621047331287,
+              "within_two": 56,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 32.363879914046905,
+              "within_two": 3,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 2.6667288702346226,
+              "within_two": 139,
+              "window_hits": 72
+            },
+            "trained_shape": {
+              "median_fold": 3.333566081156137,
+              "within_two": 144,
+              "window_hits": 25
+            }
+          }
+        }
+      },
+      "8192": {
+        "training": 485,
+        "training_moduli": 32,
+        "eligible": {
+          "schedules": 484,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 9.656183663118817,
+              "within_two": 43,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 24.012625008632625,
+              "within_two": 11,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 2.6667288702346226,
+              "within_two": 139,
+              "window_hits": 72
+            },
+            "trained_shape": {
+              "median_fold": 3.00004927426341,
+              "within_two": 142,
+              "window_hits": 73
+            }
+          }
+        },
+        "common": {
+          "schedules": 484,
+          "moduli": 32,
+          "adjacent_sighted": 0,
+          "metrics": {
+            "smooth": {
+              "median_fold": 9.656183663118817,
+              "within_two": 43,
+              "window_hits": 0
+            },
+            "raw": {
+              "median_fold": 24.012625008632625,
+              "within_two": 11,
+              "window_hits": 0
+            },
+            "prior": {
+              "median_fold": 2.6667288702346226,
+              "within_two": 139,
+              "window_hits": 72
+            },
+            "trained_shape": {
+              "median_fold": 3.00004927426341,
+              "within_two": 142,
+              "window_hits": 73
+            }
+          }
+        }
+      }
+    },
+    "training_moduli": [
+      8455873,
+      8689739,
+      8748083,
+      8987599,
+      9087059,
+      9263633,
+      9764149,
+      9786797,
+      9990329,
+      10088989,
+      10948037,
+      10992517,
+      11074031,
+      11445079,
+      11602337,
+      11689463,
+      11695237,
+      11974357,
+      12097907,
+      12240359,
+      12581497,
+      12879431,
+      12944083,
+      13496789,
+      13640969,
+      14174059,
+      14355997,
+      15843007,
+      16381921,
+      16625863,
+      16688641,
+      16712569
+    ],
+    "test_census": [
+      {
+        "modulus": 8845153,
+        "period": 138112,
+        "histogram": {
+          "24": 1,
+          "1": 34531,
+          "3": 8564,
+          "2": 17394,
+          "6": 1064,
+          "5": 2114,
+          "4": 4396,
+          "7": 526,
+          "11": 33,
+          "9": 135,
+          "8": 264,
+          "10": 72,
+          "12": 15,
+          "13": 8,
+          "17": 2,
+          "14": 6,
+          "15": 3
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 2
+      },
+      {
+        "modulus": 8850253,
+        "period": 552748,
+        "histogram": {
+          "24": 1,
+          "1": 138107,
+          "3": 34401,
+          "2": 69333,
+          "5": 8708,
+          "11": 132,
+          "6": 4237,
+          "4": 17238,
+          "8": 1103,
+          "7": 2140,
+          "15": 8,
+          "9": 561,
+          "10": 281,
+          "13": 32,
+          "14": 18,
+          "16": 5,
+          "12": 65,
+          "17": 3,
+          "20": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 20,
+        "runner_count": 1
+      },
+      {
+        "modulus": 9270089,
+        "period": 289500,
+        "histogram": {
+          "24": 1,
+          "1": 72425,
+          "3": 17988,
+          "2": 36138,
+          "5": 4569,
+          "4": 9132,
+          "6": 2255,
+          "8": 544,
+          "7": 1132,
+          "12": 35,
+          "9": 283,
+          "11": 66,
+          "10": 151,
+          "13": 20,
+          "14": 3,
+          "18": 2,
+          "15": 5,
+          "16": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 18,
+        "runner_count": 2
+      },
+      {
+        "modulus": 9467509,
+        "period": 4730630,
+        "histogram": {
+          "24": 1,
+          "1": 1182658,
+          "4": 147847,
+          "2": 591341,
+          "3": 295649,
+          "5": 73910,
+          "8": 9232,
+          "7": 18479,
+          "6": 36952,
+          "9": 4651,
+          "11": 1164,
+          "10": 2283,
+          "13": 283,
+          "12": 572,
+          "15": 70,
+          "16": 40,
+          "14": 142,
+          "17": 18,
+          "19": 7,
+          "21": 3,
+          "18": 9,
+          "20": 3,
+          "22": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 22,
+        "runner_count": 1
+      },
+      {
+        "modulus": 9473873,
+        "period": 4733850,
+        "histogram": {
+          "24": 1,
+          "1": 1184030,
+          "4": 147714,
+          "2": 591235,
+          "3": 295548,
+          "5": 74412,
+          "7": 18475,
+          "6": 37051,
+          "10": 2329,
+          "8": 9259,
+          "15": 68,
+          "9": 4552,
+          "12": 615,
+          "11": 1138,
+          "14": 136,
+          "17": 19,
+          "13": 292,
+          "16": 33,
+          "21": 1,
+          "18": 9,
+          "19": 7,
+          "20": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 21,
+        "runner_count": 1
+      },
+      {
+        "modulus": 9585029,
+        "period": 1197348,
+        "histogram": {
+          "24": 1,
+          "1": 299839,
+          "10": 587,
+          "2": 149413,
+          "3": 74517,
+          "5": 18391,
+          "4": 37593,
+          "6": 9433,
+          "7": 4706,
+          "8": 2373,
+          "9": 1191,
+          "11": 299,
+          "13": 84,
+          "16": 15,
+          "12": 148,
+          "15": 22,
+          "17": 9,
+          "18": 5,
+          "14": 44,
+          "20": 1,
+          "19": 1,
+          "21": 1,
+          "22": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 22,
+        "runner_count": 1
+      },
+      {
+        "modulus": 9820829,
+        "period": 245364,
+        "histogram": {
+          "24": 1,
+          "1": 61257,
+          "2": 30632,
+          "4": 7490,
+          "7": 986,
+          "5": 3863,
+          "3": 15565,
+          "6": 1878,
+          "8": 467,
+          "9": 270,
+          "11": 62,
+          "16": 2,
+          "10": 114,
+          "12": 26,
+          "14": 6,
+          "17": 2,
+          "13": 13,
+          "15": 4
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 2
+      },
+      {
+        "modulus": 10182449,
+        "period": 2544009,
+        "histogram": {
+          "24": 1,
+          "1": 636452,
+          "2": 317378,
+          "3": 159132,
+          "5": 39707,
+          "4": 79482,
+          "10": 1255,
+          "6": 19936,
+          "9": 2491,
+          "11": 611,
+          "7": 9920,
+          "8": 4994,
+          "12": 330,
+          "13": 145,
+          "14": 76,
+          "16": 19,
+          "15": 44,
+          "19": 3,
+          "17": 8,
+          "20": 2,
+          "18": 4,
+          "21": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 21,
+        "runner_count": 2
+      },
+      {
+        "modulus": 10390909,
+        "period": 61812,
+        "histogram": {
+          "24": 1,
+          "1": 15330,
+          "3": 3924,
+          "2": 7831,
+          "4": 1922,
+          "5": 941,
+          "6": 449,
+          "7": 244,
+          "8": 122,
+          "9": 61,
+          "13": 4,
+          "10": 27,
+          "11": 23,
+          "12": 7,
+          "15": 1,
+          "14": 1,
+          "16": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 16,
+        "runner_count": 1
+      },
+      {
+        "modulus": 10509911,
+        "period": 5251596,
+        "histogram": {
+          "24": 1,
+          "1": 1310854,
+          "3": 328305,
+          "4": 164027,
+          "2": 656111,
+          "5": 82070,
+          "7": 20645,
+          "6": 41036,
+          "9": 5195,
+          "11": 1333,
+          "8": 10320,
+          "10": 2574,
+          "12": 640,
+          "13": 331,
+          "16": 36,
+          "14": 150,
+          "15": 80,
+          "17": 22,
+          "22": 2,
+          "21": 2,
+          "18": 9,
+          "19": 7,
+          "20": 3
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 22,
+        "runner_count": 2
+      },
+      {
+        "modulus": 10622999,
+        "period": 5308068,
+        "histogram": {
+          "24": 1,
+          "1": 1325382,
+          "3": 331459,
+          "2": 663337,
+          "4": 165970,
+          "5": 83115,
+          "7": 20984,
+          "6": 41359,
+          "9": 5262,
+          "8": 10347,
+          "12": 684,
+          "10": 2612,
+          "13": 308,
+          "14": 163,
+          "11": 1259,
+          "16": 34,
+          "15": 81,
+          "21": 1,
+          "17": 22,
+          "18": 7,
+          "19": 7,
+          "20": 3,
+          "22": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 22,
+        "runner_count": 2
+      },
+      {
+        "modulus": 10795817,
+        "period": 899100,
+        "histogram": {
+          "24": 1,
+          "1": 224573,
+          "4": 28012,
+          "2": 112707,
+          "5": 13988,
+          "3": 56174,
+          "6": 7055,
+          "14": 36,
+          "11": 209,
+          "7": 3502,
+          "8": 1773,
+          "9": 913,
+          "12": 103,
+          "10": 440,
+          "13": 42,
+          "15": 14,
+          "19": 2,
+          "17": 1,
+          "18": 2,
+          "16": 3
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 2
+      },
+      {
+        "modulus": 10984903,
+        "period": 1829700,
+        "histogram": {
+          "24": 1,
+          "1": 456918,
+          "5": 28504,
+          "2": 227669,
+          "3": 115216,
+          "4": 57061,
+          "6": 14268,
+          "7": 7085,
+          "8": 3603,
+          "11": 452,
+          "10": 923,
+          "9": 1794,
+          "12": 239,
+          "13": 118,
+          "14": 68,
+          "15": 37,
+          "16": 19,
+          "19": 5,
+          "17": 7,
+          "21": 2,
+          "18": 8,
+          "20": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 21,
+        "runner_count": 2
+      },
+      {
+        "modulus": 11005129,
+        "period": 687400,
+        "histogram": {
+          "24": 1,
+          "1": 171533,
+          "5": 10734,
+          "3": 42964,
+          "4": 21347,
+          "2": 86055,
+          "6": 5466,
+          "7": 2665,
+          "8": 1296,
+          "9": 684,
+          "10": 334,
+          "13": 66,
+          "11": 166,
+          "12": 90,
+          "14": 19,
+          "16": 5,
+          "15": 13,
+          "18": 4,
+          "17": 3,
+          "21": 1,
+          "19": 1
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 21,
+        "runner_count": 1
+      },
+      {
+        "modulus": 11248661,
+        "period": 234204,
+        "histogram": {
+          "24": 1,
+          "2": 29265,
+          "1": 58548,
+          "3": 14642,
+          "12": 35,
+          "5": 3659,
+          "4": 7315,
+          "8": 460,
+          "6": 1832,
+          "7": 916,
+          "10": 120,
+          "11": 51,
+          "9": 224,
+          "13": 10,
+          "14": 6,
+          "17": 2,
+          "15": 4,
+          "16": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 2
+      },
+      {
+        "modulus": 11283247,
+        "period": 1879356,
+        "histogram": {
+          "24": 1,
+          "2": 235003,
+          "1": 468812,
+          "3": 117705,
+          "4": 58793,
+          "6": 14792,
+          "7": 7411,
+          "8": 3649,
+          "5": 29217,
+          "11": 418,
+          "9": 1841,
+          "12": 208,
+          "10": 924,
+          "14": 71,
+          "15": 31,
+          "13": 111,
+          "19": 1,
+          "16": 17,
+          "18": 4,
+          "17": 9
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 1
+      },
+      {
+        "modulus": 11937853,
+        "period": 1988490,
+        "histogram": {
+          "24": 1,
+          "2": 248552,
+          "1": 497120,
+          "3": 124299,
+          "4": 62136,
+          "6": 15533,
+          "9": 1935,
+          "5": 31074,
+          "8": 3885,
+          "7": 7768,
+          "10": 973,
+          "13": 125,
+          "12": 237,
+          "11": 491,
+          "14": 61,
+          "16": 22,
+          "15": 25,
+          "17": 4,
+          "21": 1,
+          "19": 2,
+          "18": 3
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 21,
+        "runner_count": 1
+      },
+      {
+        "modulus": 12099169,
+        "period": 3023020,
+        "histogram": {
+          "24": 1,
+          "2": 378035,
+          "1": 756281,
+          "4": 94620,
+          "5": 47160,
+          "3": 187939,
+          "6": 23719,
+          "8": 5900,
+          "7": 11839,
+          "10": 1453,
+          "12": 385,
+          "9": 3046,
+          "11": 751,
+          "13": 190,
+          "14": 102,
+          "15": 37,
+          "17": 12,
+          "16": 28,
+          "18": 4,
+          "19": 5,
+          "22": 1,
+          "21": 2
+        },
+        "adjacent": 0,
+        "eligible": false,
+        "parity_excluded": false,
+        "runner_length": 22,
+        "runner_count": 1
+      },
+      {
+        "modulus": 12653087,
+        "period": 351276,
+        "histogram": {
+          "24": 1,
+          "2": 43942,
+          "3": 21981,
+          "1": 88037,
+          "5": 5408,
+          "7": 1392,
+          "4": 10980,
+          "8": 684,
+          "6": 2709,
+          "11": 85,
+          "9": 353,
+          "10": 180,
+          "12": 36,
+          "15": 5,
+          "14": 14,
+          "13": 20,
+          "16": 2,
+          "17": 3
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 3
+      },
+      {
+        "modulus": 13223929,
+        "period": 6608210,
+        "histogram": {
+          "24": 1,
+          "2": 825886,
+          "4": 206667,
+          "3": 412461,
+          "1": 1652596,
+          "8": 12953,
+          "10": 3194,
+          "5": 103084,
+          "7": 25881,
+          "6": 51600,
+          "11": 1630,
+          "9": 6490,
+          "13": 400,
+          "15": 105,
+          "12": 822,
+          "14": 220,
+          "19": 8,
+          "17": 28,
+          "18": 13,
+          "16": 58,
+          "20": 4,
+          "22": 1,
+          "21": 2,
+          "23": 1
+        },
+        "adjacent": 1,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 23,
+        "runner_count": 1
+      },
+      {
+        "modulus": 13529669,
+        "period": 563420,
+        "histogram": {
+          "24": 1,
+          "3": 35232,
+          "1": 140961,
+          "2": 70345,
+          "4": 17558,
+          "6": 4357,
+          "7": 2211,
+          "9": 536,
+          "5": 8799,
+          "8": 1149,
+          "15": 11,
+          "10": 290,
+          "12": 60,
+          "11": 133,
+          "23": 1,
+          "13": 38,
+          "21": 1,
+          "19": 1,
+          "16": 7,
+          "18": 1,
+          "14": 18
+        },
+        "adjacent": 1,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 23,
+        "runner_count": 1
+      },
+      {
+        "modulus": 13736197,
+        "period": 1716080,
+        "histogram": {
+          "24": 1,
+          "3": 107519,
+          "1": 428332,
+          "4": 53644,
+          "2": 214398,
+          "5": 26546,
+          "7": 6813,
+          "6": 13470,
+          "8": 3363,
+          "9": 1657,
+          "13": 113,
+          "10": 834,
+          "11": 430,
+          "14": 55,
+          "12": 203,
+          "16": 17,
+          "15": 30,
+          "17": 10,
+          "18": 1,
+          "20": 2,
+          "21": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 21,
+        "runner_count": 2
+      },
+      {
+        "modulus": 14175449,
+        "period": 505995,
+        "histogram": {
+          "24": 1,
+          "3": 31543,
+          "2": 62998,
+          "1": 126189,
+          "10": 249,
+          "4": 15774,
+          "7": 1974,
+          "5": 8016,
+          "6": 4011,
+          "9": 489,
+          "8": 1009,
+          "14": 18,
+          "15": 8,
+          "13": 31,
+          "12": 60,
+          "11": 138,
+          "16": 3,
+          "17": 1,
+          "19": 2,
+          "18": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 19,
+        "runner_count": 2
+      },
+      {
+        "modulus": 14302697,
+        "period": 3573780,
+        "histogram": {
+          "24": 1,
+          "3": 222916,
+          "2": 445770,
+          "1": 894339,
+          "4": 111881,
+          "6": 28035,
+          "5": 56056,
+          "9": 3473,
+          "7": 13957,
+          "10": 1733,
+          "8": 6977,
+          "14": 106,
+          "11": 868,
+          "12": 447,
+          "17": 16,
+          "15": 50,
+          "13": 226,
+          "19": 5,
+          "16": 26,
+          "18": 7,
+          "20": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 20,
+        "runner_count": 1
+      },
+      {
+        "modulus": 14461091,
+        "period": 37060,
+        "histogram": {
+          "24": 1,
+          "3": 2318,
+          "2": 4596,
+          "10": 18,
+          "1": 9185,
+          "4": 1151,
+          "5": 620,
+          "6": 289,
+          "9": 36,
+          "7": 136,
+          "12": 8,
+          "8": 74,
+          "11": 6,
+          "14": 1,
+          "13": 2,
+          "17": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 1
+      },
+      {
+        "modulus": 14595751,
+        "period": 7294052,
+        "histogram": {
+          "24": 1,
+          "3": 455970,
+          "1": 1822316,
+          "5": 114078,
+          "2": 911369,
+          "6": 56897,
+          "8": 14187,
+          "11": 1797,
+          "4": 228119,
+          "9": 7205,
+          "7": 28546,
+          "12": 881,
+          "10": 3544,
+          "13": 450,
+          "17": 30,
+          "14": 241,
+          "15": 113,
+          "16": 56,
+          "19": 9,
+          "20": 4,
+          "18": 13,
+          "22": 1,
+          "21": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": true,
+        "runner_length": 22,
+        "runner_count": 1
+      },
+      {
+        "modulus": 14603471,
+        "period": 608158,
+        "histogram": {
+          "24": 1,
+          "3": 37843,
+          "1": 151976,
+          "5": 9486,
+          "2": 76301,
+          "4": 19022,
+          "7": 2369,
+          "8": 1165,
+          "6": 4763,
+          "11": 154,
+          "9": 588,
+          "12": 81,
+          "10": 304,
+          "14": 17,
+          "13": 43,
+          "16": 2,
+          "15": 10,
+          "17": 3
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 17,
+        "runner_count": 3
+      },
+      {
+        "modulus": 14907349,
+        "period": 372484,
+        "histogram": {
+          "24": 1,
+          "3": 23079,
+          "9": 373,
+          "1": 93058,
+          "4": 11547,
+          "2": 46766,
+          "5": 5898,
+          "7": 1500,
+          "6": 2895,
+          "8": 716,
+          "12": 48,
+          "11": 101,
+          "13": 27,
+          "10": 161,
+          "16": 4,
+          "14": 15,
+          "15": 4,
+          "18": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 18,
+        "runner_count": 1
+      },
+      {
+        "modulus": 15018061,
+        "period": 1501030,
+        "histogram": {
+          "24": 1,
+          "4": 47161,
+          "1": 375190,
+          "2": 187406,
+          "3": 93646,
+          "6": 11684,
+          "5": 23569,
+          "7": 5908,
+          "8": 2876,
+          "10": 737,
+          "9": 1431,
+          "14": 50,
+          "12": 199,
+          "11": 362,
+          "16": 13,
+          "13": 79,
+          "15": 24,
+          "18": 4,
+          "17": 5,
+          "19": 2
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 2
+      },
+      {
+        "modulus": 15289453,
+        "period": 1528150,
+        "histogram": {
+          "24": 1,
+          "4": 47752,
+          "1": 381348,
+          "2": 190955,
+          "3": 95319,
+          "6": 12143,
+          "5": 23941,
+          "8": 3065,
+          "7": 5916,
+          "9": 1467,
+          "10": 749,
+          "11": 348,
+          "13": 79,
+          "12": 204,
+          "14": 44,
+          "19": 2,
+          "15": 26,
+          "17": 6,
+          "16": 11,
+          "18": 5
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 19,
+        "runner_count": 2
+      },
+      {
+        "modulus": 16435691,
+        "period": 8213556,
+        "histogram": {
+          "24": 1,
+          "6": 64182,
+          "2": 1026695,
+          "4": 256675,
+          "1": 2053364,
+          "3": 513338,
+          "5": 128341,
+          "7": 32069,
+          "8": 16038,
+          "10": 3994,
+          "12": 991,
+          "9": 8043,
+          "11": 2018,
+          "14": 236,
+          "16": 73,
+          "13": 509,
+          "18": 16,
+          "17": 30,
+          "15": 124,
+          "20": 3,
+          "19": 9,
+          "21": 3,
+          "22": 1
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 22,
+        "runner_count": 1
+      },
+      {
+        "modulus": 16514131,
+        "period": 137550,
+        "histogram": {
+          "24": 1,
+          "6": 1085,
+          "2": 17429,
+          "7": 537,
+          "1": 34363,
+          "5": 2069,
+          "3": 8374,
+          "10": 70,
+          "4": 4415,
+          "8": 270,
+          "12": 14,
+          "9": 134,
+          "11": 42,
+          "14": 5,
+          "13": 11
+        },
+        "adjacent": 0,
+        "eligible": true,
+        "parity_excluded": false,
+        "runner_length": 14,
+        "runner_count": 5
+      }
+    ]
+  }
+}

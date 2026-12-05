@@ -11,7 +11,7 @@ import os
 from pathlib import Path
 from random import Random
 
-from territory_scouts import BUDGET, CHECKPOINT, Coordinator, Layout, live, replay, run_clock, scan
+from territory_scouts import BUDGET, CHECKPOINT, DiversionCoordinator, Layout, live, replay, run_clock, scan
 from transfer_windows import cohorts
 
 
@@ -35,41 +35,18 @@ def supported_distances(history, match_lengths):
     return [(d, counts[d]) for d in sorted(supported, key=lambda d: (-counts[d], d))[:4]]
 
 
-class ForecastCoordinator(Coordinator):
+class ForecastCoordinator(DiversionCoordinator):
     def __init__(self, layout, trial, match_lengths):
-        super().__init__(layout, True, layout.count)
+        super().__init__(layout)
         self.match_lengths = match_lengths
         self.history = deque(maxlen=64)
         self.dirty = False
         self.ranked = []
         self.distance_checks = {}
-        self.reserved = set()
-        self.home_cursor = [0] * layout.count
         self.forecasts = {}
         self.trace_for_job = {}
         self.shadow_rng = Random(32_452_843 * layout.n + trial)
         self.metrics = Counter()
-
-    def begin(self, i):
-        assert self.begun[i] == self.done[i] < BUDGET
-        if i in self.pending:
-            job, trace = self.pending.pop(i)
-            self.applied += 1
-            self.early += self.initial_reports < self.layout.count
-            if trace is not None:
-                trace.update(applied_after_report=self.reports, initial_reports_at_switch=self.initial_reports)
-        else:
-            block = self.home_cursor[i]
-            while (i, block) in self.reserved:
-                block += 1
-            assert block < self.layout.capacity
-            job = (i, block)
-            self.reserved.add(job)
-            self.home_cursor[i] = block + 1
-        self.routes[i] = job[0]
-        self.begun[i] += 1
-        self.claims[job[0]] += 1
-        return job
 
     def rank_predictions(self):
         layout = self.layout

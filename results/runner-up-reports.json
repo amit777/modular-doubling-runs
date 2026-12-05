@@ -1,0 +1,4564 @@
+{
+  "16": {
+    "totals": {
+      "128": {
+        "schedules": 452,
+        "possible": 106,
+        "direct": 0,
+        "witness": 0,
+        "positive": 0,
+        "positive_unseen": 0,
+        "two_disjoint": 0,
+        "collision": 214,
+        "two_without_collision": 0
+      },
+      "512": {
+        "schedules": 316,
+        "possible": 94,
+        "direct": 0,
+        "witness": 0,
+        "positive": 0,
+        "positive_unseen": 0,
+        "two_disjoint": 0,
+        "collision": 309,
+        "two_without_collision": 0
+      },
+      "2048": {
+        "schedules": 83,
+        "possible": 22,
+        "direct": 0,
+        "witness": 0,
+        "positive": 0,
+        "positive_unseen": 0,
+        "two_disjoint": 0,
+        "collision": 83,
+        "two_without_collision": 0
+      },
+      "8192": {
+        "schedules": 1,
+        "possible": 0,
+        "direct": 0,
+        "witness": 0,
+        "positive": 0,
+        "positive_unseen": 0,
+        "two_disjoint": 0,
+        "collision": 1,
+        "two_without_collision": 0
+      }
+    },
+    "moduli": [
+      {
+        "modulus": 33227,
+        "budgets": {
+          "128": {
+            "schedules": 10,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 33667,
+        "budgets": {
+          "128": {
+            "schedules": 12,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 33673,
+        "budgets": {
+          "128": {
+            "schedules": 13,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 4,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 36853,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 10,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 3,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 36863,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 37399,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 12,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 3,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 38191,
+        "budgets": {
+          "128": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 38503,
+        "budgets": {
+          "128": {
+            "schedules": 9,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 2,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 38579,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 13,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 39713,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 2,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 40247,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 6,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 40349,
+        "budgets": {
+          "128": {
+            "schedules": 2,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 41891,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 9,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 42167,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 12,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 7,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 42173,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 42233,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 11,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 42869,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 11,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 43739,
+        "budgets": {
+          "128": {
+            "schedules": 11,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 43811,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 7,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 44117,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 8,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 13,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 45649,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 7,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 46129,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 13,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 2,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 47959,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 48443,
+        "budgets": {
+          "128": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 10,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 2,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 49141,
+        "budgets": {
+          "128": {
+            "schedules": 10,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "512": {},
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 50629,
+        "budgets": {
+          "128": {
+            "schedules": 13,
+            "possible": 13,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 4,
+            "possible": 4,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "2048": {},
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 52303,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 1,
+            "possible": 1,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 54053,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 3,
+            "possible": 3,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 60227,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 7,
+            "possible": 7,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 60323,
+        "budgets": {
+          "128": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 14,
+            "possible": 14,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 1,
+            "possible": 1,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 62059,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 5,
+            "possible": 5,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 62879,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 5,
+            "possible": 5,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      }
+    ]
+  },
+  "20": {
+    "totals": {
+      "128": {
+        "schedules": 510,
+        "possible": 336,
+        "direct": 0,
+        "witness": 0,
+        "positive": 0,
+        "positive_unseen": 0,
+        "two_disjoint": 0,
+        "collision": 26,
+        "two_without_collision": 0
+      },
+      "512": {
+        "schedules": 508,
+        "possible": 335,
+        "direct": 0,
+        "witness": 1,
+        "positive": 0,
+        "positive_unseen": 0,
+        "two_disjoint": 0,
+        "collision": 184,
+        "two_without_collision": 0
+      },
+      "2048": {
+        "schedules": 466,
+        "possible": 314,
+        "direct": 1,
+        "witness": 31,
+        "positive": 19,
+        "positive_unseen": 18,
+        "two_disjoint": 12,
+        "collision": 423,
+        "two_without_collision": 0
+      },
+      "8192": {
+        "schedules": 297,
+        "possible": 223,
+        "direct": 2,
+        "witness": 56,
+        "positive": 56,
+        "positive_unseen": 54,
+        "two_disjoint": 56,
+        "collision": 297,
+        "two_without_collision": 0
+      }
+    },
+    "moduli": [
+      {
+        "modulus": 559063,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 598901,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 6,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 617581,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 10,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 629501,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 12,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 5,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 647701,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 7,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 655679,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 13,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 659293,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 12,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 680957,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 3,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 724819,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 7,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 742303,
+        "budgets": {
+          "128": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 8,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 8,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 1,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 783221,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 802889,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 7,
+            "possible": 7,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 808403,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 1,
+            "witness": 9,
+            "positive": 7,
+            "positive_unseen": 6,
+            "two_disjoint": 3,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 13,
+            "possible": 13,
+            "direct": 1,
+            "witness": 13,
+            "positive": 13,
+            "positive_unseen": 12,
+            "two_disjoint": 13,
+            "collision": 13,
+            "two_without_collision": 0
+          }
+        },
+        "example": {
+          "trial": 0,
+          "budget": 8192,
+          "first": [
+            225106294492,
+            19035
+          ],
+          "second": [
+            513092490262,
+            57105
+          ],
+          "predicted_exponent": 287986195770
+        }
+      },
+      {
+        "modulus": 809537,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 14,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 819703,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 12,
+            "possible": 12,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 833387,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 868201,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 13,
+            "possible": 13,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "8192": {}
+        },
+        "example": null
+      },
+      {
+        "modulus": 868843,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 12,
+            "possible": 12,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 1,
+            "possible": 1,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 871307,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 8,
+            "positive": 3,
+            "positive_unseen": 3,
+            "two_disjoint": 1,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 14,
+            "direct": 0,
+            "witness": 14,
+            "positive": 14,
+            "positive_unseen": 14,
+            "two_disjoint": 14,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": {
+          "trial": 0,
+          "budget": 2048,
+          "first": [
+            59956586523,
+            52127
+          ],
+          "second": [
+            610831560207,
+            156381
+          ],
+          "predicted_exponent": 550874973684
+        }
+      },
+      {
+        "modulus": 913403,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 7,
+            "possible": 7,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 916207,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 928229,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 1,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 4,
+            "positive": 2,
+            "positive_unseen": 2,
+            "two_disjoint": 2,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 1,
+            "witness": 15,
+            "positive": 15,
+            "positive_unseen": 14,
+            "two_disjoint": 15,
+            "collision": 15,
+            "two_without_collision": 0
+          }
+        },
+        "example": {
+          "trial": 0,
+          "budget": 8192,
+          "first": [
+            181420818965,
+            140597
+          ],
+          "second": [
+            833528130802,
+            421791
+          ],
+          "predicted_exponent": 652107311837
+        }
+      },
+      {
+        "modulus": 931559,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 13,
+            "possible": 13,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 944759,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 13,
+            "possible": 13,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 952801,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 12,
+            "possible": 12,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 974069,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 6,
+            "possible": 6,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 978559,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 985889,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 10,
+            "possible": 10,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 991847,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 10,
+            "positive": 7,
+            "positive_unseen": 7,
+            "two_disjoint": 6,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 14,
+            "direct": 0,
+            "witness": 14,
+            "positive": 14,
+            "positive_unseen": 14,
+            "two_disjoint": 14,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": {
+          "trial": 0,
+          "budget": 2048,
+          "first": [
+            585247526216,
+            131525
+          ],
+          "second": [
+            867823333913,
+            394575
+          ],
+          "predicted_exponent": 282575807697
+        }
+      },
+      {
+        "modulus": 993901,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 14,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 1002007,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 11,
+            "possible": 11,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 1028513,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 7,
+            "possible": 7,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      }
+    ]
+  },
+  "24": {
+    "totals": {
+      "128": {
+        "schedules": 512,
+        "possible": 224,
+        "direct": 0,
+        "witness": 0,
+        "positive": 0,
+        "positive_unseen": 0,
+        "two_disjoint": 0,
+        "collision": 4,
+        "two_without_collision": 0
+      },
+      "512": {
+        "schedules": 512,
+        "possible": 224,
+        "direct": 0,
+        "witness": 1,
+        "positive": 1,
+        "positive_unseen": 1,
+        "two_disjoint": 0,
+        "collision": 31,
+        "two_without_collision": 0
+      },
+      "2048": {
+        "schedules": 510,
+        "possible": 223,
+        "direct": 0,
+        "witness": 5,
+        "positive": 4,
+        "positive_unseen": 4,
+        "two_disjoint": 2,
+        "collision": 238,
+        "two_without_collision": 0
+      },
+      "8192": {
+        "schedules": 484,
+        "possible": 210,
+        "direct": 0,
+        "witness": 26,
+        "positive": 22,
+        "positive_unseen": 22,
+        "two_disjoint": 17,
+        "collision": 453,
+        "two_without_collision": 0
+      }
+    },
+    "moduli": [
+      {
+        "modulus": 8845153,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 8850253,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 9270089,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 13,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 9467509,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 9473873,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 9585029,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 9820829,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 10182449,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 10390909,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 11,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 10509911,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 10622999,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 12,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 10795817,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 10984903,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 11005129,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 7,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 11248661,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 15,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 11283247,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 11937853,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 12099169,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 0,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 12653087,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 11,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 13223929,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 11,
+            "positive": 7,
+            "positive_unseen": 7,
+            "two_disjoint": 2,
+            "collision": 11,
+            "two_without_collision": 0
+          }
+        },
+        "example": {
+          "trial": 2,
+          "budget": 8192,
+          "first": [
+            1880981406795,
+            677389
+          ],
+          "second": [
+            148104418059413,
+            2032167
+          ],
+          "predicted_exponent": 146223436652618
+        }
+      },
+      {
+        "modulus": 13529669,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 1,
+            "positive": 1,
+            "positive_unseen": 1,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 5,
+            "positive": 4,
+            "positive_unseen": 4,
+            "two_disjoint": 2,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 15,
+            "positive": 15,
+            "positive_unseen": 15,
+            "two_disjoint": 15,
+            "collision": 15,
+            "two_without_collision": 0
+          }
+        },
+        "example": {
+          "trial": 0,
+          "budget": 2048,
+          "first": [
+            17966831530894,
+            1634963
+          ],
+          "second": [
+            43514424069643,
+            4904889
+          ],
+          "predicted_exponent": 25547592538749
+        }
+      },
+      {
+        "modulus": 13736197,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 4,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 14175449,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 15,
+            "possible": 15,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 15,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 14302697,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 14461091,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 6,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 9,
+            "possible": 9,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 9,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 14595751,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 14603471,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 14907349,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 1,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 13,
+            "possible": 13,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 13,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 15018061,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 5,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 15289453,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 16435691,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 2,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 10,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      },
+      {
+        "modulus": 16514131,
+        "budgets": {
+          "128": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 0,
+            "two_without_collision": 0
+          },
+          "512": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 3,
+            "two_without_collision": 0
+          },
+          "2048": {
+            "schedules": 16,
+            "possible": 16,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 16,
+            "two_without_collision": 0
+          },
+          "8192": {
+            "schedules": 14,
+            "possible": 14,
+            "direct": 0,
+            "witness": 0,
+            "positive": 0,
+            "positive_unseen": 0,
+            "two_disjoint": 0,
+            "collision": 14,
+            "two_without_collision": 0
+          }
+        },
+        "example": null
+      }
+    ]
+  }
+}

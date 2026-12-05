@@ -177,6 +177,35 @@ class Coordinator:
                     exhausted=self.exhausted)
 
 
+class DiversionCoordinator(Coordinator):
+    """A scout takes a reserved one-block diversion, then resumes unclaimed home blocks."""
+    def __init__(self, layout):
+        super().__init__(layout, True, layout.count)
+        self.reserved = set()
+        self.home_cursor = [0] * layout.count
+
+    def begin(self, i):
+        assert self.begun[i] == self.done[i] < BUDGET
+        if i in self.pending:
+            job, trace = self.pending.pop(i)
+            self.applied += 1
+            self.early += self.initial_reports < self.layout.count
+            if trace is not None:
+                trace.update(applied_after_report=self.reports, initial_reports_at_switch=self.initial_reports)
+        else:
+            block = self.home_cursor[i]
+            while (i, block) in self.reserved:
+                block += 1
+            assert block < self.layout.capacity
+            job = (i, block)
+            self.reserved.add(job)
+            self.home_cursor[i] = block + 1
+        self.routes[i] = job[0]
+        self.begun[i] += 1
+        self.claims[job[0]] += 1
+        return job
+
+
 def replay(layout, adaptive, observe, mobile_count=None):
     return run_clock(Coordinator(layout, adaptive, mobile_count), observe)
 

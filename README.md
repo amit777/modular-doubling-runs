@@ -22,6 +22,10 @@ Repeated spacings gave a more informative statistical signal. Scouts returned th
 
 A separate experiment asked whether shorter runs predict an unseen histogram bucket. Sixty-four scouts reduced count-estimation error, though the ten-term bucket was absent from some entire cycles. Selecting a window from its neighboring histogram gave 304 ten-term starts versus 281.5 expected by blind choice. The estimated location advantage was small and uncertain. [Histogram, held-out predictions and raw observations](notes/scout-histograms.md)
 
+**Can the histogram reveal the period?** Amit observed that the longest run starts exactly once per period, so its frequency per exponent is the reciprocal of the period. The bucket one term shorter can only start at remainder 3, giving it exactly the same frequency whenever it exists. Across 96 held-out moduli that bucket was present six times. Fitting the shorter bars gave unreliable estimates of the period. Keeping the individual remainders gave the coordinator a way to locate the rare run. In 22 of 31 eligible searches on the two 24-bit inputs where the bucket existed, two shorter-run reports located a positive exponent reaching 3. Direct sampling found it in zero of those searches. [Proof, histogram figure, controls and reproducible results](notes/top-bucket.md)
+
+A separate first-return experiment compared seven rules for interrupting 100 scouts. On balanced 28-bit semiprimes, a period forecast trained on smaller numbers found a verified return in 202 of 256 searches, compared with 15 under fixed coverage. The same forecast using only the known starting exponent succeeded 204 times. A direct search near Euler's totient succeeded in all 256. The trained rule's advantage disappeared on 24-bit inputs with more unequal prime factors. [First-return comparisons and live interrupt trace](notes/first-return-routing.md)
+
 ![Exact run lengths in scout and test windows, with a complete-cycle example](diagrams/scout-histograms.png)
 
 ## Papers
