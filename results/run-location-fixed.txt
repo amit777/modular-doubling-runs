@@ -1,0 +1,39 @@
+Boundary and orbit checks passed for 1005 interval/threshold cases.
+N=600851475143, start=361022495181519146882794, length=8388608, workers=14
+t=10 targets=586769019 width=None keys=0 probes=0 occupied=0 hits=8281
+  direct  median=0.1756s  0.2356 0.1756 0.1663
+  packed  median=0.0762s  0.0762 0.0847 0.0761
+t=20 targets=573017 width=None keys=0 probes=0 occupied=0 hits=7
+  direct  median=0.1702s  0.1702 0.1585 0.1740
+  packed  median=0.0807s  0.0913 0.0807 0.0800
+t=32 targets=140 width=244 keys=34160 probes=34380 occupied=0 hits=0
+  direct  median=0.1763s  0.1623 0.1802 0.1763
+  packed  median=0.0775s  0.0775 0.0862 0.0740
+  index   median=0.6782s  0.6782 0.6668 0.6803
+t=36 targets=9 width=965 keys=8685 probes=8693 occupied=0 hits=0
+  direct  median=0.1955s  0.1955 0.2321 0.1924
+  packed  median=0.0878s  0.0844 0.0878 0.1488
+  index   median=0.3912s  0.3912 0.3836 0.4613
+t=40 targets=1 width=2896 keys=2896 probes=2897 occupied=0 hits=0
+  direct  median=0.1762s  0.1762 0.1739 0.1903
+  packed  median=0.0791s  0.0791 0.1020 0.0780
+  index   median=0.0706s  0.0706 0.0714 0.0657
+N=1000036000099, start=1000072001494007128022146, length=8388608, workers=14
+t=10 targets=976597656 width=None keys=0 probes=0 occupied=0 hits=8069
+  direct  median=0.1693s  0.1688 0.1882 0.1693
+  packed  median=0.0796s  0.0830 0.0796 0.0792
+t=20 targets=953709 width=None keys=0 probes=0 occupied=0 hits=3
+  direct  median=0.1873s  0.2267 0.1822 0.1873
+  packed  median=0.0765s  0.0782 0.0751 0.0765
+t=32 targets=233 width=190 keys=44270 probes=44151 occupied=0 hits=0
+  direct  median=0.1879s  0.1716 0.1879 0.1889
+  packed  median=0.0820s  0.0896 0.0820 0.0811
+  index   median=0.7155s  0.7155 0.7030 0.8948
+t=36 targets=15 width=747 keys=11205 probes=11230 occupied=0 hits=0
+  direct  median=0.1837s  0.1837 0.1766 0.1848
+  packed  median=0.0784s  0.0872 0.0784 0.0756
+  index   median=0.5355s  0.5355 0.5502 0.5276
+t=40 targets=1 width=2896 keys=2896 probes=2897 occupied=0 hits=0
+  direct  median=0.1718s  0.1641 0.1718 0.1916
+  packed  median=0.0816s  0.0904 0.0816 0.0793
+  index   median=0.0661s  0.0629 0.0667 0.0661

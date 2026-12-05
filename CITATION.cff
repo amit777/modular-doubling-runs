@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "Please cite the author and dated edition when referring to this research note."
 title: "Increasing runs in modular doubling as markers for classical order finding"
 type: generic
-version: 0.2.0
+version: 0.3.0
 authors:
   - family-names: Gupta
     given-names: Amit
 date-released: 2026-12-05
 url: "https://github.com/amit777/modular-doubling-runs"
-abstract: "A research note on increasing runs in modular powers of two, distributed order search, and a tested rule for matching small powers. A pilot-frequency scheduling rule was tested against random block placement. A general efficiency gain remains open. Written with assistance from Codex."
+abstract: "A research note on finding increasing runs of powers of two modulo an odd integer. A parallel backward index certifies the exact locations of long runs across a specified exponent interval. A binary long-division search and classical order-finding controls measure the costs. Written with assistance from Codex."
