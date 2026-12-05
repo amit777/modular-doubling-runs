@@ -1,0 +1,13 @@
+# Can a coordinator learn the hidden tail as scout reports arrive?
+
+Amit Gupta, with assistance from Codex · December 5, 2026
+
+## Design fixed before running the experiment
+
+Use 32 training moduli and 32 new held-out moduli at each of 16, 20 and 24 bits, all products of two distinct odd primes within a factor of two. Exclude both previously used histogram cohorts when choosing the new moduli. Use eight seeded searches per held-out number. Define the hidden tail as all maximal run lengths at least half the bit length, rounded up. Run length means number of terms.
+
+1. **Predict a hidden shape from shorter bars.** At 128, 512, 2,048, 8,192 and 32,768 random exponent probes, expose only start counts for lengths 2 through the last visible length, plus total probes. Use an equal-weight library of full training histograms, updating the model weights with each new batch. Compare with a fixed family average, a model frozen after 128 probes, and the same updates with training bodies and tails deliberately mispaired. Apply the same target-modulus feasibility mask to all four forecasts. Score the full distribution of lengths conditional on a tail start, the total tail-start rate and the height of the final bar against the held-out complete orbits. The primary comparison is the paired conditional-shape error at the final checkpoint. Use whole-modulus resampling for uncertainty.
+2. **Preserve short reports from individual search blocks.** A report contains the span of complete runs and counts for lengths below the threshold. Subtract their total length from the span. Test how many hidden starts and which lengths can be reconstructed exactly from this difference. Use consecutive reports about 128 positions long and track how the distribution of decoded lengths predicts the full-cycle shape. Also compare progressively updated local forecasts for choosing among four unvisited 1,024-position windows with equal-probability choice. Use independent schedules for the block test, with no test-window outcomes fed to the forecasts. Check whether choosing a window with a favorable local histogram increases its actual run yield.
+3. **Measure a tail using the same random probes.** Determine the length of the run containing each probe from its remainder. A length-*j* run covers *j* positions. Divide the number of covering observations by *j* and by the exposure to estimate its start frequency. Compare the resulting shape and detection of the maximum with recording only starts at those same probes. This measurement uses information withheld from the first experiment.
+
+All methods use classical arithmetic. The tests concern predicting or measuring a histogram and selecting a window. They do not benchmark the time to factor.
