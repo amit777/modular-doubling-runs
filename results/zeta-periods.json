@@ -1,0 +1,1374 @@
+{
+  "tolerance_degrees": 10,
+  "max_controls_per_modulus": 256,
+  "primary": {
+    "angle_order_pairs": 768,
+    "close_pairs": 38,
+    "observed_pct": 4.947916666666667,
+    "control_pct": 5.538431803385417,
+    "difference_pp": -0.59051513671875,
+    "paired_95_interval_pp": [
+      -1.9165039062500002,
+      0.8010864257812501
+    ],
+    "moduli": [
+      {
+        "n": 32899,
+        "period": 16268,
+        "near": 1,
+        "control_mean": 0.4296875,
+        "control_count": 256
+      },
+      {
+        "n": 33221,
+        "period": 16422,
+        "near": 1,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      },
+      {
+        "n": 34189,
+        "period": 16910,
+        "near": 1,
+        "control_mean": 0.4140625,
+        "control_count": 256
+      },
+      {
+        "n": 35723,
+        "period": 1104,
+        "near": 0,
+        "control_mean": 0.46875,
+        "control_count": 32
+      },
+      {
+        "n": 38021,
+        "period": 4704,
+        "near": 0,
+        "control_mean": 0.5625,
+        "control_count": 64
+      },
+      {
+        "n": 38243,
+        "period": 6308,
+        "near": 0,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 39271,
+        "period": 19436,
+        "near": 1,
+        "control_mean": 0.4140625,
+        "control_count": 256
+      },
+      {
+        "n": 42547,
+        "period": 7020,
+        "near": 0,
+        "control_mean": 0.3828125,
+        "control_count": 256
+      },
+      {
+        "n": 43259,
+        "period": 21420,
+        "near": 2,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 44431,
+        "period": 2444,
+        "near": 1,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 44719,
+        "period": 22148,
+        "near": 1,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 44969,
+        "period": 2784,
+        "near": 0,
+        "control_mean": 0.40625,
+        "control_count": 32
+      },
+      {
+        "n": 46517,
+        "period": 720,
+        "near": 1,
+        "control_mean": 0.3125,
+        "control_count": 16
+      },
+      {
+        "n": 46537,
+        "period": 11524,
+        "near": 0,
+        "control_mean": 0.49609375,
+        "control_count": 256
+      },
+      {
+        "n": 47077,
+        "period": 23318,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 47261,
+        "period": 7802,
+        "near": 0,
+        "control_mean": 0.46484375,
+        "control_count": 256
+      },
+      {
+        "n": 50137,
+        "period": 4140,
+        "near": 1,
+        "control_mean": 0.4375,
+        "control_count": 256
+      },
+      {
+        "n": 51379,
+        "period": 25460,
+        "near": 0,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 53111,
+        "period": 8772,
+        "near": 0,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      },
+      {
+        "n": 54149,
+        "period": 6708,
+        "near": 0,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 55963,
+        "period": 27740,
+        "near": 1,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 56153,
+        "period": 696,
+        "near": 0,
+        "control_mean": 0.34375,
+        "control_count": 32
+      },
+      {
+        "n": 56549,
+        "period": 7008,
+        "near": 1,
+        "control_mean": 0.5625,
+        "control_count": 64
+      },
+      {
+        "n": 59251,
+        "period": 1632,
+        "near": 1,
+        "control_mean": 0.375,
+        "control_count": 16
+      },
+      {
+        "n": 61423,
+        "period": 1904,
+        "near": 1,
+        "control_mean": 0.46875,
+        "control_count": 32
+      },
+      {
+        "n": 61517,
+        "period": 30510,
+        "near": 0,
+        "control_mean": 0.3984375,
+        "control_count": 256
+      },
+      {
+        "n": 63893,
+        "period": 3960,
+        "near": 1,
+        "control_mean": 0.4296875,
+        "control_count": 128
+      },
+      {
+        "n": 64349,
+        "period": 2660,
+        "near": 0,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 64829,
+        "period": 1608,
+        "near": 0,
+        "control_mean": 0.5625,
+        "control_count": 64
+      },
+      {
+        "n": 65207,
+        "period": 2940,
+        "near": 0,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 65339,
+        "period": 10804,
+        "near": 0,
+        "control_mean": 0.515625,
+        "control_count": 256
+      },
+      {
+        "n": 65473,
+        "period": 2030,
+        "near": 0,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      },
+      {
+        "n": 557833,
+        "period": 15453,
+        "near": 0,
+        "control_mean": 0.42578125,
+        "control_count": 256
+      },
+      {
+        "n": 567311,
+        "period": 18860,
+        "near": 1,
+        "control_mean": 0.5078125,
+        "control_count": 256
+      },
+      {
+        "n": 596681,
+        "period": 148773,
+        "near": 1,
+        "control_mean": 0.359375,
+        "control_count": 256
+      },
+      {
+        "n": 601229,
+        "period": 99946,
+        "near": 1,
+        "control_mean": 0.38671875,
+        "control_count": 256
+      },
+      {
+        "n": 648883,
+        "period": 107868,
+        "near": 0,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      },
+      {
+        "n": 668113,
+        "period": 18513,
+        "near": 0,
+        "control_mean": 0.41796875,
+        "control_count": 256
+      },
+      {
+        "n": 674969,
+        "period": 56108,
+        "near": 1,
+        "control_mean": 0.4921875,
+        "control_count": 256
+      },
+      {
+        "n": 675007,
+        "period": 168340,
+        "near": 0,
+        "control_mean": 0.4765625,
+        "control_count": 256
+      },
+      {
+        "n": 677921,
+        "period": 169068,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 684701,
+        "period": 341502,
+        "near": 0,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 701513,
+        "period": 116630,
+        "near": 1,
+        "control_mean": 0.4765625,
+        "control_count": 256
+      },
+      {
+        "n": 712529,
+        "period": 177705,
+        "near": 1,
+        "control_mean": 0.5,
+        "control_count": 256
+      },
+      {
+        "n": 753199,
+        "period": 125244,
+        "near": 0,
+        "control_mean": 0.45703125,
+        "control_count": 256
+      },
+      {
+        "n": 774937,
+        "period": 64428,
+        "near": 0,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 786193,
+        "period": 39221,
+        "near": 0,
+        "control_mean": 0.41015625,
+        "control_count": 256
+      },
+      {
+        "n": 794083,
+        "period": 66024,
+        "near": 0,
+        "control_mean": 0.4296875,
+        "control_count": 256
+      },
+      {
+        "n": 827137,
+        "period": 137550,
+        "near": 0,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 829897,
+        "period": 46002,
+        "near": 0,
+        "control_mean": 0.47265625,
+        "control_count": 256
+      },
+      {
+        "n": 861313,
+        "period": 429674,
+        "near": 0,
+        "control_mean": 0.3984375,
+        "control_count": 256
+      },
+      {
+        "n": 865883,
+        "period": 431964,
+        "near": 1,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 926791,
+        "period": 57799,
+        "near": 0,
+        "control_mean": 0.34765625,
+        "control_count": 256
+      },
+      {
+        "n": 931081,
+        "period": 8296,
+        "near": 0,
+        "control_mean": 0.48046875,
+        "control_count": 256
+      },
+      {
+        "n": 945433,
+        "period": 6552,
+        "near": 1,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      },
+      {
+        "n": 956677,
+        "period": 39780,
+        "near": 0,
+        "control_mean": 0.36328125,
+        "control_count": 256
+      },
+      {
+        "n": 971797,
+        "period": 121220,
+        "near": 0,
+        "control_mean": 0.46484375,
+        "control_count": 256
+      },
+      {
+        "n": 986611,
+        "period": 123074,
+        "near": 0,
+        "control_mean": 0.4296875,
+        "control_count": 256
+      },
+      {
+        "n": 995039,
+        "period": 124128,
+        "near": 0,
+        "control_mean": 0.53515625,
+        "control_count": 256
+      },
+      {
+        "n": 1022999,
+        "period": 510468,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 1038053,
+        "period": 517974,
+        "near": 0,
+        "control_mean": 0.421875,
+        "control_count": 256
+      },
+      {
+        "n": 1038859,
+        "period": 129602,
+        "near": 0,
+        "control_mean": 0.4921875,
+        "control_count": 256
+      },
+      {
+        "n": 1041193,
+        "period": 519554,
+        "near": 1,
+        "control_mean": 0.34375,
+        "control_count": 256
+      },
+      {
+        "n": 1046429,
+        "period": 11868,
+        "near": 0,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 8435393,
+        "period": 1568,
+        "near": 0,
+        "control_mean": 0.375,
+        "control_count": 16
+      },
+      {
+        "n": 8602453,
+        "period": 4298294,
+        "near": 0,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 8631827,
+        "period": 23188,
+        "near": 0,
+        "control_mean": 0.4765625,
+        "control_count": 256
+      },
+      {
+        "n": 8767013,
+        "period": 208590,
+        "near": 0,
+        "control_mean": 0.46875,
+        "control_count": 256
+      },
+      {
+        "n": 8849777,
+        "period": 2210940,
+        "near": 1,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 9152309,
+        "period": 304874,
+        "near": 0,
+        "control_mean": 0.4375,
+        "control_count": 256
+      },
+      {
+        "n": 9426569,
+        "period": 2355045,
+        "near": 2,
+        "control_mean": 0.3828125,
+        "control_count": 256
+      },
+      {
+        "n": 9654971,
+        "period": 4824372,
+        "near": 0,
+        "control_mean": 0.4453125,
+        "control_count": 256
+      },
+      {
+        "n": 10433957,
+        "period": 1737890,
+        "near": 1,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 10586561,
+        "period": 1763342,
+        "near": 0,
+        "control_mean": 0.34375,
+        "control_count": 256
+      },
+      {
+        "n": 10774633,
+        "period": 107677,
+        "near": 0,
+        "control_mean": 0.44140625,
+        "control_count": 256
+      },
+      {
+        "n": 11009221,
+        "period": 5501222,
+        "near": 0,
+        "control_mean": 0.47265625,
+        "control_count": 256
+      },
+      {
+        "n": 11347043,
+        "period": 5670060,
+        "near": 1,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 11518873,
+        "period": 191868,
+        "near": 0,
+        "control_mean": 0.359375,
+        "control_count": 256
+      },
+      {
+        "n": 11767177,
+        "period": 5880098,
+        "near": 1,
+        "control_mean": 0.41015625,
+        "control_count": 256
+      },
+      {
+        "n": 12214487,
+        "period": 3051804,
+        "near": 0,
+        "control_mean": 0.421875,
+        "control_count": 256
+      },
+      {
+        "n": 12703673,
+        "period": 3174045,
+        "near": 1,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 12852247,
+        "period": 6422468,
+        "near": 1,
+        "control_mean": 0.46875,
+        "control_count": 256
+      },
+      {
+        "n": 12867653,
+        "period": 428682,
+        "near": 0,
+        "control_mean": 0.37109375,
+        "control_count": 256
+      },
+      {
+        "n": 13552481,
+        "period": 1128747,
+        "near": 0,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 13567259,
+        "period": 398820,
+        "near": 1,
+        "control_mean": 0.46875,
+        "control_count": 256
+      },
+      {
+        "n": 13821089,
+        "period": 6906762,
+        "near": 0,
+        "control_mean": 0.46484375,
+        "control_count": 256
+      },
+      {
+        "n": 14045987,
+        "period": 7019100,
+        "near": 0,
+        "control_mean": 0.41015625,
+        "control_count": 256
+      },
+      {
+        "n": 14157281,
+        "period": 36848,
+        "near": 0,
+        "control_mean": 0.49609375,
+        "control_count": 256
+      },
+      {
+        "n": 14181241,
+        "period": 708665,
+        "near": 1,
+        "control_mean": 0.42578125,
+        "control_count": 256
+      },
+      {
+        "n": 14485187,
+        "period": 1809690,
+        "near": 0,
+        "control_mean": 0.47265625,
+        "control_count": 256
+      },
+      {
+        "n": 14537113,
+        "period": 23062,
+        "near": 0,
+        "control_mean": 0.46484375,
+        "control_count": 256
+      },
+      {
+        "n": 14543047,
+        "period": 17304,
+        "near": 1,
+        "control_mean": 0.42578125,
+        "control_count": 256
+      },
+      {
+        "n": 15384419,
+        "period": 3844080,
+        "near": 0,
+        "control_mean": 0.4453125,
+        "control_count": 256
+      },
+      {
+        "n": 15940493,
+        "period": 1991556,
+        "near": 0,
+        "control_mean": 0.421875,
+        "control_count": 256
+      },
+      {
+        "n": 16361297,
+        "period": 302830,
+        "near": 1,
+        "control_mean": 0.41015625,
+        "control_count": 256
+      },
+      {
+        "n": 16756711,
+        "period": 2791404,
+        "near": 2,
+        "control_mean": 0.42578125,
+        "control_count": 256
+      }
+    ]
+  },
+  "replication": {
+    "angle_order_pairs": 768,
+    "close_pairs": 38,
+    "observed_pct": 4.947916666666667,
+    "control_pct": 5.518086751302084,
+    "difference_pp": -0.5701700846354167,
+    "paired_95_interval_pp": [
+      -1.9958496093750002,
+      0.8641560872395834
+    ],
+    "moduli": [
+      {
+        "n": 33227,
+        "period": 148,
+        "near": 0,
+        "control_mean": 0.5625,
+        "control_count": 16
+      },
+      {
+        "n": 33667,
+        "period": 1040,
+        "near": 1,
+        "control_mean": 0.46875,
+        "control_count": 32
+      },
+      {
+        "n": 33673,
+        "period": 555,
+        "near": 0,
+        "control_mean": 0.45703125,
+        "control_count": 256
+      },
+      {
+        "n": 36853,
+        "period": 4556,
+        "near": 0,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 36863,
+        "period": 9120,
+        "near": 1,
+        "control_mean": 0.4296875,
+        "control_count": 128
+      },
+      {
+        "n": 37399,
+        "period": 3700,
+        "near": 0,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 38191,
+        "period": 1260,
+        "near": 0,
+        "control_mean": 0.3671875,
+        "control_count": 128
+      },
+      {
+        "n": 38503,
+        "period": 276,
+        "near": 1,
+        "control_mean": 0.46875,
+        "control_count": 32
+      },
+      {
+        "n": 38579,
+        "period": 6364,
+        "near": 0,
+        "control_mean": 0.46484375,
+        "control_count": 256
+      },
+      {
+        "n": 39713,
+        "period": 1965,
+        "near": 0,
+        "control_mean": 0.375,
+        "control_count": 256
+      },
+      {
+        "n": 40247,
+        "period": 1992,
+        "near": 2,
+        "control_mean": 0.5625,
+        "control_count": 64
+      },
+      {
+        "n": 40349,
+        "period": 208,
+        "near": 1,
+        "control_mean": 0.25,
+        "control_count": 4
+      },
+      {
+        "n": 41891,
+        "period": 1296,
+        "near": 0,
+        "control_mean": 0.46875,
+        "control_count": 32
+      },
+      {
+        "n": 42167,
+        "period": 6956,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 42173,
+        "period": 5220,
+        "near": 1,
+        "control_mean": 0.40625,
+        "control_count": 256
+      },
+      {
+        "n": 42233,
+        "period": 3484,
+        "near": 2,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 42869,
+        "period": 21222,
+        "near": 0,
+        "control_mean": 0.5078125,
+        "control_count": 256
+      },
+      {
+        "n": 43739,
+        "period": 380,
+        "near": 0,
+        "control_mean": 0.46875,
+        "control_count": 32
+      },
+      {
+        "n": 43811,
+        "period": 10848,
+        "near": 0,
+        "control_mean": 0.4296875,
+        "control_count": 128
+      },
+      {
+        "n": 44117,
+        "period": 1820,
+        "near": 0,
+        "control_mean": 0.3671875,
+        "control_count": 128
+      },
+      {
+        "n": 45649,
+        "period": 11305,
+        "near": 0,
+        "control_mean": 0.41015625,
+        "control_count": 256
+      },
+      {
+        "n": 46129,
+        "period": 7614,
+        "near": 0,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 47959,
+        "period": 792,
+        "near": 0,
+        "control_mean": 0.34375,
+        "control_count": 32
+      },
+      {
+        "n": 48443,
+        "period": 2400,
+        "near": 0,
+        "control_mean": 0.40625,
+        "control_count": 32
+      },
+      {
+        "n": 49141,
+        "period": 156,
+        "near": 0,
+        "control_mean": 0.5625,
+        "control_count": 16
+      },
+      {
+        "n": 50629,
+        "period": 784,
+        "near": 0,
+        "control_mean": 0.3125,
+        "control_count": 16
+      },
+      {
+        "n": 52303,
+        "period": 4320,
+        "near": 0,
+        "control_mean": 0.5625,
+        "control_count": 64
+      },
+      {
+        "n": 54053,
+        "period": 8930,
+        "near": 1,
+        "control_mean": 0.3515625,
+        "control_count": 256
+      },
+      {
+        "n": 60227,
+        "period": 9956,
+        "near": 0,
+        "control_mean": 0.484375,
+        "control_count": 256
+      },
+      {
+        "n": 60323,
+        "period": 3738,
+        "near": 1,
+        "control_mean": 0.4375,
+        "control_count": 256
+      },
+      {
+        "n": 62059,
+        "period": 10260,
+        "near": 0,
+        "control_mean": 0.46875,
+        "control_count": 256
+      },
+      {
+        "n": 62879,
+        "period": 10396,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 559063,
+        "period": 46464,
+        "near": 0,
+        "control_mean": 0.4375,
+        "control_count": 128
+      },
+      {
+        "n": 598901,
+        "period": 74664,
+        "near": 0,
+        "control_mean": 0.375,
+        "control_count": 256
+      },
+      {
+        "n": 617581,
+        "period": 7700,
+        "near": 0,
+        "control_mean": 0.46484375,
+        "control_count": 256
+      },
+      {
+        "n": 629501,
+        "period": 20930,
+        "near": 1,
+        "control_mean": 0.49609375,
+        "control_count": 256
+      },
+      {
+        "n": 647701,
+        "period": 107682,
+        "near": 0,
+        "control_mean": 0.359375,
+        "control_count": 256
+      },
+      {
+        "n": 655679,
+        "period": 326988,
+        "near": 1,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      },
+      {
+        "n": 659293,
+        "period": 328814,
+        "near": 0,
+        "control_mean": 0.41796875,
+        "control_count": 256
+      },
+      {
+        "n": 680957,
+        "period": 28304,
+        "near": 2,
+        "control_mean": 0.44140625,
+        "control_count": 256
+      },
+      {
+        "n": 724819,
+        "period": 40172,
+        "near": 1,
+        "control_mean": 0.37890625,
+        "control_count": 256
+      },
+      {
+        "n": 742303,
+        "period": 11220,
+        "near": 0,
+        "control_mean": 0.484375,
+        "control_count": 256
+      },
+      {
+        "n": 783221,
+        "period": 390726,
+        "near": 1,
+        "control_mean": 0.48046875,
+        "control_count": 256
+      },
+      {
+        "n": 802889,
+        "period": 7152,
+        "near": 0,
+        "control_mean": 0.4453125,
+        "control_count": 128
+      },
+      {
+        "n": 808403,
+        "period": 403260,
+        "near": 1,
+        "control_mean": 0.48046875,
+        "control_count": 256
+      },
+      {
+        "n": 809537,
+        "period": 134606,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 819703,
+        "period": 204472,
+        "near": 0,
+        "control_mean": 0.484375,
+        "control_count": 256
+      },
+      {
+        "n": 833387,
+        "period": 415740,
+        "near": 1,
+        "control_mean": 0.4921875,
+        "control_count": 256
+      },
+      {
+        "n": 868201,
+        "period": 18048,
+        "near": 0,
+        "control_mean": 0.390625,
+        "control_count": 64
+      },
+      {
+        "n": 868843,
+        "period": 10320,
+        "near": 1,
+        "control_mean": 0.4296875,
+        "control_count": 256
+      },
+      {
+        "n": 871307,
+        "period": 434700,
+        "near": 0,
+        "control_mean": 0.5,
+        "control_count": 256
+      },
+      {
+        "n": 913403,
+        "period": 65100,
+        "near": 0,
+        "control_mean": 0.48046875,
+        "control_count": 256
+      },
+      {
+        "n": 916207,
+        "period": 457100,
+        "near": 0,
+        "control_mean": 0.390625,
+        "control_count": 256
+      },
+      {
+        "n": 928229,
+        "period": 463110,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 931559,
+        "period": 232404,
+        "near": 0,
+        "control_mean": 0.484375,
+        "control_count": 256
+      },
+      {
+        "n": 944759,
+        "period": 235704,
+        "near": 1,
+        "control_mean": 0.421875,
+        "control_count": 256
+      },
+      {
+        "n": 952801,
+        "period": 79236,
+        "near": 0,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 974069,
+        "period": 40504,
+        "near": 1,
+        "control_mean": 0.45703125,
+        "control_count": 256
+      },
+      {
+        "n": 978559,
+        "period": 244120,
+        "near": 1,
+        "control_mean": 0.4375,
+        "control_count": 256
+      },
+      {
+        "n": 985889,
+        "period": 245964,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 991847,
+        "period": 247464,
+        "near": 0,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 993901,
+        "period": 99190,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 1002007,
+        "period": 83328,
+        "near": 0,
+        "control_mean": 0.4375,
+        "control_count": 256
+      },
+      {
+        "n": 1028513,
+        "period": 85540,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 8845153,
+        "period": 138112,
+        "near": 1,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 8850253,
+        "period": 552748,
+        "near": 1,
+        "control_mean": 0.44140625,
+        "control_count": 256
+      },
+      {
+        "n": 9270089,
+        "period": 289500,
+        "near": 1,
+        "control_mean": 0.4453125,
+        "control_count": 256
+      },
+      {
+        "n": 9467509,
+        "period": 4730630,
+        "near": 1,
+        "control_mean": 0.45703125,
+        "control_count": 256
+      },
+      {
+        "n": 9473873,
+        "period": 4733850,
+        "near": 0,
+        "control_mean": 0.3828125,
+        "control_count": 256
+      },
+      {
+        "n": 9585029,
+        "period": 1197348,
+        "near": 0,
+        "control_mean": 0.4296875,
+        "control_count": 256
+      },
+      {
+        "n": 9820829,
+        "period": 245364,
+        "near": 0,
+        "control_mean": 0.39453125,
+        "control_count": 256
+      },
+      {
+        "n": 10182449,
+        "period": 2544009,
+        "near": 0,
+        "control_mean": 0.453125,
+        "control_count": 256
+      },
+      {
+        "n": 10390909,
+        "period": 61812,
+        "near": 0,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      },
+      {
+        "n": 10509911,
+        "period": 5251596,
+        "near": 0,
+        "control_mean": 0.43359375,
+        "control_count": 256
+      },
+      {
+        "n": 10622999,
+        "period": 5308068,
+        "near": 0,
+        "control_mean": 0.3984375,
+        "control_count": 256
+      },
+      {
+        "n": 10795817,
+        "period": 899100,
+        "near": 1,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 10984903,
+        "period": 1829700,
+        "near": 2,
+        "control_mean": 0.4609375,
+        "control_count": 256
+      },
+      {
+        "n": 11005129,
+        "period": 687400,
+        "near": 0,
+        "control_mean": 0.40234375,
+        "control_count": 256
+      },
+      {
+        "n": 11248661,
+        "period": 234204,
+        "near": 1,
+        "control_mean": 0.48046875,
+        "control_count": 256
+      },
+      {
+        "n": 11283247,
+        "period": 1879356,
+        "near": 0,
+        "control_mean": 0.50390625,
+        "control_count": 256
+      },
+      {
+        "n": 11937853,
+        "period": 1988490,
+        "near": 0,
+        "control_mean": 0.38671875,
+        "control_count": 256
+      },
+      {
+        "n": 12099169,
+        "period": 3023020,
+        "near": 1,
+        "control_mean": 0.48828125,
+        "control_count": 256
+      },
+      {
+        "n": 12653087,
+        "period": 351276,
+        "near": 0,
+        "control_mean": 0.42578125,
+        "control_count": 256
+      },
+      {
+        "n": 13223929,
+        "period": 6608210,
+        "near": 0,
+        "control_mean": 0.390625,
+        "control_count": 256
+      },
+      {
+        "n": 13529669,
+        "period": 563420,
+        "near": 0,
+        "control_mean": 0.37890625,
+        "control_count": 256
+      },
+      {
+        "n": 13736197,
+        "period": 1716080,
+        "near": 1,
+        "control_mean": 0.51953125,
+        "control_count": 256
+      },
+      {
+        "n": 14175449,
+        "period": 505995,
+        "near": 0,
+        "control_mean": 0.40625,
+        "control_count": 256
+      },
+      {
+        "n": 14302697,
+        "period": 3573780,
+        "near": 0,
+        "control_mean": 0.39453125,
+        "control_count": 256
+      },
+      {
+        "n": 14461091,
+        "period": 37060,
+        "near": 1,
+        "control_mean": 0.35546875,
+        "control_count": 256
+      },
+      {
+        "n": 14595751,
+        "period": 7294052,
+        "near": 1,
+        "control_mean": 0.51171875,
+        "control_count": 256
+      },
+      {
+        "n": 14603471,
+        "period": 608158,
+        "near": 0,
+        "control_mean": 0.44140625,
+        "control_count": 256
+      },
+      {
+        "n": 14907349,
+        "period": 372484,
+        "near": 0,
+        "control_mean": 0.515625,
+        "control_count": 256
+      },
+      {
+        "n": 15018061,
+        "period": 1501030,
+        "near": 1,
+        "control_mean": 0.46484375,
+        "control_count": 256
+      },
+      {
+        "n": 15289453,
+        "period": 1528150,
+        "near": 1,
+        "control_mean": 0.42578125,
+        "control_count": 256
+      },
+      {
+        "n": 16435691,
+        "period": 8213556,
+        "near": 1,
+        "control_mean": 0.390625,
+        "control_count": 256
+      },
+      {
+        "n": 16514131,
+        "period": 137550,
+        "near": 0,
+        "control_mean": 0.44921875,
+        "control_count": 256
+      }
+    ]
+  }
+}

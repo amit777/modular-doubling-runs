@@ -50,3 +50,20 @@ The experiment covers the first eight zeros, this mapping onto exponents, and th
 ~~~sh
 uv run --with mpmath==1.3.0 python experiments/zeta_directions.py --output results/zeta-directions.json
 ~~~
+
+## Do the crossing angles encode the modular period?
+
+Let $r$ be the least positive integer with $2^r\equiv1\pmod N$. The same list of zeta crossing angles coexists with **every integer period $r\ge2$** among odd moduli. To see this, take $N=2^r-1$. Then $2^r=N+1$, while $0<2^k-1<N$ for every $0<k<r$. Thus the first return is exactly $r$. For two semiprime examples, $N=15$ gives period 4 and $N=511=7\cdot73$ gives period 9. A prediction using universal angles would need a rule depending on the particular $N$ or its scout observations.
+
+In the territory model above, the crossing angle $\alpha$ sets the initial phase of a wave. Between exponents $e$ and $e+r$ the wave advances by $r\gamma\log 2$ radians, independently of $\alpha$. A different conjecture is to use $\alpha$ as the angular step at each doubling. Then a full orbit would nearly close the angular path if $r\alpha$ were close to an integer multiple of $2\pi$.
+
+We checked that second interpretation directly, using the known periods for evaluation. For each of the first eight angles we counted a near return when the accumulated angle after $r$ steps was within 10° of a whole turn. For a control, we repeated the calculation on integers having the same bit length and the same power of two dividing them as $r$. This controls for the prevalence of even orders and the proximity of some angles to 90°. We used all matching integers if there were at most 256, otherwise a seeded uniform sample of 256 without replacement. The true order was eligible in the control pool. These integers provide a reference for angular coincidence.
+
+| Cohort | Near returns at true orders | Matched integers | Difference (95% interval, percentage points) |
+| --- | ---: | ---: | ---: |
+| First 96 moduli | 38/768 (4.95%) | 5.54% | −0.59 (−1.92, +0.80) |
+| Independent 96 moduli | 38/768 (4.95%) | 5.52% | −0.57 (−2.00, +0.86) |
+
+The paired intervals resample whole moduli within bit size, keeping all eight crossings together. These angles showed no enrichment for true orders by this criterion. The comparison covers these zeros, this tolerance and this family of moduli. [Experiment code](../experiments/zeta_periods.py) · [Per-modulus counts](../results/zeta-periods.json)
+
+An exact angular relation does arise from the modulus itself. For any Dirichlet character $\chi$ modulo odd $N$, multiplicativity gives $\chi(2)^r=\chi(2^r)=\chi(1)=1$. If the angle of $\chi(2)$ takes $d$ steps to complete a whole number of turns for the first time, then $d$ divides $r$. The Jacobi symbol is a computable example. Whenever $\chi(2)=-1$, every doubling advances by 180°, so $r$ is even and the sign of a candidate remainder identifies its exponent parity. This supplies a divisor of the period in the applicable cases. [NIST definition of Dirichlet characters](https://dlmf.nist.gov/27.8) · [Parity routing](character-routing.md)
