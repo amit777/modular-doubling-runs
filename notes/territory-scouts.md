@@ -1,0 +1,13 @@
+# One territory per scout, with asynchronous statistical feedback
+
+Amit Gupta, with assistance from Codex · December 5, 2026
+
+## Protocol fixed before measuring the outcome
+
+For each odd composite *N*, give 100 logical scouts equal shares of the exponent interval from 1 through *N* − 1, with at most one position of size difference between territories. This interval includes the first positive return to 1. Each scout begins inside its own territory. Start the scans at seeded random offsets to avoid favoring the special exponent 0. A territory has a single shared cursor. Scouts advance through its unseen positions, wrapping once within its boundaries as needed.
+
+A scout reports after every 128 positions and can pick up a new territory then, including one recommended while its current scan is in progress. Each scout gets six checkpoints. The coordinator never waits for a round or for every scout's first report. A positive report triggers an immediate routing decision. Every eighth report also triggers one, so empty scans can affect routing. The threshold is half the modulus bit length rounded up. Only long-run counts and completed exposure by territory may enter the estimates.
+
+The estimated rate for a territory is its observed count plus 256 positions' worth of the pooled rate, divided by its observed positions plus 256. A destination must already have produced a hit. Keep 50 scouts exploring their home territories. At most three scouts may be assigned to any one territory. At a routing decision the coordinator may message one other scout currently scanning. Direct it from a lower estimated rate to a higher one, favoring the largest improvement. A scout finishes its in-flight checkpoint, then switches. No more than one pending message per scout.
+
+Compare the feedback policy with permanent equal allocation. Also score the same final allocation of effort rotated around the territorial map, averaging over all 99 nonidentity rotations. The rotation is an offline control for concentrating effort independent of the intended territory labels. All arms inspect 76,800 positions per campaign. Count starts, distinct residues, and verified period multiples and proper factors from equal starting residues. Run eight paired schedules per modulus on the two 32-modulus cohorts of 20- and 24-bit balanced semiprimes used in the earlier inverse-window experiment. Replicate without tuning on the separate 32-modulus 24-bit cohort. Use a seeded, uneven stream of completion times for paired comparisons. Run the same decision logic with live CPU workers as a separate check of interruption and message handling.
