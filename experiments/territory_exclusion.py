@@ -12,7 +12,7 @@ from statistics import fmean
 from time import perf_counter
 
 from locate_runs import packed_scan
-from run_parity import admissible_starts, scan
+from run_parity import admissible_starts, scan, scan_all
 
 ROOT = Path(__file__).resolve().parents[1]
 MASK = (1 << 64) - 1
@@ -30,14 +30,17 @@ def half(x, n):
 
 
 class Screen:
-    def __init__(self, n, threshold, include_one, length, territories, mode="compact"):
+    def __init__(self, n, threshold, include_one, length, territories, mode="compact", *, use_parity=True):
         self.mode = mode
+        self.use_parity = use_parity
         candidates = list(admissible_starts(n, threshold, include_one))
         signs = Counter(p for _, p in candidates)
         self.candidate_parities = [signs[0], signs[1], signs[None]]
         self.preferred = None
-        if signs[0] and signs[1] and signs[0] != signs[1]:
+        if use_parity and signs[0] and signs[1] and signs[0] != signs[1]:
             self.preferred = int(signs[1] > signs[0])
+        if not use_parity:
+            candidates = [(x, None) for x, _ in candidates]
         region_width = (length + territories - 1) // territories
         suggested = isqrt(length // max(1, len(candidates)))
         self.width = max(2, min((region_width + 1) // 2 * 2, suggested // 2 * 2))
@@ -215,15 +218,17 @@ def run_job(job):
                 flagged.append(tile)
                 hits.extend((k, pow(2, k, _screen.n)) for k in matches)
         return flagged, hits
+    if not _screen.use_parity:
+        return scan_all(_screen.n, _screen.threshold, payload, _screen.include_one)
     parity = None
     if kind in ("preferred", "other"):
         parity = _screen.preferred if kind == "preferred" else 1 - _screen.preferred
     return scan(_screen.n, _screen.threshold, payload, _screen.include_one, parity)
 
 
-def search(n, start, length, t, count, workers, include_one, mode="compact"):
+def search(n, start, length, t, count, workers, include_one, mode="compact", *, use_parity=True):
     before = perf_counter()
-    screen = Screen(n, t, include_one, length, count, mode)
+    screen = Screen(n, t, include_one, length, count, mode, use_parity=use_parity)
     setup = perf_counter() - before
     territory = regions(start, length, count)
     remaining = deque((i, 0) for i in range(count))

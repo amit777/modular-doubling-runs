@@ -42,6 +42,11 @@ class TerritoryExclusionTests(unittest.TestCase):
             result = search(n, start, length, threshold, 9, 2, True, mode)
             self.assertIsNotNone(result["preferred_verification_parity"])
             self.assertEqual(result["hits"], expected)
+            baseline = search(n, start, length, threshold, 9, 2, True, mode, use_parity=False)
+            self.assertIsNone(baseline["preferred_verification_parity"])
+            self.assertEqual(baseline["width"], result["width"])
+            self.assertEqual(baseline["setup_pairs"], 2 * result["setup_pairs"])
+            self.assertEqual(baseline["hits"], expected)
             if mode == "exact":
                 self.assertEqual(result["verified_tiles"], 0)
 

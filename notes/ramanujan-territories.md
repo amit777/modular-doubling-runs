@@ -37,3 +37,31 @@ python3 experiments/ramanujan_routing.py --workers 8 --output results/ramanujan-
 ```
 
 [Experiment code](../experiments/ramanujan_routing.py) · [Counts and paired results](../results/ramanujan-routing.json) · [Territory exclusion with guaranteed negatives](territory-exclusion.md)
+
+## Can the reports reveal a small divisor before the first repeat?
+
+We tested a second use for the finite sums. If long-run starts favor one exponent class modulo 3, 5 or 7, can a scout guess which of those primes divide the hidden order? For a prime *q*, the kernel is *q* − 1 at multiples of *q* and −1 elsewhere. Its shifted scores depend entirely on the counts of reported exponents in the *q* classes. This gives a direct way to test how much information those counts carry. [NIST divisor formula](https://dlmf.nist.gov/27.10.E5)
+
+For each of the two separate 96-modulus cohorts, we ran eight independent schedules per modulus. Each drew up to 8,192 exponents uniformly from 1 through the largest multiple of 105 at most *N*², giving all classes equal exposure in expectation. Scouts reported an odd remainder beginning a run of at least half the bit length, rounded up. A schedule stopped on a report of 1 or a qualifying remainder seen at two different exponents. Either event gives a verified multiple of the period. We discarded that last report before scoring and counted a repeat visit to the very same exponent only once. A coordinator storing every remainder could obtain a certificate sooner.
+
+Let *H* be the number of retained reports and *hⱼ* their counts by exponent class modulo *q*. We scored excess pairs landing in the same class. For *H* ≥ 2 the score is
+
+$$
+\frac{q\sum_j h_j(h_j-1) - H(H-1)}{\sqrt{2(q-1)H(H-1)}}.
+$$
+
+Under independent uniform phases, the numerator has mean zero and its standard deviation is the denominator. Fewer than two reports received a neutral score. Known orders entered only for evaluation. For each prime we compared same-bit-length moduli on the same schedule index, giving ties half credit and averaging equally over 16, 20 and 24 bits. A score of 0.50 in the table means a random choice ranks the two moduli just as well. The intervals are 95% bootstrap intervals, resampling whole moduli within bit size and divisibility class.
+
+| Candidate divisor | First cohort, ranking rate (95% interval) | Independent cohort, ranking rate (95% interval) |
+| --- | ---: | ---: |
+| 3 | 0.490 (0.450–0.531) | 0.478 (0.435–0.520) |
+| 5 | 0.471 (0.424–0.514) | 0.490 (0.450–0.532) |
+| 7 | 0.490 (0.446–0.536) | 0.522 (0.469–0.573) |
+
+The median schedule supplied only three reports in each group. Across both groups, 387 of 1,536 schedules supplied fewer than two, and 753 reached a certificate within the budget. Even on the strongest replication result, for 7, the first cohort ranked below chance. The evidence supports closing this approach to dispatch with sparse long-run reports. A denser source of observations or an arithmetic condition that selects specific exponent classes would pose a different test.
+
+```sh
+python3 experiments/ramanujan_divisors.py --output results/ramanujan-divisors.json
+```
+
+[Pilot scores and uncertainty by divisor](../results/ramanujan-divisors.json) · [Experiment code](../experiments/ramanujan_divisors.py)

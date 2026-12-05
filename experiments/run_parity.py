@@ -48,6 +48,17 @@ def possible_parities(n, threshold, include_one=True):
     return tuple(sorted(found))
 
 
+def scan_all(n, threshold, pieces, include_one=True):
+    """Use the packed scanner on both exponent parities."""
+    hits = []
+    for start, length in pieces:
+        for k in packed_scan(n, start, length, threshold):
+            x = pow(2, k, n)
+            if include_one or x != 1:
+                hits.append((k, x))
+    return hits
+
+
 def scan(n, threshold, pieces, include_one=True, only_parity=None):
     """Find qualifying (exponent, remainder) pairs on the requested path."""
     parities = possible_parities(n, threshold, include_one)
@@ -55,17 +66,13 @@ def scan(n, threshold, pieces, include_one=True, only_parity=None):
         if only_parity not in (0, 1):
             raise ValueError("exponent parity must be 0 or 1")
         parities = (only_parity,) if only_parity in parities else ()
+    if len(parities) == 2:
+        return scan_all(n, threshold, pieces, include_one)
     hits = []
     if not parities:
         return hits
     limit = (n - 1) >> (threshold - 1)
     for start, length in pieces:
-        if len(parities) == 2:
-            for k in packed_scan(n, start, length, threshold):
-                x = pow(2, k, n)
-                if include_one or x != 1:
-                    hits.append((k, x))
-            continue
         first = start + ((parities[0] - start) % 2)
         if first < start + length:
             x = pow(2, first, n)

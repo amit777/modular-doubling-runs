@@ -64,3 +64,28 @@ uv run --with matplotlib==3.11.2 python experiments/plot_territory_exclusion.py
 ```
 
 Use `--start` and `--length` to search a bounded range and `--exclude-one` to omit the unique maximum-length starting remainder. Default search range is [1, *N*). Table setup grows with the number of candidate remainders times the tile width; a large modulus can still require substantial work. [All benchmark outcomes](../results/territory-exclusion.json) · [Compact live output](../results/territory-exclusion-live.json) · [Exact live output](../results/territory-exclusion-exact.json)
+
+## How much did parity itself save?
+
+On 13,567,259, the default compact search took **about 96 ms either way**. Using parity halved its reverse-lookup entries from 9,012 to 4,506, halved its filter from 16 KiB to 8 KiB, and reduced median setup time from 7.67 to 4.24 ms. Both searches still queried all 9,100 tiles. With its smaller filter, the parity version flagged 93 tiles for verification compared with 69 in the control. Both found the same 34 starts.
+
+For each comparison, six processes on an Apple M4 Pro searched [1, *N*) across the same 100 territories for runs of at least 21 terms, including the start at 1. The control retained the same candidate remainders, tile widths and boundaries. It indexed every offset and used packed verification on both parities. Enabling parity used the existing parity-aware index and verification policy. Each configuration had one warm-up pair and 16 timed pairs in alternating order. Times include setup, worker startup, coordination and collection. Every hit address and remainder was checked against a full packed scan. The additional inputs are the smallest 24-bit moduli in the first territory cohort with equal and unequal nonzero candidate counts on the two exponent parities.
+
+| Modulus | Candidate starts by parity (even / odd) | Lookup | Median off | Median on | Median paired time saved (middle 50% of pairs) |
+| ---: | ---: | --- | ---: | ---: | ---: |
+| 13,567,259 | 6 / 0 | Compact | 95.5 ms | 95.9 ms | 0.9% (−4.1% to +6.2%) |
+| 13,567,259 | 6 / 0 | Exact | 198.7 ms | 86.2 ms | 56.4% (+55.6% to +58.7%) |
+| 8,602,453 | 2 / 2 | Compact | 82.9 ms | 78.7 ms | 3.0% (+2.5% to +5.2%) |
+| 8,602,453 | 2 / 2 | Exact | 78.7 ms | 76.3 ms | 3.1% (+0.7% to +4.7%) |
+| 9,654,971 | 4 / 1 | Compact | 92.8 ms | 91.9 ms | 1.6% (−2.4% to +6.3%) |
+| 9,654,971 | 4 / 1 | Exact | 198.2 ms | 84.3 ms | 55.7% (+53.5% to +57.4%) |
+
+The last column computes the percentage within each pair before taking the median, so it can differ from the ratio of the two median times. Python 3.13.12 used the macOS `spawn` start method. A separate timing built and queried each exact table in one process. Removing pool dispatch and startup left median paired savings of 9.1%, 5.9% and 8.3%, respectively. On the first input, the serialized exact table shrank from 97,742 to 48,981 bytes. The end-to-end experiment does not isolate the cost of worker initialization from other multiprocessing overhead. The 56% result applies to that six-worker configuration.
+
+Across all 64 moduli in the earlier territory experiment, 34 admitted exponent-parity pruning. Summed over the near-maximum target including 1, the number of candidate-offset pairs fell from 308,524 to 216,882, a **29.7% reduction**. Those counts are deterministic. Timing covered the three inputs above. The separate rare-run routing experiment measured hits per million probes, and the present timing measured completion of a whole interval. Neither measured time to factor a modulus. [Earlier routing experiment](character-routing.md)
+
+```sh
+python3 experiments/parity_timing.py --output results/parity-timing.json
+```
+
+[Paired timings and per-run counts](../results/parity-timing.json) · [Benchmark code](../experiments/parity_timing.py)
