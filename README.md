@@ -1,0 +1,48 @@
+# Increasing runs in modular doubling
+
+**Amit Gupta**, with assistance from Codex · December 5, 2026
+
+Repeatedly double 1, keeping only the remainder modulo an odd number. The rising stretches have a simple structure. Can observations of their lengths tell another computer which exponents to search for a useful repeat? This repository documents the proposal, the elementary proofs, and experiments on small composites.
+
+## Papers
+
+| Audience | Paper | Editable source |
+| --- | --- | --- |
+| General readers | [Can a run of rising numbers help us find a factor?](output/pdf/rising-remainders.pdf) | [Standalone HTML](output/papers/rising-remainders.html) |
+| Mathematicians | [Increasing runs in modular doubling as markers for classical order finding](output/pdf/modular-doubling-order-finding.pdf) | [Standalone HTML](output/papers/modular-doubling-order-finding.html) |
+
+The HTML files can be edited in a text editor and printed to US Letter PDF from a browser. The PDF editions are dated research notes.
+
+![One complete cycle of doubling modulo 35, with rising and falling steps distinguished](diagrams/cycle-35.svg)
+
+## What was tested
+
+Workers visited eight blocks of 16 exponents per schedule. All rules saw the same positions. For the quarter-bit-length threshold, recognizing small perfect powers yielded 2,999 verified factorizations, compared with 2,933 from matching equal residues. The unfiltered exact matcher yielded 3,757 and sent about 14.5 times as many reports. Each count is out of 12,624 schedules on 789 distinct small semiprimes. The central proposal of choosing later blocks adaptively from earlier run data remains open.
+
+## Reproduce the results
+
+From the repository root, run the following with Python 3.9 or later. Both programs use only the standard library. The reported counts were reproduced with CPython 3.13.12.
+
+```sh
+python3 experiments/worked_examples.py
+python3 experiments/compare_run_matches.py
+```
+
+| Reported positions and match rule | Full-budget reports | Schedules with a period multiple | Schedules with a factor |
+| --- | ---: | ---: | ---: |
+| Every position, exact | 1,615,872 | 5,237 | 3,757 |
+| Half-length, exact | 12,418 | 2,137 | 1,522 |
+| Half-length, powers | 12,418 | 2,169 | 1,544 |
+| Quarter-length, exact | 111,722 | 4,076 | 2,933 |
+| Quarter-length, powers | 111,722 | 4,170 | 2,999 |
+
+Thresholds are rounded up. A schedule can yield a valid multiple of the period while the base-two factor extraction gives a trivial divisor. Every counted factor was checked by division.
+
+## Working notes and figures
+
+- [Prior-art investigation and its limits](notes/prior-art.md)
+- [Original working note](output/pdf/increasing-runs.pdf)
+- [One cycle for 35](diagrams/cycle-35.svg)
+- [Two reports give a factor of 437](diagrams/two-reports-437.svg)
+
+![Two workers report residues 3 and 27 modulo 437, yielding an exponent difference of 198 and a factor of 23](diagrams/two-reports-437.svg)
