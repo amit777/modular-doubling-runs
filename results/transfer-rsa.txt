@@ -1,0 +1,34 @@
+Interval identity verified on every residue of odd moduli 3 through 99.
+forward
+bits=330 moduli=1 schedules=16
+  available: 0
+  choice: 0
+  strict choice: 0
+  windows: 0
+  intervals: 0
+  chosen: 0
+  blind twelfths: 0
+  independent: 0
+  scout certificate: 0
+  scout factor: 0
+  choice without certificate: 0
+  strict without certificate: 0
+  gain twelfths without certificate: 0
+  records examined: 0
+
+inverse
+bits=330 moduli=1 schedules=16
+  available: 0
+  choice: 0
+  strict choice: 0
+  windows: 0
+  intervals: 0
+  chosen: 0
+  blind twelfths: 0
+  independent: 0
+  scout certificate: 0
+  scout factor: 0
+  choice without certificate: 0
+  strict without certificate: 0
+  gain twelfths without certificate: 0
+  records examined: 0
