@@ -1,0 +1,61 @@
+Interval identity verified on every residue of odd moduli 3 through 99.
+bits=12 moduli=32 schedules=512
+  available: 336
+  choice: 240
+  strict choice: 216
+  windows: 926
+  intervals: 6826
+  chosen: 5044
+  blind twelfths: 55356
+  independent: 4619
+  scout certificate: 512
+  scout factor: 352
+  choice without certificate: 0
+  strict without certificate: 0
+  gain twelfths without certificate: 0
+
+bits=16 moduli=32 schedules=512
+  available: 228
+  choice: 95
+  strict choice: 80
+  windows: 341
+  intervals: 2787
+  chosen: 1359
+  blind twelfths: 15351
+  independent: 1234
+  scout certificate: 414
+  scout factor: 283
+  choice without certificate: 18
+  strict without certificate: 13
+  gain twelfths without certificate: 128
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (48151, 0, 10706090866, [(7, 477772463, 1), (13, 814466882, 4)])
+
+bits=20 moduli=32 schedules=512
+  available: 26
+  choice: 1
+  strict choice: 0
+  windows: 27
+  intervals: 249
+  chosen: 269
+  blind twelfths: 3228
+  independent: 272
+  scout certificate: 152
+  scout factor: 96
+  choice without certificate: 0
+  strict without certificate: 0
+  gain twelfths without certificate: 0
+
+bits=24 moduli=32 schedules=512
+  available: 3
+  choice: 0
+  strict choice: 0
+  windows: 3
+  intervals: 11
+  chosen: 54
+  blind twelfths: 648
+  independent: 54
+  scout certificate: 15
+  scout factor: 9
+  choice without certificate: 0
+  strict without certificate: 0
+  gain twelfths without certificate: 0

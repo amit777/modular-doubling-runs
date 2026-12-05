@@ -1,0 +1,221 @@
+"""Select a distant modular-doubling window using small signed multipliers."""
+
+import argparse
+from bisect import bisect_left
+from collections import Counter, defaultdict
+from math import isqrt
+import multiprocessing as mp
+import os
+from random import Random
+
+from compare_run_matches import recover_factor
+from locate_runs import direct_scan
+from partial_gap_search import read_block
+
+
+WIDTH = 512
+SCOUTS = 128
+SIZES = (12, 16, 20, 24)
+MULTIPLIERS = (3, -3, 5, -5, 7, -7, 11, -11, 13, -13)
+RSA100 = int("15226050279225333605356183781326374297180681149613"
+             "80688657908494580122963258952897654000350692006139")
+
+
+def scout(modulus, rng):
+    """Find forward displacements and simple period certificates among pilot points."""
+    exponents = set()
+    while len(exponents) < SCOUTS:
+        exponents.add(rng.randrange(1, modulus**2 + 1))
+    positions = [(0, 1)] + [(k, pow(2, k, modulus)) for k in sorted(exponents)]
+    by_residue = defaultdict(list)
+    first_absolute = {}
+    certificate = 0
+    for k, value in positions:
+        absolute = min(value, modulus - value)
+        if absolute in first_absolute and not certificate:
+            j, earlier = first_absolute[absolute]
+            certificate = (k - j) * (1 if value == earlier else 2)
+        first_absolute.setdefault(absolute, (k, value))
+        by_residue[value].append(k)
+
+    shifts = defaultdict(set)
+    first_shift = {}
+    for j, value in positions:
+        for m in MULTIPLIERS:
+            for i in by_residue.get(m * value % modulus, ()):
+                if i <= j:
+                    continue
+                h = i - j
+                shifts[m].add(h)
+                old_m, old_h = first_shift.setdefault(abs(m), (m, h))
+                if not certificate and old_h != h:
+                    certificate = abs(h - old_h) * (1 if m == old_m else 2)
+    if certificate:
+        assert pow(2, certificate, modulus) == 1
+    return shifts, certificate
+
+
+def choose_shifts(shifts):
+    selected = []
+    for m in MULTIPLIERS:
+        for h in sorted(shifts.get(m, ())):
+            if h >= WIDTH and all(abs(h - k) >= WIDTH for _, k in selected):
+                selected.append((m, h))
+                break
+        if len(selected) == 4:
+            break
+    return selected
+
+
+def parity_index(positions):
+    index = [[], []]
+    for k, value in positions:
+        index[value % 2].append((value, k))
+    for entries in index:
+        entries.sort()
+    return index
+
+
+def matching_slices(index, modulus, threshold, m):
+    """Find template entries for which m*x mod N is odd and at most the run bound."""
+    limit = (modulus - 1) >> (threshold - 1)
+    size = abs(m)
+    slices = []
+    for band in range(size):
+        if m > 0:
+            q = band
+            lower, upper = q * modulus + 1, q * modulus + limit
+        else:
+            q = band + 1
+            lower, upper = q * modulus - limit, q * modulus - 1
+        entries = index[1 - q % 2]
+        low = (lower + size - 1) // size
+        high = upper // size
+        left = bisect_left(entries, (low, -1))
+        right = bisect_left(entries, (high + 1, -1))
+        slices.append((entries, left, right))
+    return slices
+
+
+def check_identities():
+    for n in range(3, 100, 2):
+        index = parity_index(enumerate(range(1, n)))
+        for t in range(1, n.bit_length() + 2):
+            for m in MULTIPLIERS:
+                portions = matching_slices(index, n, t, m)
+                predicted = sorted(k for entries, lo, hi in portions for _, k in entries[lo:hi])
+                expected = [x - 1 for x in range(1, n)
+                            if (m * x % n) % 2 and ((m * x % n) << (t - 1)) < n]
+                assert predicted == expected
+    print("Interval identity verified on every residue of odd moduli 3 through 99.", flush=True)
+
+
+def schedule(modulus, trial, counts):
+    rng = Random(104729 * modulus + trial)
+    threshold = (modulus.bit_length() + 1) // 2
+    span = modulus**2
+    reference = 4 * span + rng.randrange(span)
+    random_start = 8 * span + rng.randrange(span)
+    shifts, certificate = scout(modulus, rng)
+    selected = choose_shifts(shifts)
+    independent = len(direct_scan(modulus, random_start, WIDTH, threshold))
+    counts["schedules"] += 1
+    counts["independent"] += independent
+    counts["scout certificate"] += bool(certificate)
+    counts["scout factor"] += bool(recover_factor(modulus, certificate))
+    if not selected:
+        counts["chosen"] += independent
+        counts["blind twelfths"] += 12 * independent
+        return None
+
+    counts["available"] += 1
+    counts["choice"] += len(selected) >= 2
+    counts["windows"] += len(selected)
+    index = parity_index(read_block(reference, WIDTH, modulus))
+    plans = []
+    for m, h in selected:
+        assert pow(2, h, modulus) == m % modulus
+        portions = matching_slices(index, modulus, threshold, m)
+        score = sum(hi - lo for _, lo, hi in portions)
+        plans.append((score, m, h, portions))
+        counts["intervals"] += abs(m)
+    scores = [plan[0] for plan in plans]
+    best = max(scores)
+    blind = sum(scores) * (12 // len(scores))
+    counts["chosen"] += best
+    counts["blind twelfths"] += blind
+    counts["strict choice"] += 12 * best > blind
+    if not certificate:
+        counts["choice without certificate"] += len(selected) >= 2
+        counts["strict without certificate"] += 12 * best > blind
+        counts["gain twelfths without certificate"] += 12 * best - blind
+    for score, m, h, portions in plans:
+        predicted = sorted(k + h for entries, lo, hi in portions for _, k in entries[lo:hi])
+        assert len(predicted) == score
+        assert predicted == direct_scan(modulus, reference + h, WIDTH, threshold)
+    if not certificate and len(scores) >= 2 and max(scores) > min(scores):
+        options = [(m, h, score) for score, m, h, _ in plans]
+        return modulus, trial, reference, options
+    return None
+
+
+def study_modulus(item):
+    modulus, trials = item
+    counts = Counter()
+    example = None
+    for trial in range(trials):
+        result = schedule(modulus, trial, counts)
+        if example is None and result is not None:
+            example = result
+    return counts, example
+
+
+def cohorts():
+    bound = isqrt(2 ** (max(SIZES) + 1))
+    primes = [p for p in range(3, bound + 1, 2)
+              if all(p % d for d in range(3, isqrt(p) + 1, 2))]
+    bands = defaultdict(list)
+    for i, p in enumerate(primes):
+        for q in primes[i + 1:]:
+            if q >= 2 * p:
+                break
+            bits = (p * q).bit_length()
+            if bits in SIZES:
+                bands[bits].append(p * q)
+    return [sorted(Random(65537 + bits).sample(sorted(bands[bits]), 32)) for bits in SIZES]
+
+
+def summarize(inputs, outputs):
+    total = Counter()
+    example = None
+    for counts, sample in outputs:
+        total.update(counts)
+        if example is None and sample is not None:
+            example = sample
+    print(f"bits={inputs[0].bit_length()} moduli={len(inputs)} schedules={total['schedules']}")
+    for key in ("available", "choice", "strict choice", "windows", "intervals", "chosen",
+                "blind twelfths", "independent", "scout certificate", "scout factor",
+                "choice without certificate", "strict without certificate",
+                "gain twelfths without certificate"):
+        print(f"  {key}: {total[key]}")
+    if example:
+        print("  first unequal choice without a scout certificate (N, trial, reference, "
+              "[(multiplier, shift, score)]):", example)
+    print(flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--rsa100", action="store_true", help="run the same 16 schedules on RSA-100")
+    parser.add_argument("--workers", type=int, default=min(14, os.cpu_count() or 1))
+    args = parser.parse_args()
+    if args.workers < 1:
+        parser.error("workers must be positive")
+    check_identities()
+    if args.rsa100:
+        assert RSA100.bit_length() == 330 and RSA100 % 991889 == 294805
+        summarize([RSA100], [study_modulus((RSA100, 16))])
+    else:
+        with mp.get_context("spawn").Pool(args.workers) as pool:
+            for inputs in cohorts():
+                summarize(inputs, pool.map(study_modulus, [(n, 16) for n in inputs]))
