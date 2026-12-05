@@ -1,0 +1,144 @@
+{
+  "modulus": 559063,
+  "trial": 0,
+  "logical_scouts": 100,
+  "cpu_workers": 14,
+  "counts": {
+    "hits": 79,
+    "distinct": 42,
+    "multiple": 1,
+    "factor": 1,
+    "switches": 109,
+    "early": 1,
+    "exhausted": 0
+  },
+  "example_messages": [
+    {
+      "sent_after_report": 5,
+      "reporter": 4,
+      "scout": 0,
+      "from_sector": 0,
+      "to_sector": 4,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 100,
+      "initial_reports_at_switch": 99
+    },
+    {
+      "sent_after_report": 8,
+      "reporter": 7,
+      "scout": 5,
+      "from_sector": 5,
+      "to_sector": 4,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 106,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 16,
+      "reporter": 15,
+      "scout": 11,
+      "from_sector": 11,
+      "to_sector": 15,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 112,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 24,
+      "reporter": 23,
+      "scout": 16,
+      "from_sector": 16,
+      "to_sector": 15,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 117,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 39,
+      "reporter": 38,
+      "scout": 37,
+      "from_sector": 37,
+      "to_sector": 38,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 138,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 40,
+      "reporter": 39,
+      "scout": 32,
+      "from_sector": 32,
+      "to_sector": 38,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 133,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 41,
+      "reporter": 40,
+      "scout": 33,
+      "from_sector": 33,
+      "to_sector": 39,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 134,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 47,
+      "reporter": 46,
+      "scout": 43,
+      "from_sector": 43,
+      "to_sector": 46,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 144,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 48,
+      "reporter": 47,
+      "scout": 23,
+      "from_sector": 23,
+      "to_sector": 46,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 124,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 56,
+      "reporter": 55,
+      "scout": 49,
+      "from_sector": 49,
+      "to_sector": 39,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 150,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 58,
+      "reporter": 57,
+      "scout": 51,
+      "from_sector": 51,
+      "to_sector": 40,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 152,
+      "initial_reports_at_switch": 100
+    },
+    {
+      "sent_after_report": 61,
+      "reporter": 60,
+      "scout": 22,
+      "from_sector": 22,
+      "to_sector": 60,
+      "in_flight_checkpoint": 2,
+      "applied_after_report": 123,
+      "initial_reports_at_switch": 100
+    }
+  ],
+  "interruption_check": {
+    "first_switched_scout": 0,
+    "reports_at_first_switch": 100,
+    "initial_reports_at_first_switch": 99,
+    "held_scout": 99,
+    "held_first_report_released_after": 100
+  }
+}

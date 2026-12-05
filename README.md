@@ -16,6 +16,8 @@ Scouts can use a relation between two sampled remainders to score several unvisi
 
 The multi-round prototype waits for every scout’s report, updates the shared relationships, and sends each scout a fresh disjoint search window. On 24-bit inputs, four rounds with 14 scouts found 1,707 long-run starts under full feedback, 1,673 using only fresh exploratory reports for updates, and 967 with the plan frozen after the pilot. Full feedback used about sixteen times the coordinator ratio tests of the frozen plan. [Update protocol, controls and results](notes/round-feedback.md)
 
+We also split the entire candidate period range into 100 equal territories and let the coordinator interrupt scouts at 128-position checkpoints. A live test withheld one scout’s first report until another scout had switched territories. Directing scouts toward territories with high observed long-run rates changed yield by −1.05%, +0.28% and −1.34% across three cohorts. Uniform coverage remains a sensible default when territorial counts are the only signal. [Asynchronous territory experiment and interruption traces](notes/territory-scouts.md)
+
 A separate experiment asked whether shorter runs predict an unseen histogram bucket. Sixty-four scouts reduced count-estimation error, though the ten-term bucket was absent from some entire cycles. Selecting a window from its neighboring histogram gave 304 ten-term starts versus 281.5 expected by blind choice. The estimated location advantage was small and uncertain. [Histogram, held-out predictions and raw observations](notes/scout-histograms.md)
 
 ![Exact run lengths in scout and test windows, with a complete-cycle example](diagrams/scout-histograms.png)
