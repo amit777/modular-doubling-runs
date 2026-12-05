@@ -1,0 +1,213 @@
+Interval identity verified on every residue of odd moduli 3 through 99.
+inverse scouts=32
+bits=20 moduli=32 schedules=512
+  available: 129
+  choice: 10
+  strict choice: 4
+  windows: 139
+  intervals: 139
+  chosen: 260
+  blind twelfths: 3090
+  independent: 268
+  scout certificate: 6
+  scout factor: 4
+  choice without certificate: 10
+  strict without certificate: 4
+  gain twelfths without certificate: 30
+  records examined: 31092
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (617581, 5, 1612909128883, [(-55, -337317766111, 2), (-309, -74385080947, 0)])
+
+inverse scouts=64
+bits=20 moduli=32 schedules=512
+  available: 349
+  choice: 184
+  strict choice: 124
+  windows: 626
+  intervals: 626
+  chosen: 369
+  blind twelfths: 3450
+  independent: 268
+  scout certificate: 35
+  scout factor: 32
+  choice without certificate: 165
+  strict without certificate: 108
+  gain twelfths without certificate: 843
+  records examined: 152798
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (559063, 0, 1465113718879, [(9, -45782492144, 1), (-377, -67125992004, 0), (-481, -27629994229, 0)])
+
+inverse scouts=128
+bits=20 moduli=32 schedules=512
+  available: 506
+  choice: 475
+  strict choice: 389
+  windows: 1729
+  intervals: 1729
+  chosen: 584
+  blind twelfths: 3287
+  independent: 268
+  scout certificate: 182
+  scout factor: 158
+  choice without certificate: 307
+  strict without certificate: 249
+  gain twelfths without certificate: 2511
+  records examined: 361734
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (559063, 0, 1465113718879, [(9, -45782492144, 1), (-245, -82867148046, 0), (-285, -105940718757, 1), (-359, -209252979708, 0)])
+
+inverse scouts=256
+bits=20 moduli=32 schedules=512
+  available: 512
+  choice: 512
+  strict choice: 424
+  windows: 2027
+  intervals: 2027
+  chosen: 621
+  blind twelfths: 3203
+  independent: 268
+  scout certificate: 430
+  scout factor: 369
+  choice without certificate: 82
+  strict without certificate: 67
+  gain twelfths without certificate: 666
+  records examined: 190304
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (598901, 3, 1753853052847, [(15, -260160264089, 1), (-43, -92740016562, 0), (61, -310454490432, 1), (-69, -75900318417, 0)])
+
+inverse scouts=32
+bits=24 moduli=32 schedules=512
+  available: 57
+  choice: 1
+  strict choice: 0
+  windows: 58
+  intervals: 58
+  chosen: 60
+  blind twelfths: 720
+  independent: 62
+  scout certificate: 2
+  scout factor: 2
+  choice without certificate: 1
+  strict without certificate: 0
+  gain twelfths without certificate: 0
+  records examined: 14377
+
+inverse scouts=64
+bits=24 moduli=32 schedules=512
+  available: 145
+  choice: 22
+  strict choice: 2
+  windows: 169
+  intervals: 169
+  chosen: 65
+  blind twelfths: 766
+  independent: 62
+  scout certificate: 8
+  scout factor: 7
+  choice without certificate: 21
+  strict without certificate: 2
+  gain twelfths without certificate: 14
+  records examined: 44818
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (12099169, 4, 591783605283663, [(1555, -41760338358951, 1), (2025, -82160536931872, 0)])
+
+inverse scouts=128
+bits=24 moduli=32 schedules=512
+  available: 369
+  choice: 200
+  strict choice: 57
+  windows: 681
+  intervals: 681
+  chosen: 99
+  blind twelfths: 761
+  independent: 62
+  scout certificate: 25
+  scout factor: 19
+  choice without certificate: 184
+  strict without certificate: 53
+  gain twelfths without certificate: 398
+  records examined: 172865
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (8845153, 3, 323294549474850, [(-473, -7174981187461, 0), (821, -37396817965650, 1)])
+
+inverse scouts=256
+bits=24 moduli=32 schedules=512
+  available: 509
+  choice: 495
+  strict choice: 193
+  windows: 1850
+  intervals: 1850
+  chosen: 208
+  blind twelfths: 833
+  independent: 62
+  scout certificate: 114
+  scout factor: 76
+  choice without certificate: 385
+  strict without certificate: 151
+  gain twelfths without certificate: 1295
+  records examined: 364770
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (8845153, 0, 328233962181934, [(133, -18402943567016, 0), (455, -24861787289416, 1), (-691, -821805582526, 0), (879, -13599871374689, 0)])
+
+inverse scouts=32
+bits=28 moduli=32 schedules=512
+  available: 9
+  choice: 0
+  strict choice: 0
+  windows: 9
+  intervals: 9
+  chosen: 12
+  blind twelfths: 144
+  independent: 11
+  scout certificate: 0
+  scout factor: 0
+  choice without certificate: 0
+  strict without certificate: 0
+  gain twelfths without certificate: 0
+  records examined: 2072
+
+inverse scouts=64
+bits=28 moduli=32 schedules=512
+  available: 38
+  choice: 0
+  strict choice: 0
+  windows: 38
+  intervals: 38
+  chosen: 13
+  blind twelfths: 156
+  independent: 11
+  scout certificate: 0
+  scout factor: 0
+  choice without certificate: 0
+  strict without certificate: 0
+  gain twelfths without certificate: 0
+  records examined: 10656
+
+inverse scouts=128
+bits=28 moduli=32 schedules=512
+  available: 157
+  choice: 26
+  strict choice: 2
+  windows: 185
+  intervals: 185
+  chosen: 18
+  blind twelfths: 204
+  independent: 11
+  scout certificate: 3
+  scout factor: 2
+  choice without certificate: 26
+  strict without certificate: 2
+  gain twelfths without certificate: 12
+  records examined: 49946
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (138985279, 14, 80760160584133551, [(-3129, -10443239762325129, 0), (-7827, -8478827110541361, 1)])
+
+inverse scouts=256
+bits=28 moduli=32 schedules=512
+  available: 364
+  choice: 207
+  strict choice: 17
+  windows: 675
+  intervals: 675
+  chosen: 32
+  blind twelfths: 260
+  independent: 11
+  scout certificate: 13
+  scout factor: 9
+  choice without certificate: 203
+  strict without certificate: 16
+  gain twelfths without certificate: 116
+  records examined: 178167
+  first unequal choice without a scout certificate (N, trial, reference, [(multiplier, shift, score)]): (138893101, 11, 85469848160596004, [(2739, -1392457760552986, 0), (-3011, -1328819220374943, 0), (4803, -205388001628064, 1)])

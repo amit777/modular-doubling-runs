@@ -2,13 +2,21 @@
 
 **Amit Gupta**, with assistance from Codex · December 5, 2026
 
-Amit Gupta’s proposal was inspired by the way Shor’s quantum order-finding algorithm finds the cycle length of modular exponentiation. Repeatedly double 1, keeping only the remainder modulo an odd number. The rising stretches have a simple structure. Can observations of their lengths tell another computer which exponents to search for a useful repeat? This repository documents the proposal, the elementary proofs, and experiments on small composites.
+Amit Gupta’s proposal was inspired by the way Shor’s quantum order-finding algorithm finds the cycle length of modular exponentiation. Repeatedly double 1, keeping only the remainder modulo an odd number. The rising stretches have a simple structure. Can observations of their lengths tell another computer which exponents to search for a useful repeat? This repository documents the proposal, the elementary proofs, and experiments on small composites and the public RSA-100 challenge number.
 
 ## Can the cluster narrow its search?
 
 **Yes, for a specified exponent range.** To find a rising run of at least *t* terms, workers need only consider starts whose remainder is odd and smaller than *N*/2<sup><i>t</i> − 1</sup>. The coordinator can work backward from those candidates and tell, from one lookup, exactly which offsets in a block contain a qualifying start. An empty lookup eliminates the whole block. When the candidate list is large, workers can instead locate starts by searching chunks of binary long division.
 
 On a range of **268,435,456 exponents**, the 14-worker index built 16,384 entries and tested 16,384 blocks. Only three contained a forty-term run. Their spacing gave the exact period **87,975,335**. Direct scanning confirmed every hit. In elapsed time, the packed-digit search took **0.301 s**, the index **0.618 s**, and direct scanning **2.916 s**. At the maximum run length there is one admissible remainder and the index specializes to classical baby-step giant-step. The evidence supports precise run location and reduced reporting. A faster general factorization algorithm remains unestablished. [Proof, complete results and reproduction commands](notes/run-location.md)
+
+## Which distant window should a scout visit?
+
+Scouts can use a relation between two sampled remainders to score several unvisited windows exactly. On fresh 20-bit inputs, 128 scouts offered a choice in 475 of 512 schedules. Dispatching a worker to the richest available window gave 584 long runs in total, versus 273.92 expected from blind choice among the same options. On 24-bit inputs, increasing the scout count from 32 to 256 raised the number of schedules with a choice from 1 to 495. The coordinator paid for 32,896 pair tests per schedule at the larger budget. [Arithmetic rule, scout scaling and RSA-100](notes/transfer-windows.md)
+
+A separate experiment asked whether shorter runs predict an unseen histogram bucket. Sixty-four scouts reduced count-estimation error, though the ten-term bucket was absent from some entire cycles. Selecting a window from its neighboring histogram gave 304 ten-term starts versus 281.5 expected by blind choice. The estimated location advantage was small and uncertain. [Histogram, held-out predictions and raw observations](notes/scout-histograms.md)
+
+![Exact run lengths in scout and test windows, with a complete-cycle example](diagrams/scout-histograms.png)
 
 ## Papers
 

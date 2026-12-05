@@ -21,9 +21,9 @@ RSA100 = int("15226050279225333605356183781326374297180681149613"
              "80688657908494580122963258952897654000350692006139")
 
 
-def sample_scouts(modulus, rng):
+def sample_scouts(modulus, rng, count):
     exponents = set()
-    while len(exponents) < SCOUTS:
+    while len(exponents) < count:
         exponents.add(rng.randrange(1, modulus**2 + 1))
     return [(0, 1)] + [(k, pow(2, k, modulus)) for k in sorted(exponents)]
 
@@ -86,6 +86,8 @@ def inverse_scout(modulus, positions, threshold):
 def inverse_matches(entries, modulus, threshold, m):
     """No-wrap preimage of all small odd y with x = m*y modulo the modulus."""
     limit = (modulus - 1) >> (threshold - 1)
+    if limit == 0:
+        return [], 0
     a = abs(m)
     assert a * limit < modulus
     low, high = (a, a * limit) if m > 0 else (modulus - a * limit, modulus - a)
@@ -161,13 +163,13 @@ def check_identities():
     print("Interval identity verified on every residue of odd moduli 3 through 99.", flush=True)
 
 
-def schedule(modulus, trial, counts, rule):
+def schedule(modulus, trial, counts, rule, scout_count):
     rng = Random(104729 * modulus + trial)
     threshold = (modulus.bit_length() + 1) // 2
     span = modulus**2
     reference = 4 * span + rng.randrange(span)
     random_start = 8 * span + rng.randrange(span)
-    scouts = sample_scouts(modulus, rng)
+    scouts = sample_scouts(modulus, rng, scout_count)
     if rule == "inverse":
         shifts, certificate = inverse_scout(modulus, scouts, threshold)
     else:
@@ -225,11 +227,11 @@ def schedule(modulus, trial, counts, rule):
 
 
 def study_modulus(item):
-    modulus, trials, rule = item
+    modulus, trials, rule, scout_count = item
     counts = Counter()
     example = None
     for trial in range(trials):
-        result = schedule(modulus, trial, counts, rule)
+        result = schedule(modulus, trial, counts, rule, scout_count)
         if example is None and result is not None:
             example = result
     return counts, example
@@ -282,6 +284,7 @@ def summarize(inputs, outputs):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--scaling", action="store_true", help="vary the inverse rule's scout budget")
     parser.add_argument("--fresh", action="store_true", help="compare forward and inverse on fresh cohorts")
     parser.add_argument("--rsa100", action="store_true", help="run the same 16 schedules on RSA-100")
     parser.add_argument("--workers", type=int, default=min(14, os.cpu_count() or 1))
@@ -293,10 +296,17 @@ if __name__ == "__main__":
         assert RSA100.bit_length() == 330 and RSA100 % 991889 == 294805
         for rule in ("forward", "inverse"):
             print(rule)
-            summarize([RSA100], [study_modulus((RSA100, 16, rule))])
+            summarize([RSA100], [study_modulus((RSA100, 16, rule, SCOUTS))])
     else:
         with mp.get_context("spawn").Pool(args.workers) as pool:
-            for inputs in cohorts(args.fresh):
+            for inputs in cohorts(args.fresh or args.scaling):
+                if args.scaling:
+                    if inputs[0].bit_length() >= 20:
+                        for count in (32, 64, 128, 256):
+                            print(f"inverse scouts={count}")
+                            jobs = [(n, 16, "inverse", count) for n in inputs]
+                            summarize(inputs, pool.map(study_modulus, jobs))
+                    continue
                 for rule in (("forward", "inverse") if args.fresh else ("forward",)):
                     print(rule)
-                    summarize(inputs, pool.map(study_modulus, [(n, 16, rule) for n in inputs]))
+                    summarize(inputs, pool.map(study_modulus, [(n, 16, rule, SCOUTS) for n in inputs]))
