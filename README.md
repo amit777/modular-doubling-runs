@@ -47,3 +47,15 @@ Thresholds are rounded up. A schedule can yield a valid multiple of the period w
 - [Two reports give a factor of 437](diagrams/two-reports-437.svg)
 
 ![Two workers report residues 3 and 27 modulo 437, yielding an exponent difference of 198 and a factor of 23](diagrams/two-reports-437.svg)
+
+## Partial observations and a cluster challenge
+
+With some runs missing, a coordinator can still recognize a return to any retained run from the first residue of a proposed block. For block widths no greater than the run-length threshold, each distinct retained start covers a disjoint set of starting phases. [Proof, short-gap estimator, and paired experiments](notes/partial-gaps.md)
+
+A 14-process run recovered the exact period 87,975,335 for the Project Euler target 600,851,475,143 and verified its factorization as 71 × 839 × 1,471 × 6,857. The ordinary half-period step was unavailable for this odd order. [Certificate, divisor checks, and timing comparison](notes/cluster-challenge.md)
+
+```sh
+python3 experiments/partial_gap_search.py
+python3 experiments/cluster_factor.py --workers 14 --method lookup
+python3 experiments/cluster_factor.py --workers 14 --method scan
+```
