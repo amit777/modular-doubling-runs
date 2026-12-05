@@ -2,7 +2,7 @@
 
 **Amit Gupta**, with assistance from Codex · December 5, 2026
 
-Repeatedly double 1, keeping only the remainder modulo an odd number. The rising stretches have a simple structure. Can observations of their lengths tell another computer which exponents to search for a useful repeat? This repository documents the proposal, the elementary proofs, and experiments on small composites.
+Amit Gupta’s proposal was inspired by the way Shor’s quantum order-finding algorithm finds the cycle length of modular exponentiation. Repeatedly double 1, keeping only the remainder modulo an odd number. The rising stretches have a simple structure. Can observations of their lengths tell another computer which exponents to search for a useful repeat? This repository documents the proposal, the elementary proofs, and experiments on small composites.
 
 ## Papers
 
@@ -17,15 +17,16 @@ The HTML files can be edited in a text editor and printed to US Letter PDF from 
 
 ## What was tested
 
-Workers visited eight blocks of 16 exponents per schedule. All rules saw the same positions. For the quarter-bit-length threshold, recognizing small perfect powers yielded 2,999 verified factorizations, compared with 2,933 from matching equal residues. The unfiltered exact matcher yielded 3,757 and sent about 14.5 times as many reports. Each count is out of 12,624 schedules on 789 distinct small semiprimes. The central proposal of choosing later blocks adaptively from earlier run data remains open.
+Workers visited eight blocks of 16 exponents per schedule. All rules saw the same positions. For the quarter-bit-length threshold, recognizing small perfect powers yielded 2,999 verified factorizations, compared with 2,933 from matching equal residues. The unfiltered exact matcher yielded 3,757 and sent about 14.5 times as many reports. Each count is out of 12,624 schedules on 789 distinct small semiprimes. A follow-up tested a frequency-based rule for choosing later blocks. It yielded 2,874 verified factors compared with 2,933 under random placement on the original schedules, and 155 compared with 157 on a separate 17–20-bit sample. Whether another scheduling rule can reduce total work remains open. [Study design, controls, and an exact formula for block coverage](notes/block-placement.md)
 
 ## Reproduce the results
 
-From the repository root, run the following with Python 3.9 or later. Both programs use only the standard library. The reported counts were reproduced with CPython 3.13.12.
+From the repository root, run the following with Python 3.9 or later. The programs use only the standard library. The reported counts were reproduced with CPython 3.13.12.
 
 ```sh
 python3 experiments/worked_examples.py
 python3 experiments/compare_run_matches.py
+python3 experiments/test_block_placement.py
 ```
 
 | Reported positions and match rule | Full-budget reports | Schedules with a period multiple | Schedules with a factor |

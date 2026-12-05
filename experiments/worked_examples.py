@@ -26,6 +26,15 @@ def main():
               f"counts by length={dict(sorted(Counter(length for _, _, length in cycle).items()))}")
         if modulus in (741, 777):
             print("  Five-term run:", next(entry for entry in cycle if entry[2] == 5))
+            period = sum(length for _, _, length in cycle)
+            markers = [k for k, _, length in cycle if length >= 5]
+            successors = markers[1:] + [markers[0] + period]
+            gaps = [b - a for a, b in zip(markers, successors)]
+            width = 16
+            predicted = sum(min(width, gap) for gap in gaps)
+            good_phases = {(k - offset) % period for k in markers for offset in range(width)}
+            assert predicted == len(good_phases)
+            print(f"  Gaps {gaps}: a width-{width} block hits in {predicted}/{period} phases")
 
     modulus = 437
     assert pow(2, 85, modulus) == 3
