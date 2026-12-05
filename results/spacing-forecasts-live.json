@@ -1,0 +1,271 @@
+{
+  "counts": {
+    "hits": 129,
+    "distinct": 39,
+    "multiple": 1,
+    "factor": 1,
+    "switches": 37,
+    "early": 0,
+    "exhausted": 0
+  },
+  "example_messages": [
+    {
+      "sent_after_report": 208,
+      "reporter": 7,
+      "scout": 37,
+      "destination": [
+        32,
+        23
+      ],
+      "predicted": [
+        178940,
+        179002
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 238,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        178940,
+        179002
+      ]
+    },
+    {
+      "sent_after_report": 216,
+      "reporter": 15,
+      "scout": 83,
+      "destination": [
+        29,
+        13
+      ],
+      "predicted": [
+        164719,
+        164730
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 284,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": []
+    },
+    {
+      "sent_after_report": 224,
+      "reporter": 24,
+      "scout": 65,
+      "destination": [
+        49,
+        31
+      ],
+      "predicted": [
+        277531,
+        277542
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 266,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        277531,
+        277542
+      ]
+    },
+    {
+      "sent_after_report": 232,
+      "reporter": 31,
+      "scout": 49,
+      "destination": [
+        58,
+        18
+      ],
+      "predicted": [
+        325215,
+        325248
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 250,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        325215,
+        325248
+      ]
+    },
+    {
+      "sent_after_report": 240,
+      "reporter": 39,
+      "scout": 37,
+      "destination": [
+        49,
+        9
+      ],
+      "predicted": [
+        274790
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 338,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        274790
+      ]
+    },
+    {
+      "sent_after_report": 248,
+      "reporter": 47,
+      "scout": 5,
+      "destination": [
+        24,
+        23
+      ],
+      "predicted": [
+        138139,
+        138150,
+        138258
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 306,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        138139,
+        138150
+      ]
+    },
+    {
+      "sent_after_report": 256,
+      "reporter": 55,
+      "scout": 49,
+      "destination": [
+        8,
+        12
+      ],
+      "predicted": [
+        46431,
+        46464
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 350,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        46431,
+        46464
+      ]
+    },
+    {
+      "sent_after_report": 264,
+      "reporter": 64,
+      "scout": 11,
+      "destination": [
+        16,
+        35
+      ],
+      "predicted": [
+        91675,
+        91686
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 312,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        91675,
+        91686
+      ]
+    },
+    {
+      "sent_after_report": 272,
+      "reporter": 71,
+      "scout": 65,
+      "destination": [
+        24,
+        32
+      ],
+      "predicted": [
+        139359,
+        139392
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 366,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        139359,
+        139392
+      ]
+    },
+    {
+      "sent_after_report": 280,
+      "reporter": 78,
+      "scout": 97,
+      "destination": [
+        49,
+        40
+      ],
+      "predicted": [
+        278719,
+        278751,
+        278784
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 298,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        278751,
+        278784
+      ]
+    },
+    {
+      "sent_after_report": 288,
+      "reporter": 87,
+      "scout": 83,
+      "destination": [
+        11,
+        24
+      ],
+      "predicted": [
+        62354
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 384,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        62354
+      ]
+    },
+    {
+      "sent_after_report": 296,
+      "reporter": 95,
+      "scout": 70,
+      "destination": [
+        36,
+        8
+      ],
+      "predicted": [
+        201746
+      ],
+      "before_first_certificate": false,
+      "applied_after_report": 371,
+      "initial_reports_at_switch": 100,
+      "confirmed_positions": [
+        201746
+      ]
+    }
+  ],
+  "interruption_check": {
+    "first_switched_scout": 37,
+    "reports_at_first_switch": 238,
+    "initial_reports_at_first_switch": 100
+  },
+  "forecast_evaluation": {
+    "fits": 60,
+    "lag_pair_checks": 68753,
+    "before_first_issued": 0,
+    "issued": 37,
+    "target_hits": 57,
+    "specific_guesses": 60,
+    "specific_confirmations": 56,
+    "first_in_diversion": 0,
+    "blocks_with_confirmation": 36,
+    "shadow_hits": 2,
+    "unique_distances_tested": 10,
+    "verified_distances": 5,
+    "campaigns_with_forecast": 1,
+    "first_or_censored": 117
+  },
+  "modulus": 559063,
+  "logical_scouts": 100,
+  "cpu_workers": 14,
+  "policy": "equal_length"
+}

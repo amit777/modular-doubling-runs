@@ -81,6 +81,7 @@ class Coordinator:
         self.total_hits = 0
         self.reports = 0
         self.initial_reports = 0
+        self.first_certificate = None
         self.multiple = False
         self.factor = None
         self.sent = self.applied = self.early = self.exhausted = 0
@@ -131,6 +132,8 @@ class Coordinator:
                 gap = k if x == 1 else abs(k - earlier)
                 assert gap > 0 and pow(2, gap, self.layout.n) == 1
                 self.multiple = True
+                if self.first_certificate is None:
+                    self.first_certificate = self.reports
                 if self.factor is None:
                     self.factor = recover_factor(self.layout.n, gap)
         if self.adaptive and (hits or self.reports % 8 == 0):
@@ -175,7 +178,11 @@ class Coordinator:
 
 
 def replay(layout, adaptive, observe, mobile_count=None):
-    coordinator = Coordinator(layout, adaptive, mobile_count)
+    return run_clock(Coordinator(layout, adaptive, mobile_count), observe)
+
+
+def run_clock(coordinator, observe):
+    layout = coordinator.layout
     queue = [(layout.costs[i][0], i, coordinator.begin(i)) for i in layout.labels]
     heapify(queue)
     while queue:
@@ -187,8 +194,9 @@ def replay(layout, adaptive, observe, mobile_count=None):
     return coordinator
 
 
-async def live(layout, pool, hold_report=False):
-    coordinator = Coordinator(layout, True, layout.count)
+async def live(layout, pool, hold_report=False, coordinator=None):
+    if coordinator is None:
+        coordinator = Coordinator(layout, True, layout.count)
     loop = asyncio.get_running_loop()
     switch_applied = asyncio.Event()
     demonstration = {}

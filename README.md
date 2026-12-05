@@ -18,6 +18,8 @@ The multi-round prototype waits for every scout’s report, updates the shared r
 
 We also split the entire candidate period range into 100 equal territories and let the coordinator interrupt scouts at 128-position checkpoints. A live test withheld one scout’s first report until another scout had switched territories. Directing scouts toward territories with high observed long-run rates changed yield by −1.05%, +0.28% and −1.34% across three cohorts. Uniform coverage remains a sensible default when territorial counts are the only signal. [Asynchronous territory experiment and interruption traces](notes/territory-scouts.md)
 
+Repeated spacings gave a more informative statistical signal. Scouts returned the positions and lengths of long runs. When two disjoint pairs of equal-length runs had the same spacing, the coordinator used it to forecast specific unvisited exponents. This raised run yield by 44.0% at 20 bits, 5.2% at 24 bits and 10.4% on a separate 24-bit cohort. On both 24-bit cohorts, the first verified cycle repeat still occurred at exactly the same checkpoint as under fixed coverage in every campaign. [Forecast method, shadow controls and first-repeat results](notes/spacing-forecasts.md)
+
 A separate experiment asked whether shorter runs predict an unseen histogram bucket. Sixty-four scouts reduced count-estimation error, though the ten-term bucket was absent from some entire cycles. Selecting a window from its neighboring histogram gave 304 ten-term starts versus 281.5 expected by blind choice. The estimated location advantage was small and uncertain. [Histogram, held-out predictions and raw observations](notes/scout-histograms.md)
 
 ![Exact run lengths in scout and test windows, with a complete-cycle example](diagrams/scout-histograms.png)
