@@ -36,3 +36,20 @@ python3 experiments/cluster_factor.py --workers 14 --method scan
 ```
 
 Defaults select seed 20261205, pilot size 8,192 per worker, probe width 128, and cap 262,144 probes per worker. The program reports exhausted budgets and can return incompletely split pieces on other inputs. Use `--help` for the options. [What incomplete marker reports can establish](partial-gaps.md)
+
+## Comparison with standard factoring and order finding
+
+The same host factored the target ten times with each method. The clock covered a fresh command from launch to exit, including Python imports, multiprocessing and verification where performed. One warm-up per command was excluded. The command order rotated and reversed between rounds. The timings below are the original comparison on CPython 3.13.12 and GNU coreutils 9.12.
+
+| Method | Output | Median ms | Minimum–maximum ms |
+| --- | --- | ---: | ---: |
+| GNU `factor` | All four primes | 3.581 | 3.298–4.647 |
+| Python trial division | All four primes | 38.725 | 37.173–42.750 |
+| Python baby-step giant-step | Exact order and all four primes | 41.561 | 40.465–165.562 |
+| Python run search, 14 workers | Exact order and all four primes | 171.166 | 163.862–198.644 |
+
+Baby-step giant-step stored 14,505 consecutive powers, matching the number of distinct keys in the run table. Its 6,066th giant probe gave the exact order. In giant step *j*, a hit at baby exponent *i* tests the difference *jK − i*, where *K* is the table size. These differences cover successive intervals of *K* positive integers, so the first interval with a hit gives the order when the order exceeds *K*. The two Python order methods used the same factor-extraction routine. Table cardinality was matched. The cluster copied its table to all workers and collected a certificate from each worker, so peak memory, CPU work and stopping criteria differed. The tiny trial-division timing includes the common Python imports. [Sutherland, *Order Computations in Generic Groups*](https://math.mit.edu/~drew/sutherland-phd.pdf)
+
+This input has four small prime factors. For a large composite with a relatively small unknown prime factor, Pollard rho and the elliptic curve method can exploit the size of that factor. For large unstructured integers, the general number field sieve is the practical classical benchmark and has heuristic subexponential cost. Shor’s algorithm has polynomial cost in the bit length on a quantum computer. This single timing gives no extrapolation to those regimes. [NIST survey](https://dlmf.nist.gov/27.19) · [Shor’s paper](https://arxiv.org/abs/quant-ph/9508027)
+
+Reproduce with `python3 experiments/benchmark_challenge.py`. The driver checks every factor list and includes GNU coreutils when installed. Wall times vary by host and run.

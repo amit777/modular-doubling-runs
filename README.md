@@ -59,3 +59,5 @@ python3 experiments/partial_gap_search.py
 python3 experiments/cluster_factor.py --workers 14 --method lookup
 python3 experiments/cluster_factor.py --workers 14 --method scan
 ```
+
+The [same-host comparison with trial division, GNU factor and baby-step giant-step](notes/cluster-challenge.md#comparison-with-standard-factoring-and-order-finding) times complete factorizations. The closest order-finding control recovered the period and factors in 41.6 ms using 14,505 distinct table keys. The 14-worker search took 171.2 ms.
